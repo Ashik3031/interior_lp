@@ -3432,10 +3432,11 @@ var _s = __turbopack_context__.k.signature();
 ;
 ;
 ;
-// Pinned horizontal scroll needs a wide and reasonably tall screen.
-const PIN_QUERY = "(min-width: 1024px) and (min-height: 700px) and (prefers-reduced-motion: no-preference)";
-// One photo per step, in the same order as JOURNEY_STEPS.
-// Tip: move these into JOURNEY_STEPS as an `image` field once you are happy with them.
+// Enable horizontal journey on desktop, tablet and mobile.
+const PIN_QUERY = "(min-width: 320px)";
+// Height of the fixed website header.
+const HEADER_OFFSET = 64;
+// One image per journey step.
 const STEP_IMAGES = [
     "https://res.cloudinary.com/dugtxybef/image/upload/v1796104406/pexels-shvets-production-9049801_ufvgzq.jpg",
     "https://res.cloudinary.com/dugtxybef/image/upload/v1796104404/pexels-mahmoudramadan-36444546_fvdnmi.jpg",
@@ -3465,11 +3466,24 @@ function RenovationJourney() {
                     if (!stage || !track || !bar) return;
                     const cards = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["gsap"].utils.toArray("[data-card]", track);
                     if (cards.length < 2) return;
-                    section.dataset.pinned = "true"; // switch the CSS before measuring
-                    // Distance that brings the last card to where the first one started.
-                    const distance = {
-                        "RenovationJourney.useEffect.distance": ()=>cards[cards.length - 1].offsetLeft - cards[0].offsetLeft
-                    }["RenovationJourney.useEffect.distance"];
+                    // Activate responsive horizontal styles before measuring.
+                    section.dataset.pinned = "true";
+                    // Actual horizontal distance between the first and last cards.
+                    const getDistance = {
+                        "RenovationJourney.useEffect.getDistance": ()=>{
+                            return cards[cards.length - 1].offsetLeft - cards[0].offsetLeft;
+                        }
+                    }["RenovationJourney.useEffect.getDistance"];
+                    // Dynamically calculate the required vertical scroll space.
+                    const updateStageHeight = {
+                        "RenovationJourney.useEffect.updateStageHeight": ()=>{
+                            const distance = getDistance();
+                            const stickyHeight = Math.max(320, window.innerHeight - HEADER_OFFSET);
+                            stage.style.height = `${stickyHeight + distance}px`;
+                        }
+                    }["RenovationJourney.useEffect.updateStageHeight"];
+                    // Initial measurement.
+                    updateStageHeight();
                     const timeline = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["gsap"].timeline({
                         defaults: {
                             ease: "none",
@@ -3477,41 +3491,50 @@ function RenovationJourney() {
                         },
                         scrollTrigger: {
                             trigger: stage,
-                            start: "top 64px",
+                            start: `top ${HEADER_OFFSET}px`,
                             end: "bottom bottom",
                             scrub: 0.8,
-                            invalidateOnRefresh: true
+                            invalidateOnRefresh: true,
+                            // Recalculate dimensions when viewport changes.
+                            onRefreshInit () {
+                                updateStageHeight();
+                            }
                         },
-                        // Follows the smoothed movement, so highlight and position stay in step.
                         onUpdate () {
                             setActiveIndex(Math.round(this.progress() * (cards.length - 1)));
                         }
                     });
+                    // Horizontal movement.
                     timeline.to(track, {
                         x: {
-                            "RenovationJourney.useEffect": ()=>-distance()
+                            "RenovationJourney.useEffect": ()=>-getDistance()
                         }["RenovationJourney.useEffect"]
                     }, 0);
+                    // Progress indicator.
                     timeline.fromTo(bar, {
                         scaleX: 1 / cards.length
                     }, {
                         scaleX: 1
                     }, 0);
+                    // Refresh after initial layout.
+                    __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$ScrollTrigger$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["ScrollTrigger"].refresh();
                     return ({
                         "RenovationJourney.useEffect": ()=>{
                             delete section.dataset.pinned;
+                            stage.style.height = "";
                             setActiveIndex(0);
                         }
                     })["RenovationJourney.useEffect"];
                 }
             }["RenovationJourney.useEffect"]);
             return ({
-                "RenovationJourney.useEffect": ()=>mm.revert()
+                "RenovationJourney.useEffect": ()=>{
+                    mm.revert();
+                }
             })["RenovationJourney.useEffect"];
         }
     }["RenovationJourney.useEffect"], []);
-    return(// No overflow-hidden on this section or its parents: the stage is sticky.
-    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         ref: sectionRef,
         id: "our-process",
         "aria-labelledby": "process-heading",
@@ -3521,207 +3544,219 @@ function RenovationJourney() {
             style: {
                 "--steps": total
             },
-            className: "relative group-data-[pinned=true]/journey:h-[calc(100vh+(var(--steps)-1)*70vh)]",
+            className: "relative",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "flex flex-col py-20 group-data-[pinned=true]/journey:sticky group-data-[pinned=true]/journey:top-16 group-data-[pinned=true]/journey:h-[calc(100vh-4rem)] group-data-[pinned=true]/journey:overflow-hidden group-data-[pinned=true]/journey:py-8",
+                className: "\n            flex flex-col\n            py-16\n\n            group-data-[pinned=true]/journey:sticky\n            group-data-[pinned=true]/journey:top-16\n            group-data-[pinned=true]/journey:h-[calc(100svh-4rem)]\n            group-data-[pinned=true]/journey:overflow-hidden\n            group-data-[pinned=true]/journey:py-6\n          ",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
-                        className: "flex flex-col gap-8 px-6 sm:px-10 lg:flex-row lg:items-end lg:justify-between lg:px-[5.27vw]",
+                        className: "\n              flex flex-col\n              gap-6\n              px-6\n              sm:px-10\n              lg:px-[5.27vw]\n            ",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    className: "mb-4 text-base font-semibold",
+                                    className: "mb-4 text-sm font-semibold sm:text-base",
                                     children: "Our process"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                    lineNumber: 95,
+                                    lineNumber: 194,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                     id: "process-heading",
-                                    className: "max-w-[18ch] text-[clamp(2.25rem,3.7vw,4.5rem)] font-medium leading-[1.03] tracking-[-0.035em]",
+                                    className: "\n                  max-w-[18ch]\n                  text-[clamp(2.1rem,5.5vw,4.5rem)]\n                  font-medium\n                  leading-[1.03]\n                  tracking-[-0.045em]\n                ",
                                     children: [
-                                        "Your villa transformation, ",
+                                        "Your villa transformation,",
+                                        " ",
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             className: "text-[#B3B3B3]",
                                             children: "step by step."
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                            lineNumber: 97,
-                                            columnNumber: 44
+                                            lineNumber: 209,
+                                            columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                    lineNumber: 96,
+                                    lineNumber: 198,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                            lineNumber: 94,
+                            lineNumber: 193,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                        lineNumber: 93,
+                        lineNumber: 184,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "mt-12 min-h-0 group-data-[pinned=true]/journey:mt-8 group-data-[pinned=true]/journey:flex-1",
+                        className: "\n              mt-10\n              min-h-0\n\n              group-data-[pinned=true]/journey:mt-7\n              group-data-[pinned=true]/journey:flex-1\n            ",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ol", {
                             "data-track": true,
                             role: "list",
-                            className: "flex flex-col gap-4 px-6 sm:px-10 lg:px-[5.27vw] group-data-[pinned=true]/journey:h-full group-data-[pinned=true]/journey:w-max group-data-[pinned=true]/journey:flex-row group-data-[pinned=true]/journey:gap-8 lg:group-data-[pinned=true]/journey:px-[27vw] group-data-[pinned=true]/journey:will-change-transform",
+                            className: "\n                flex\n                flex-col\n                gap-4\n                px-6\n\n                sm:px-10\n                lg:px-[5.27vw]\n\n                group-data-[pinned=true]/journey:h-full\n                group-data-[pinned=true]/journey:w-max\n                group-data-[pinned=true]/journey:flex-row\n                group-data-[pinned=true]/journey:gap-4\n                group-data-[pinned=true]/journey:px-[9vw]\n                group-data-[pinned=true]/journey:will-change-transform\n\n                sm:group-data-[pinned=true]/journey:gap-6\n                sm:group-data-[pinned=true]/journey:px-[17.5vw]\n\n                lg:group-data-[pinned=true]/journey:gap-8\n                lg:group-data-[pinned=true]/journey:px-[27vw]\n              ",
                             children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$services$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["JOURNEY_STEPS"].map((step, index)=>{
                                 const isActive = index === activeIndex;
                                 const image = STEP_IMAGES[index];
                                 return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
                                     "data-card": true,
                                     "aria-current": isActive ? "step" : undefined,
-                                    className: "relative isolate flex flex-col justify-between gap-10 overflow-hidden bg-[#F3F3F1] p-8 text-black transition-[background-color,color,scale] duration-500 group-data-[pinned=true]/journey:w-[46vw] group-data-[pinned=true]/journey:shrink-0 group-data-[pinned=true]/journey:scale-[0.94] group-data-[pinned=true]/journey:gap-3 group-data-[pinned=true]/journey:p-7 group-data-[pinned=true]/journey:aria-[current=step]:scale-100 group-data-[pinned=true]/journey:aria-[current=step]:bg-[#171918] group-data-[pinned=true]/journey:aria-[current=step]:text-white",
+                                    className: "\n                      relative\n                      isolate\n                      flex\n                      flex-col\n                      justify-between\n                      overflow-hidden\n                      bg-[#F3F3F1]\n                      p-6\n                      text-black\n                      transition-[background-color,color,scale]\n                      duration-500\n\n                      gap-8\n\n                      group-data-[pinned=true]/journey:w-[82vw]\n                      group-data-[pinned=true]/journey:h-full\n                      group-data-[pinned=true]/journey:shrink-0\n                      group-data-[pinned=true]/journey:scale-[0.94]\n                      group-data-[pinned=true]/journey:gap-4\n                      group-data-[pinned=true]/journey:p-5\n\n                      sm:group-data-[pinned=true]/journey:w-[65vw]\n                      sm:group-data-[pinned=true]/journey:p-7\n\n                      lg:group-data-[pinned=true]/journey:w-[46vw]\n\n                      group-data-[pinned=true]/journey:aria-[current=step]:scale-100\n                      group-data-[pinned=true]/journey:aria-[current=step]:bg-[#171918]\n                      group-data-[pinned=true]/journey:aria-[current=step]:text-white\n                    ",
                                     children: [
                                         image && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             "aria-hidden": "true",
-                                            className: `absolute inset-0 -z-10 hidden transition-opacity duration-500 motion-reduce:transition-none group-data-[pinned=true]/journey:block ${isActive ? "opacity-100" : "opacity-0"}`,
+                                            className: `
+                          absolute
+                          inset-0
+                          -z-10
+                          hidden
+                          transition-opacity
+                          duration-500
+                          motion-reduce:transition-none
+                          group-data-[pinned=true]/journey:block
+                          ${isActive ? "opacity-100" : "opacity-0"}
+                        `,
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
                                                     src: image,
                                                     alt: "",
                                                     fill: true,
-                                                    sizes: "46vw",
+                                                    sizes: "\n                            (min-width: 1024px) 46vw,\n                            (min-width: 640px) 65vw,\n                            82vw\n                          ",
                                                     loading: "eager",
                                                     className: "object-cover"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                                    lineNumber: 126,
+                                                    lineNumber: 314,
                                                     columnNumber: 25
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "absolute inset-0 bg-gradient-to-t from-black/80 via-black/35 to-black/10"
+                                                    className: "\n                            absolute\n                            inset-0\n                            bg-gradient-to-t\n                            from-black/80\n                            via-black/35\n                            to-black/10\n                          "
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                                    lineNumber: 134,
+                                                    lineNumber: 328,
                                                     columnNumber: 25
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                            lineNumber: 121,
+                                            lineNumber: 297,
                                             columnNumber: 23
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             "aria-hidden": "true",
-                                            className: "text-[clamp(4rem,9vw,10.5rem)] font-medium leading-[0.8] tracking-[-0.06em] tabular-nums opacity-20 group-data-[pinned=true]/journey:text-[min(9vw,13vh)]",
+                                            className: "\n                        text-[clamp(4rem,12vw,10.5rem)]\n                        font-medium\n                        leading-[0.8]\n                        tracking-[-0.06em]\n                        tabular-nums\n                        opacity-20\n\n                        group-data-[pinned=true]/journey:text-[clamp(4rem,10vw,13vh)]\n                      ",
                                             children: step.number
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                            lineNumber: 138,
+                                            lineNumber: 342,
                                             columnNumber: 21
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                    className: "text-[clamp(1.75rem,2.6vw,3rem)] font-medium leading-[1.1] tracking-[-0.03em]",
+                                                    className: "\n                          text-[clamp(1.5rem,3vw,3rem)]\n                          font-medium\n                          leading-[1.1]\n                          tracking-[-0.03em]\n                        ",
                                                     children: step.title
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                                    lineNumber: 142,
+                                                    lineNumber: 360,
                                                     columnNumber: 23
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "mt-4 max-w-xl text-base leading-relaxed opacity-70 lg:text-lg group-data-[pinned=true]/journey:aria-[current=step]:opacity-90",
+                                                    className: "\n                          mt-3\n                          max-w-xl\n                          text-sm\n                          leading-relaxed\n                          opacity-70\n\n                          sm:text-base\n                          lg:text-lg\n\n                          group-data-[pinned=true]/journey:aria-[current=step]:opacity-90\n                        ",
                                                     children: step.description
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                                    lineNumber: 145,
+                                                    lineNumber: 371,
                                                     columnNumber: 23
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                            lineNumber: 141,
+                                            lineNumber: 359,
                                             columnNumber: 21
                                         }, this)
                                     ]
                                 }, step.number, true, {
                                     fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                    lineNumber: 113,
+                                    lineNumber: 257,
                                     columnNumber: 19
                                 }, this);
                             })
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                            lineNumber: 104,
+                            lineNumber: 226,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                        lineNumber: 103,
+                        lineNumber: 217,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         "aria-hidden": "true",
-                        className: "mt-8 hidden items-center gap-6 px-[5.27vw] group-data-[pinned=true]/journey:flex",
+                        className: "\n              mt-5\n              hidden\n              items-center\n              gap-4\n              px-6\n\n              sm:px-10\n              lg:px-[5.27vw]\n\n              group-data-[pinned=true]/journey:flex\n            ",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                className: "h-px flex-1 bg-[#E2E2E0]",
+                                className: "\n                h-px\n                flex-1\n                bg-[#E2E2E0]\n              ",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     "data-progress": true,
-                                    className: "block h-full origin-left bg-black"
+                                    className: "\n                  block\n                  h-full\n                  origin-left\n                  bg-black\n                "
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                    lineNumber: 157,
+                                    lineNumber: 417,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                lineNumber: 156,
+                                lineNumber: 410,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                className: "text-base font-medium tabular-nums",
+                                className: "\n                whitespace-nowrap\n                text-sm\n                font-medium\n                tabular-nums\n                sm:text-base\n              ",
                                 children: [
                                     __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$services$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["JOURNEY_STEPS"][activeIndex]?.number,
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         className: "text-[#B3B3B3]",
                                         children: [
-                                            " / ",
+                                            " ",
+                                            "/ ",
                                             __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$services$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["JOURNEY_STEPS"][total - 1]?.number
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                        lineNumber: 161,
+                                        lineNumber: 439,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                                lineNumber: 159,
+                                lineNumber: 428,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                        lineNumber: 155,
+                        lineNumber: 395,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-                lineNumber: 91,
+                lineNumber: 171,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-            lineNumber: 86,
+            lineNumber: 161,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/sections/RenovationJourney.tsx",
-        lineNumber: 80,
+        lineNumber: 155,
         columnNumber: 5
-    }, this));
+    }, this);
 }
 _s(RenovationJourney, "a+N9zwG9mnAoFNd1qO7yFhuvUIM=");
 _c = RenovationJourney;

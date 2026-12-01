@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
@@ -7,14 +8,18 @@ import { JOURNEY_STEPS } from "@/data/services";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-const sans = Instrument_Sans({ subsets: ["latin"], display: "swap" });
+const sans = Instrument_Sans({
+  subsets: ["latin"],
+  display: "swap",
+});
 
-// Pinned horizontal scroll needs a wide and reasonably tall screen.
-const PIN_QUERY =
-  "(min-width: 1024px) and (min-height: 700px) and (prefers-reduced-motion: no-preference)";
+// Enable horizontal journey on desktop, tablet and mobile.
+const PIN_QUERY = "(min-width: 320px)";
 
-// One photo per step, in the same order as JOURNEY_STEPS.
-// Tip: move these into JOURNEY_STEPS as an `image` field once you are happy with them.
+// Height of the fixed website header.
+const HEADER_OFFSET = 64;
+
+// One image per journey step.
 const STEP_IMAGES = [
   "https://res.cloudinary.com/dugtxybef/image/upload/v1796104406/pexels-shvets-production-9049801_ufvgzq.jpg",
   "https://res.cloudinary.com/dugtxybef/image/upload/v1796104404/pexels-mahmoudramadan-36444546_fvdnmi.jpg",
@@ -26,6 +31,7 @@ const STEP_IMAGES = [
 export function RenovationJourney() {
   const sectionRef = useRef<HTMLElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
+
   const total = JOURNEY_STEPS.length;
 
   useEffect(() => {
@@ -33,50 +39,119 @@ export function RenovationJourney() {
     if (!section) return;
 
     gsap.registerPlugin(ScrollTrigger);
+
     const mm = gsap.matchMedia();
-    const find = (selector: string) => section.querySelector<HTMLElement>(selector);
+
+    const find = (selector: string) =>
+      section.querySelector<HTMLElement>(selector);
 
     mm.add(PIN_QUERY, () => {
       const stage = find("[data-stage]");
       const track = find("[data-track]");
       const bar = find("[data-progress]");
+
       if (!stage || !track || !bar) return;
-      const cards = gsap.utils.toArray<HTMLElement>("[data-card]", track);
+
+      const cards = gsap.utils.toArray<HTMLElement>(
+        "[data-card]",
+        track
+      );
+
       if (cards.length < 2) return;
 
-      section.dataset.pinned = "true"; // switch the CSS before measuring
+      // Activate responsive horizontal styles before measuring.
+      section.dataset.pinned = "true";
 
-      // Distance that brings the last card to where the first one started.
-      const distance = () => cards[cards.length - 1].offsetLeft - cards[0].offsetLeft;
+      // Actual horizontal distance between the first and last cards.
+      const getDistance = () => {
+        return (
+          cards[cards.length - 1].offsetLeft -
+          cards[0].offsetLeft
+        );
+      };
+
+      // Dynamically calculate the required vertical scroll space.
+      const updateStageHeight = () => {
+        const distance = getDistance();
+
+        const stickyHeight = Math.max(
+          320,
+          window.innerHeight - HEADER_OFFSET
+        );
+
+        stage.style.height = `${stickyHeight + distance}px`;
+      };
+
+      // Initial measurement.
+      updateStageHeight();
 
       const timeline = gsap.timeline({
-        defaults: { ease: "none", duration: 1 },
+        defaults: {
+          ease: "none",
+          duration: 1,
+        },
+
         scrollTrigger: {
           trigger: stage,
-          start: "top 64px", // height of the fixed site header
+          start: `top ${HEADER_OFFSET}px`,
           end: "bottom bottom",
           scrub: 0.8,
           invalidateOnRefresh: true,
+
+          // Recalculate dimensions when viewport changes.
+          onRefreshInit() {
+            updateStageHeight();
+          },
         },
-        // Follows the smoothed movement, so highlight and position stay in step.
+
         onUpdate() {
-          setActiveIndex(Math.round(this.progress() * (cards.length - 1)));
+          setActiveIndex(
+            Math.round(
+              this.progress() * (cards.length - 1)
+            )
+          );
         },
       });
-      timeline.to(track, { x: () => -distance() }, 0);
-      timeline.fromTo(bar, { scaleX: 1 / cards.length }, { scaleX: 1 }, 0);
+
+      // Horizontal movement.
+      timeline.to(
+        track,
+        {
+          x: () => -getDistance(),
+        },
+        0
+      );
+
+      // Progress indicator.
+      timeline.fromTo(
+        bar,
+        {
+          scaleX: 1 / cards.length,
+        },
+        {
+          scaleX: 1,
+        },
+        0
+      );
+
+      // Refresh after initial layout.
+      ScrollTrigger.refresh();
 
       return () => {
         delete section.dataset.pinned;
+
+        stage.style.height = "";
+
         setActiveIndex(0);
       };
     });
 
-    return () => mm.revert();
+    return () => {
+      mm.revert();
+    };
   }, []);
 
   return (
-    // No overflow-hidden on this section or its parents: the stage is sticky.
     <section
       ref={sectionRef}
       id="our-process"
@@ -85,64 +160,228 @@ export function RenovationJourney() {
     >
       <div
         data-stage
-        style={{ "--steps": total } as CSSProperties}
-        className="relative group-data-[pinned=true]/journey:h-[calc(100vh+(var(--steps)-1)*70vh)]"
+        style={
+          {
+            "--steps": total,
+          } as CSSProperties
+        }
+        className="relative"
       >
-        <div className="flex flex-col py-20 group-data-[pinned=true]/journey:sticky group-data-[pinned=true]/journey:top-16 group-data-[pinned=true]/journey:h-[calc(100vh-4rem)] group-data-[pinned=true]/journey:overflow-hidden group-data-[pinned=true]/journey:py-8">
-          {/* Header stays still while the cards move */}
-          <header className="flex flex-col gap-8 px-6 sm:px-10 lg:flex-row lg:items-end lg:justify-between lg:px-[5.27vw]">
+        {/* Sticky viewport */}
+        <div
+          className="
+            flex flex-col
+            py-16
+
+            group-data-[pinned=true]/journey:sticky
+            group-data-[pinned=true]/journey:top-16
+            group-data-[pinned=true]/journey:h-[calc(100svh-4rem)]
+            group-data-[pinned=true]/journey:overflow-hidden
+            group-data-[pinned=true]/journey:py-6
+          "
+        >
+          {/* Section heading */}
+          <header
+            className="
+              flex flex-col
+              gap-6
+              px-6
+              sm:px-10
+              lg:px-[5.27vw]
+            "
+          >
             <div>
-              <p className="mb-4 text-base font-semibold">Our process</p>
-              <h2 id="process-heading" className="max-w-[18ch] text-[clamp(2.25rem,3.7vw,4.5rem)] font-medium leading-[1.03] tracking-[-0.035em]">
-                Your villa transformation, <span className="text-[#B3B3B3]">step by step.</span>
+              <p className="mb-4 text-sm font-semibold sm:text-base">
+                Our process
+              </p>
+
+              <h2
+                id="process-heading"
+                className="
+                  max-w-[18ch]
+                  text-[clamp(2.1rem,5.5vw,4.5rem)]
+                  font-medium
+                  leading-[1.03]
+                  tracking-[-0.045em]
+                "
+              >
+                Your villa transformation,{" "}
+                <span className="text-[#B3B3B3]">
+                  step by step.
+                </span>
               </h2>
             </div>
           </header>
 
-          {/* Cards: a vertical stack by default, a sideways track when pinned */}
-          <div className="mt-12 min-h-0 group-data-[pinned=true]/journey:mt-8 group-data-[pinned=true]/journey:flex-1">
+          {/* Horizontal journey cards */}
+          <div
+            className="
+              mt-10
+              min-h-0
+
+              group-data-[pinned=true]/journey:mt-7
+              group-data-[pinned=true]/journey:flex-1
+            "
+          >
             <ol
               data-track
               role="list"
-              className="flex flex-col gap-4 px-6 sm:px-10 lg:px-[5.27vw] group-data-[pinned=true]/journey:h-full group-data-[pinned=true]/journey:w-max group-data-[pinned=true]/journey:flex-row group-data-[pinned=true]/journey:gap-8 lg:group-data-[pinned=true]/journey:px-[27vw] group-data-[pinned=true]/journey:will-change-transform"
+              className="
+                flex
+                flex-col
+                gap-4
+                px-6
+
+                sm:px-10
+                lg:px-[5.27vw]
+
+                group-data-[pinned=true]/journey:h-full
+                group-data-[pinned=true]/journey:w-max
+                group-data-[pinned=true]/journey:flex-row
+                group-data-[pinned=true]/journey:gap-4
+                group-data-[pinned=true]/journey:px-[9vw]
+                group-data-[pinned=true]/journey:will-change-transform
+
+                sm:group-data-[pinned=true]/journey:gap-6
+                sm:group-data-[pinned=true]/journey:px-[17.5vw]
+
+                lg:group-data-[pinned=true]/journey:gap-8
+                lg:group-data-[pinned=true]/journey:px-[27vw]
+              "
             >
               {JOURNEY_STEPS.map((step, index) => {
                 const isActive = index === activeIndex;
                 const image = STEP_IMAGES[index];
+
                 return (
                   <li
                     key={step.number}
                     data-card
-                    aria-current={isActive ? "step" : undefined}
-                    className="relative isolate flex flex-col justify-between gap-10 overflow-hidden bg-[#F3F3F1] p-8 text-black transition-[background-color,color,scale] duration-500 group-data-[pinned=true]/journey:w-[46vw] group-data-[pinned=true]/journey:shrink-0 group-data-[pinned=true]/journey:scale-[0.94] group-data-[pinned=true]/journey:gap-3 group-data-[pinned=true]/journey:p-7 group-data-[pinned=true]/journey:aria-[current=step]:scale-100 group-data-[pinned=true]/journey:aria-[current=step]:bg-[#171918] group-data-[pinned=true]/journey:aria-[current=step]:text-white"
+                    aria-current={
+                      isActive ? "step" : undefined
+                    }
+                    className="
+                      relative
+                      isolate
+                      flex
+                      flex-col
+                      justify-between
+                      overflow-hidden
+                      bg-[#F3F3F1]
+                      p-6
+                      text-black
+                      transition-[background-color,color,scale]
+                      duration-500
+
+                      gap-8
+
+                      group-data-[pinned=true]/journey:w-[82vw]
+                      group-data-[pinned=true]/journey:h-full
+                      group-data-[pinned=true]/journey:shrink-0
+                      group-data-[pinned=true]/journey:scale-[0.94]
+                      group-data-[pinned=true]/journey:gap-4
+                      group-data-[pinned=true]/journey:p-5
+
+                      sm:group-data-[pinned=true]/journey:w-[65vw]
+                      sm:group-data-[pinned=true]/journey:p-7
+
+                      lg:group-data-[pinned=true]/journey:w-[46vw]
+
+                      group-data-[pinned=true]/journey:aria-[current=step]:scale-100
+                      group-data-[pinned=true]/journey:aria-[current=step]:bg-[#171918]
+                      group-data-[pinned=true]/journey:aria-[current=step]:text-white
+                    "
                   >
-                    {/* Photo and readability gradient: only used while pinned, fades in on the active card */}
+                    {/* Background image */}
                     {image && (
                       <div
                         aria-hidden="true"
-                        className={`absolute inset-0 -z-10 hidden transition-opacity duration-500 motion-reduce:transition-none group-data-[pinned=true]/journey:block ${isActive ? "opacity-100" : "opacity-0"
-                          }`}
+                        className={`
+                          absolute
+                          inset-0
+                          -z-10
+                          hidden
+                          transition-opacity
+                          duration-500
+                          motion-reduce:transition-none
+                          group-data-[pinned=true]/journey:block
+                          ${isActive
+                            ? "opacity-100"
+                            : "opacity-0"
+                          }
+                        `}
                       >
                         <Image
                           src={image}
                           alt=""
                           fill
-                          sizes="46vw"
+                          sizes="
+                            (min-width: 1024px) 46vw,
+                            (min-width: 640px) 65vw,
+                            82vw
+                          "
                           loading="eager"
                           className="object-cover"
                         />
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/35 to-black/10" />
+
+                        {/* Readability overlay */}
+                        <div
+                          className="
+                            absolute
+                            inset-0
+                            bg-gradient-to-t
+                            from-black/80
+                            via-black/35
+                            to-black/10
+                          "
+                        />
                       </div>
                     )}
 
-                    <span aria-hidden="true" className="text-[clamp(4rem,9vw,10.5rem)] font-medium leading-[0.8] tracking-[-0.06em] tabular-nums opacity-20 group-data-[pinned=true]/journey:text-[min(9vw,13vh)]">
+                    {/* Step number */}
+                    <span
+                      aria-hidden="true"
+                      className="
+                        text-[clamp(4rem,12vw,10.5rem)]
+                        font-medium
+                        leading-[0.8]
+                        tracking-[-0.06em]
+                        tabular-nums
+                        opacity-20
+
+                        group-data-[pinned=true]/journey:text-[clamp(4rem,10vw,13vh)]
+                      "
+                    >
                       {step.number}
                     </span>
+
+                    {/* Step content */}
                     <div>
-                      <h3 className="text-[clamp(1.75rem,2.6vw,3rem)] font-medium leading-[1.1] tracking-[-0.03em]">
+                      <h3
+                        className="
+                          text-[clamp(1.5rem,3vw,3rem)]
+                          font-medium
+                          leading-[1.1]
+                          tracking-[-0.03em]
+                        "
+                      >
                         {step.title}
                       </h3>
-                      <p className="mt-4 max-w-xl text-base leading-relaxed opacity-70 lg:text-lg group-data-[pinned=true]/journey:aria-[current=step]:opacity-90">
+
+                      <p
+                        className="
+                          mt-3
+                          max-w-xl
+                          text-sm
+                          leading-relaxed
+                          opacity-70
+
+                          sm:text-base
+                          lg:text-lg
+
+                          group-data-[pinned=true]/journey:aria-[current=step]:opacity-90
+                        "
+                      >
                         {step.description}
                       </p>
                     </div>
@@ -152,13 +391,55 @@ export function RenovationJourney() {
             </ol>
           </div>
 
-          <div aria-hidden="true" className="mt-8 hidden items-center gap-6 px-[5.27vw] group-data-[pinned=true]/journey:flex">
-            <span className="h-px flex-1 bg-[#E2E2E0]">
-              <span data-progress className="block h-full origin-left bg-black" />
+          {/* Progress indicator */}
+          <div
+            aria-hidden="true"
+            className="
+              mt-5
+              hidden
+              items-center
+              gap-4
+              px-6
+
+              sm:px-10
+              lg:px-[5.27vw]
+
+              group-data-[pinned=true]/journey:flex
+            "
+          >
+            <span
+              className="
+                h-px
+                flex-1
+                bg-[#E2E2E0]
+              "
+            >
+              <span
+                data-progress
+                className="
+                  block
+                  h-full
+                  origin-left
+                  bg-black
+                "
+              />
             </span>
-            <span className="text-base font-medium tabular-nums">
+
+            <span
+              className="
+                whitespace-nowrap
+                text-sm
+                font-medium
+                tabular-nums
+                sm:text-base
+              "
+            >
               {JOURNEY_STEPS[activeIndex]?.number}
-              <span className="text-[#B3B3B3]"> / {JOURNEY_STEPS[total - 1]?.number}</span>
+
+              <span className="text-[#B3B3B3]">
+                {" "}
+                / {JOURNEY_STEPS[total - 1]?.number}
+              </span>
             </span>
           </div>
         </div>
