@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { Instrument_Sans } from "next/font/google";
 import { INTRODUCTION_COPY } from "@/data/campaignConfig";
 import { BeforeAfterComparison } from "@/components/ui/BeforeAfterComparison";
@@ -9,6 +10,34 @@ const MUTED = "text-[#77746D]";
 const SHELL = "px-6 sm:px-10 lg:px-[5.27vw]";
 // Left label column and right content column, matching the reference proportions.
 const GRID = "grid gap-y-8 lg:grid-cols-[725fr_976fr]";
+
+/** Wraps each word in a line-mask span for smooth scroll-triggered reveal. */
+function RevealWords({
+  text,
+  className = "",
+}: {
+  text: string;
+  className?: string;
+}) {
+  const words = text.split(" ");
+  return (
+    <>
+      {words.map((word, index) => (
+        <Fragment key={`${index}-${word}`}>
+          <span className="inline-block overflow-hidden pb-[0.08em] -mb-[0.08em] align-bottom">
+            <span
+              data-word
+              className={`inline-block will-change-transform ${className}`}
+            >
+              {word}
+            </span>
+          </span>
+          {index < words.length - 1 ? " " : ""}
+        </Fragment>
+      ))}
+    </>
+  );
+}
 
 /** Charcoal lead and muted grey tail: split after the first sentence, otherwise near the middle. */
 function splitTone(text: string): [string, string] {
@@ -24,6 +53,7 @@ export function IntroductionSection() {
     INTRODUCTION_COPY;
   const [lead, ...rest] = paragraphs;
   const [closingLead, closingTail] = splitTone(closing);
+  const statement = `${heading}${/[.!?]$/.test(heading) ? "" : "."}`;
 
   return (
     <section
@@ -33,35 +63,52 @@ export function IntroductionSection() {
     >
       <IntroductionMotion>
         <div className={SHELL}>
-          <div data-reveal className="mb-10 border-b border-[#D9D2C5] pb-8 lg:mb-14 lg:pb-10">
-            <h2
-              id="intro-heading"
-              className="text-[clamp(1.75rem,3vw,3.25rem)] font-medium uppercase leading-[1.08] tracking-[-0.025em] text-[#20201E]"
+          {/* Block 1: one confident two-line headline, then statement + story on the shared grid */}
+          <h2
+            id="intro-heading"
+            data-text-reveal
+            className="text-[clamp(2.75rem,7.4vw,8.25rem)] font-medium leading-[0.98] tracking-[-0.04em] text-[#20201E]"
+          >
+            <span className="block">
+              <RevealWords text="Luxury villa renovation" />
+            </span>
+            <span className="block">
+              <RevealWords text="in Dubai" className="text-[#B49A70]" />
+            </span>
+          </h2>
+
+          <div className={`${GRID} mt-12 border-t border-[#20201E]/15 pt-8 lg:mt-20 lg:pt-10`}>
+            {/* Left: the brand promise, set as a strong statement */}
+            <h3
+              data-text-reveal
+              data-delay="0.1"
+              className="max-w-[16ch] text-[clamp(1.75rem,2.9vw,3.5rem)] font-medium leading-[1.08] tracking-[-0.03em] text-[#20201E] lg:pr-12"
             >
-              LUXURY VILLA RENOVATION{" "}
-              <span className="text-[#B49A70]">IN DUBAI</span>
-            </h2>
-          </div>
+              <RevealWords text={statement} />
+            </h3>
 
-          {/* Block 1: small label, large two-tone statement */}
-          <div className={GRID}>
-            <p className="text-base font-semibold text-[#B49A70] lg:pt-3 lg:text-[clamp(1rem,1.05vw,1.25rem)]">
-              Private Villa Living
-            </p>
-
-            <div data-reveal>
-              <div className="text-[clamp(1.875rem,2.85vw,3.5rem)] font-medium leading-[1.2] tracking-[-0.025em]">
-                <h3 className="inline font-medium">
-                  {heading}
-                  {/[.!?]$/.test(heading) ? "" : "."}
-                </h3>{" "}
-                {lead && <p className={`inline ${MUTED}`}>{lead}</p>}
-              </div>
+            {/* Right: the story, in two clear steps of emphasis */}
+            <div>
+              {lead && (
+                <p
+                  data-text-reveal
+                  data-delay="0.2"
+                  className={`max-w-[34ch] text-[clamp(1.3rem,1.9vw,2.25rem)] font-normal leading-[1.28] tracking-[-0.02em] ${MUTED}`}
+                >
+                  <RevealWords text={lead} />
+                </p>
+              )}
 
               {rest.length > 0 && (
-                <div className="mt-8 max-w-2xl space-y-4 text-lg leading-relaxed text-[#77746D]">
+                <div
+                  data-text-reveal
+                  data-delay="0.3"
+                  className="mt-8 max-w-[52ch] space-y-4 border-l-2 border-[#B49A70] pl-5 text-base leading-[1.7] text-[#20201E] sm:text-lg lg:mt-12"
+                >
                   {rest.map((paragraph) => (
-                    <p key={paragraph}>{paragraph}</p>
+                    <p key={paragraph}>
+                      <RevealWords text={paragraph} />
+                    </p>
                   ))}
                 </div>
               )}
@@ -70,7 +117,7 @@ export function IntroductionSection() {
         </div>
 
         {/* Block 2: interactive Before & After villa comparison */}
-        <div className="mt-14 lg:mt-[100px]">
+        <div className="mt-20 lg:mt-[140px]">
           <div className={SHELL}>
             <div data-reveal className={GRID}>
               <p className="text-base font-semibold text-[#B49A70] lg:pt-3 lg:text-[clamp(1rem,1.05vw,1.25rem)]">

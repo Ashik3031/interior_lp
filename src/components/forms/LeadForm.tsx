@@ -29,6 +29,7 @@ import {
 
 const INITIAL_VALUES: LeadFormValues = {
   fullName: "",
+  email: "",
   phoneNumber: "",
   villaLocation: "",
   propertyType: "4BR",
@@ -316,6 +317,7 @@ export function LeadForm() {
       leadId: effectiveLeadId ?? undefined,
       status: targetStatus,
       fullName: sanitizeText(values.fullName),
+      email: sanitizeText(values.email).toLowerCase(),
       phoneNumber: normalizePhoneNumber(values.phoneNumber),
       villaLocation: values.villaLocation,
       propertyType: targetStatus === "submitted" ? values.propertyType : "",
@@ -336,6 +338,7 @@ export function LeadForm() {
     const sanitizedValues: LeadFormValues = {
       ...values,
       fullName: sanitizeText(values.fullName),
+      email: sanitizeText(values.email).toLowerCase(),
     };
     const stepOneErrors = validateLeadFields(sanitizedValues, STEP_ONE_FIELDS);
     if (Object.keys(stepOneErrors).length > 0) {
@@ -343,6 +346,7 @@ export function LeadForm() {
       setTouched((prev) => ({
         ...prev,
         fullName: true,
+        email: true,
         phoneNumber: true,
         villaLocation: true,
       }));
@@ -530,15 +534,6 @@ export function LeadForm() {
             to arrange your complimentary site assessment and discuss your
             requirements.
           </p>
-          {!status.persistedToCrm ? (
-            <p className="mt-2 text-xs text-[#77746D]">
-              Preview mode note: configure{" "}
-              <code className="rounded bg-[#FFFFFF] px-1 py-0.5 text-[11px] text-[#20201E]">
-                LEAD_WEBHOOK_URL
-              </code>{" "}
-              before campaign launch to forward enquiries to your CRM.
-            </p>
-          ) : null}
         </div>
 
         <div className="mt-5 flex flex-col gap-2.5">
@@ -636,6 +631,20 @@ export function LeadForm() {
               onChange={(v) => updateField("fullName", v)}
               onBlur={() => handleBlur("fullName")}
               error={touched.fullName ? errors.fullName : undefined}
+            />
+
+            <TextField
+              id={`${baseId}-email`}
+              name="email"
+              label="Email address"
+              type="email"
+              autoComplete="email"
+              enterKeyHint="next"
+              placeholder="name@example.com"
+              value={values.email}
+              onChange={(v) => updateField("email", v)}
+              onBlur={() => handleBlur("email")}
+              error={touched.email ? errors.email : undefined}
             />
 
             <TextField

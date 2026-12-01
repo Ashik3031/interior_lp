@@ -55,6 +55,7 @@ async function upsertLeadRequest(
 
   const formValues = {
     fullName: sanitizeText(body.fullName ?? ""),
+    email: sanitizeText(body.email ?? "").toLowerCase(),
     phoneNumber: normalizePhoneNumber(body.phoneNumber ?? ""),
     villaLocation: sanitizeText(body.villaLocation ?? ""),
     propertyType: sanitizeText(body.propertyType ?? ""),
@@ -74,7 +75,7 @@ async function upsertLeadRequest(
       {
         error:
           targetStatus === "pending"
-            ? "Please complete your name, phone number, and villa location."
+            ? "Please complete your name, email address, phone number, and villa location."
             : "Please check your submitted details and complete all required fields.",
         fieldErrors: errors,
       },
@@ -92,6 +93,7 @@ async function upsertLeadRequest(
     leadId,
     status: targetStatus,
     fullName: formValues.fullName,
+    email: formValues.email,
     phoneNumber: formValues.phoneNumber,
     villaLocation: formValues.villaLocation,
     propertyType: formValues.propertyType || existing?.propertyType || "",

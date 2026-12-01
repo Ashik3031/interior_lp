@@ -93,7 +93,7 @@ export function Footer() {
               onClick={() => trackCTAClick("Book Consultation", "footer")}
               className={`${bookClass} mt-7 min-h-[48px] gap-3 py-1 pl-5 pr-1 text-[15px]`}
             >
-              <span className="whitespace-nowrap">Book consultation</span>
+              <span className="whitespace-nowrap">Book Consultation</span>
               <span
                 aria-hidden="true"
                 className="flex h-10 w-10 items-center justify-center rounded-full bg-[#20201E] text-[#F7F5F0] transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none"

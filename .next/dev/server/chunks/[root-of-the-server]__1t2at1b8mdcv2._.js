@@ -114,6 +114,7 @@ async function upsertLeadRequest(request, defaultStatus) {
     const targetStatus = body.status === "pending" ? "pending" : defaultStatus;
     const formValues = {
         fullName: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["sanitizeText"])(body.fullName ?? ""),
+        email: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["sanitizeText"])(body.email ?? "").toLowerCase(),
         phoneNumber: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["normalizePhoneNumber"])(body.phoneNumber ?? ""),
         villaLocation: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["sanitizeText"])(body.villaLocation ?? ""),
         propertyType: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["sanitizeText"])(body.propertyType ?? ""),
@@ -125,7 +126,7 @@ async function upsertLeadRequest(request, defaultStatus) {
     const errors = targetStatus === "pending" ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["validateLeadFields"])(formValues, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["STEP_ONE_FIELDS"]) : (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["validateLeadForm"])(formValues);
     if (Object.keys(errors).length > 0) {
         return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
-            error: targetStatus === "pending" ? "Please complete your name, phone number, and villa location." : "Please check your submitted details and complete all required fields.",
+            error: targetStatus === "pending" ? "Please complete your name, email address, phone number, and villa location." : "Please check your submitted details and complete all required fields.",
             fieldErrors: errors
         }, {
             status: 422
@@ -140,6 +141,7 @@ async function upsertLeadRequest(request, defaultStatus) {
         leadId,
         status: targetStatus,
         fullName: formValues.fullName,
+        email: formValues.email,
         phoneNumber: formValues.phoneNumber,
         villaLocation: formValues.villaLocation,
         propertyType: formValues.propertyType || existing?.propertyType || "",
@@ -214,6 +216,8 @@ __turbopack_context__.s([
     ()=>normalizePhoneNumber,
     "sanitizeText",
     ()=>sanitizeText,
+    "validateEmail",
+    ()=>validateEmail,
     "validateLeadField",
     ()=>validateLeadField,
     "validateLeadFields",
@@ -225,6 +229,7 @@ __turbopack_context__.s([
 ]);
 const STEP_ONE_FIELDS = [
     "fullName",
+    "email",
     "phoneNumber",
     "villaLocation"
 ];
@@ -276,6 +281,16 @@ function validatePhoneNumber(raw) {
     }
     return null;
 }
+function validateEmail(raw) {
+    const trimmed = raw.trim();
+    if (!trimmed) {
+        return "Please enter your email address.";
+    }
+    if (trimmed.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(trimmed)) {
+        return "Please enter a valid email address.";
+    }
+    return null;
+}
 function validateLeadField(field, value) {
     const trimmed = value.trim();
     switch(field){
@@ -285,6 +300,10 @@ function validateLeadField(field, value) {
                 if (trimmed.length < 2) return "Full name must be at least 2 characters.";
                 if (trimmed.length > 100) return "Full name must be under 100 characters.";
                 return undefined;
+            }
+        case "email":
+            {
+                return validateEmail(trimmed) ?? undefined;
             }
         case "phoneNumber":
             {

@@ -18,9 +18,12 @@ export function IntroductionMotion({ children }: { children: ReactNode }) {
     const frameEls = Array.from(
       root.querySelectorAll<HTMLElement>("[data-frame]")
     );
+    const textBlocks = Array.from(
+      root.querySelectorAll<HTMLElement>("[data-text-reveal]")
+    );
 
     let mm: gsap.MatchMedia | undefined;
-    if (frameEls.length > 0) {
+    if (frameEls.length > 0 || textBlocks.length > 0) {
       gsap.registerPlugin(ScrollTrigger);
       mm = gsap.matchMedia();
 
@@ -37,6 +40,31 @@ export function IntroductionMotion({ children }: { children: ReactNode }) {
                 start: "top 85%",
                 end: "top 15%",
                 scrub: 0.5,
+              },
+            }
+          );
+        }
+
+        for (const block of textBlocks) {
+          const words = Array.from(
+            block.querySelectorAll<HTMLElement>("[data-word]")
+          );
+          if (words.length === 0) continue;
+          const delay = Number(block.dataset.delay ?? "0");
+          gsap.fromTo(
+            words,
+            { yPercent: 110, opacity: 0 },
+            {
+              yPercent: 0,
+              opacity: 1,
+              duration: 0.55,
+              delay,
+              stagger: 0.015,
+              ease: "power3.out",
+              scrollTrigger: {
+                trigger: block,
+                start: "top 95%",
+                once: true,
               },
             }
           );

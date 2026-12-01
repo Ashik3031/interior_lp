@@ -38,9 +38,8 @@ export function Header() {
 
   return (
     <header
-      className={`${sans.className} fixed inset-x-0 top-0 z-40 transition-[height] duration-300 ease-out ${
-        scrolled ? "h-16" : "h-20"
-      }`}
+      className={`${sans.className} fixed inset-x-0 top-0 z-40 transition-[height] duration-300 ease-out ${scrolled ? "h-16" : "h-20"
+        }`}
     >
       <svg aria-hidden="true" focusable="false" width="0" height="0" className="absolute">
         <filter id={LOGO_FILTER_ID} colorInterpolationFilters="sRGB">
@@ -56,11 +55,10 @@ export function Header() {
 
       <div
         aria-hidden="true"
-        className={`absolute inset-0 -z-10 border-b transition-colors duration-300 ${
-          scrolled
-            ? "border-[#D9D2C5]/15 bg-[#20201E]/92 backdrop-blur-md"
-            : "border-transparent bg-gradient-to-b from-[#20201E]/65 to-transparent"
-        }`}
+        className={`absolute inset-0 -z-10 border-b transition-colors duration-300 ${scrolled
+          ? "border-[#D9D2C5]/15 bg-[#20201E]/92 backdrop-blur-md"
+          : "border-transparent bg-gradient-to-b from-[#20201E]/65 to-transparent"
+          }`}
       />
 
       <div className="flex h-full items-center justify-between gap-4 px-4 sm:px-10 lg:px-8 xl:px-[5.27vw]">
@@ -70,9 +68,8 @@ export function Header() {
           className="flex min-w-0 items-center gap-2.5 sm:gap-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
         >
           <span
-            className={`relative block shrink-0 transition-all duration-300 ${
-              scrolled ? "h-10 w-10" : "h-10 w-10 lg:h-12 lg:w-12"
-            }`}
+            className={`relative block shrink-0 transition-all duration-300 ${scrolled ? "h-10 w-10" : "h-10 w-10 lg:h-12 lg:w-12"
+              }`}
           >
             <Image src={LOGO_SRC} alt="" fill priority sizes="48px" className="object-contain" style={LOGO_STYLE} />
           </span>
@@ -92,7 +89,7 @@ export function Header() {
           className={`${bookClass} min-h-[42px] gap-2.5 py-1 pl-4 pr-1 text-sm sm:min-h-[48px] sm:gap-3 sm:pl-5 sm:text-[15px]`}
         >
           <span className="whitespace-nowrap">
-            Book<span className="sr-only sm:not-sr-only">&nbsp;consultation</span>
+            Book<span className="sr-only sm:not-sr-only">&nbsp;Consultation</span>
           </span>
           <span
             aria-hidden="true"

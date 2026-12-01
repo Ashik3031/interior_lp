@@ -12,6 +12,7 @@ export type VillaLead = {
   leadId?: string;
   status?: LeadStatus;
   fullName: string;
+  email: string;
   phoneNumber: string;
   villaLocation: string;
   propertyType: string;
@@ -26,6 +27,7 @@ export type VillaLead = {
 
 export type LeadFormValues = {
   fullName: string;
+  email: string;
   phoneNumber: string;
   villaLocation: string;
   propertyType: string;
@@ -41,6 +43,7 @@ export type LeadFormErrors = Partial<Record<LeadFieldName, string>>;
 
 export const STEP_ONE_FIELDS: LeadFieldName[] = [
   "fullName",
+  "email",
   "phoneNumber",
   "villaLocation",
 ];
@@ -104,6 +107,17 @@ export function validatePhoneNumber(raw: string): string | null {
   return null;
 }
 
+export function validateEmail(raw: string): string | null {
+  const trimmed = raw.trim();
+  if (!trimmed) {
+    return "Please enter your email address.";
+  }
+  if (trimmed.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(trimmed)) {
+    return "Please enter a valid email address.";
+  }
+  return null;
+}
+
 export function validateLeadField(
   field: LeadFieldName,
   value: string
@@ -116,6 +130,9 @@ export function validateLeadField(
       if (trimmed.length < 2) return "Full name must be at least 2 characters.";
       if (trimmed.length > 100) return "Full name must be under 100 characters.";
       return undefined;
+    }
+    case "email": {
+      return validateEmail(trimmed) ?? undefined;
     }
     case "phoneNumber": {
       return validatePhoneNumber(trimmed) ?? undefined;
