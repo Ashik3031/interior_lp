@@ -1323,6 +1323,20 @@
     }
   }
 
+  .border-white\/80 {
+    border-color: #fffc;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .border-white\/80 {
+      border-color: color-mix(in oklab, var(--color-white) 80%, transparent);
+    }
+  }
+
+  .bg-\[\#25D366\] {
+    background-color: #25d366;
+  }
+
   .bg-\[\#20201E\] {
     background-color: #20201e;
   }
@@ -2325,8 +2339,8 @@
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
 
-  .shadow-\[0_14px_32px_-8px_rgba\(32\,32\,30\,0\.45\)\] {
-    --tw-shadow: 0 14px 32px -8px var(--tw-shadow-color, #20201e73);
+  .shadow-\[0_14px_32px_-8px_rgba\(37\,211\,102\,0\.45\)\] {
+    --tw-shadow: 0 14px 32px -8px var(--tw-shadow-color, #25d36673);
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
 
@@ -2728,6 +2742,10 @@
       border-color: #b49a70;
     }
 
+    .hover\:bg-\[\#1EBE5D\]:hover {
+      background-color: #1ebe5d;
+    }
+
     .hover\:bg-\[\#20201E\]:hover {
       background-color: #20201e;
     }
@@ -2895,6 +2913,10 @@
 
   .focus-visible\:outline-offset-4:focus-visible {
     outline-offset: 4px;
+  }
+
+  .focus-visible\:outline-\[\#25D366\]:focus-visible {
+    outline-color: #25d366;
   }
 
   .focus-visible\:outline-\[\#20201E\]:focus-visible {
