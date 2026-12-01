@@ -46,6 +46,12 @@
       "regex": "^/api/leads(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/api/leads(?:/)?$"
+    },
+    {
+      "page": "/thank-you",
+      "regex": "^/thank\\-you(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/thank\\-you(?:/)?$"
     }
   ],
   "dataRoutes": [],

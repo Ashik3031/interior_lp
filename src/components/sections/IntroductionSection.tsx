@@ -140,7 +140,7 @@ export function IntroductionSection() {
             <BeforeAfterComparison
               beforeSrc="https://res.cloudinary.com/dugtxybef/image/upload/v1796103288/Underwhelming_Modern_Villa_Living_Room_qconei.png"
               beforeAlt="Existing modern Dubai villa living room before Richman Interiors renovation"
-              afterSrc="https://res.cloudinary.com/dugtxybef/image/upload/v1796103288/Warm_Gold-Accented_Luxury_Living_Room_pwoikd.png"
+              afterSrc="https://res.cloudinary.com/dugtxybef/image/upload/v1796130128/Modern_Neutral_Luxury_Living_Room_mnk4cx.png"
               afterAlt="Transformed warm gold-accented luxury Dubai villa living room after Richman Interiors renovation"
               className="sm:rounded-[6px]"
             />

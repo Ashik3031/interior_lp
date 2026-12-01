@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
 import { COMPANY_INFO } from "@/data/campaignConfig";
+import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
 import { TrackingScripts } from "@/components/analytics/TrackingScripts";
 import "@/styles/globals.css";
 
@@ -103,6 +104,7 @@ export default function RootLayout({
           Skip to main content
         </a>
         {children}
+        <FloatingWhatsApp />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

@@ -1366,7 +1366,7 @@ function IntroductionSection() {
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$BeforeAfterComparison$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["BeforeAfterComparison"], {
                                 beforeSrc: "https://res.cloudinary.com/dugtxybef/image/upload/v1796103288/Underwhelming_Modern_Villa_Living_Room_qconei.png",
                                 beforeAlt: "Existing modern Dubai villa living room before Richman Interiors renovation",
-                                afterSrc: "https://res.cloudinary.com/dugtxybef/image/upload/v1796103288/Warm_Gold-Accented_Luxury_Living_Room_pwoikd.png",
+                                afterSrc: "https://res.cloudinary.com/dugtxybef/image/upload/v1796130128/Modern_Neutral_Luxury_Living_Room_mnk4cx.png",
                                 afterAlt: "Transformed warm gold-accented luxury Dubai villa living room after Richman Interiors renovation",
                                 className: "sm:rounded-[6px]"
                             }, void 0, false, {
@@ -1765,7 +1765,7 @@ const RENOVATION_SERVICES = [
         number: "04",
         title: "Luxury Bathrooms",
         description: "Premium surfaces, contemporary fixtures and spa-inspired finishes.",
-        image: "/images/service-bathroom.jpg",
+        image: "https://res.cloudinary.com/dugtxybef/image/upload/v1796130129/pexels-essentia-media-2154502099-33529508_-_Copy_ofqpas.jpg",
         imageAlt: "Renovated spa-inspired villa bathroom with natural stone surfaces and contemporary fixtures",
         imageWidth: 1000,
         imageHeight: 1250
@@ -1774,7 +1774,7 @@ const RENOVATION_SERVICES = [
         number: "05",
         title: "Custom Joinery & Storage",
         description: "Tailor-made wardrobes, cabinetry and functional storage solutions.",
-        image: "/images/service-joinery.jpg",
+        image: "https://res.cloudinary.com/dugtxybef/image/upload/v1796130129/pexels-huy-quang-nguy-n-18652822-6670657_futmzs.jpg",
         imageAlt: "Bespoke architectural joinery and custom cabinetry crafted and installed inside a Dubai villa",
         imageWidth: 1000,
         imageHeight: 1250
@@ -1783,7 +1783,7 @@ const RENOVATION_SERVICES = [
         number: "06",
         title: "Flooring, Lighting & Finishing",
         description: "Complete finishing details that bring the entire villa together.",
-        image: "/images/service-finishing.jpg",
+        image: "https://res.cloudinary.com/dugtxybef/image/upload/v1796130128/pexels-curtis-adams-1694007-12700440_gbyflg.jpg",
         imageAlt: "Refined villa flooring, recessed ceiling lighting and curated architectural finishing details",
         imageWidth: 1400,
         imageHeight: 933

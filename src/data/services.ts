@@ -60,7 +60,8 @@ export const RENOVATION_SERVICES: RenovationService[] = [
     title: "Luxury Bathrooms",
     description:
       "Premium surfaces, contemporary fixtures and spa-inspired finishes.",
-    image: "/images/service-bathroom.jpg",
+    image:
+      "https://res.cloudinary.com/dugtxybef/image/upload/v1796130129/pexels-essentia-media-2154502099-33529508_-_Copy_ofqpas.jpg",
     imageAlt:
       "Renovated spa-inspired villa bathroom with natural stone surfaces and contemporary fixtures",
     imageWidth: 1000,
@@ -71,7 +72,8 @@ export const RENOVATION_SERVICES: RenovationService[] = [
     title: "Custom Joinery & Storage",
     description:
       "Tailor-made wardrobes, cabinetry and functional storage solutions.",
-    image: "/images/service-joinery.jpg",
+    image:
+      "https://res.cloudinary.com/dugtxybef/image/upload/v1796130129/pexels-huy-quang-nguy-n-18652822-6670657_futmzs.jpg",
     imageAlt:
       "Bespoke architectural joinery and custom cabinetry crafted and installed inside a Dubai villa",
     imageWidth: 1000,
@@ -82,7 +84,8 @@ export const RENOVATION_SERVICES: RenovationService[] = [
     title: "Flooring, Lighting & Finishing",
     description:
       "Complete finishing details that bring the entire villa together.",
-    image: "/images/service-finishing.jpg",
+    image:
+      "https://res.cloudinary.com/dugtxybef/image/upload/v1796130128/pexels-curtis-adams-1694007-12700440_gbyflg.jpg",
     imageAlt:
       "Refined villa flooring, recessed ceiling lighting and curated architectural finishing details",
     imageWidth: 1400,

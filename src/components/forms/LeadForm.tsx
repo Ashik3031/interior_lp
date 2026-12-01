@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useId, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import { LAST_SUBMISSION_STORAGE_KEY } from "@/components/sections/ThankYouSummary";
 import { CAMPAIGN_CONFIG, COMPANY_INFO, HERO_COPY } from "@/data/campaignConfig";
 import {
   ALL_DUBAI_COMMUNITY_GROUPS,
@@ -44,7 +46,6 @@ type FormStep = 1 | 2;
 type SubmissionStatus =
   | { state: "idle" }
   | { state: "submitting" }
-  | { state: "success"; lead: VillaLead; persistedToCrm: boolean }
   | { state: "error"; message: string };
 
 /* ---------- Design tokens (single place to tweak the look) ---------- */
@@ -234,6 +235,7 @@ function SelectBox({
 
 /* ---------- Main component ---------- */
 export function LeadForm() {
+  const router = useRouter();
   const formHeadingId = useId();
   const baseId = useId();
   const formRef = useRef<HTMLFormElement>(null);
@@ -457,11 +459,23 @@ export function LeadForm() {
       };
 
       trackLeadSubmission(completedLead);
-      setStatus({
-        state: "success",
-        lead: completedLead,
-        persistedToCrm: Boolean(result.persistedToCrm),
-      });
+
+      try {
+        window.sessionStorage.setItem(
+          LAST_SUBMISSION_STORAGE_KEY,
+          JSON.stringify({
+            propertyType: completedLead.propertyType,
+            villaLocation: completedLead.villaLocation,
+            renovationScope: completedLead.renovationScope,
+            expectedBudget: completedLead.expectedBudget,
+            projectTimeline: completedLead.projectTimeline,
+          })
+        );
+      } catch {
+        // Ignore storage errors in restricted browsing modes
+      }
+
+      router.push("/thank-you");
     } catch (error) {
       const message =
         error instanceof Error
@@ -482,91 +496,6 @@ export function LeadForm() {
       await handleSubmitStepTwo();
     }
   };
-
-  /* ---------- Success state ---------- */
-  if (status.state === "success") {
-    const whatsappPrefill = encodeURIComponent(
-      `Hello Richman Interiors, I just submitted a villa consultation request (${status.lead.propertyType}, ${status.lead.villaLocation}, ${status.lead.renovationScope}).`
-    );
-
-    return (
-      <div role="status" aria-live="polite" className={cardClass}>
-        <span
-          aria-hidden="true"
-          className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-[#B49A70] text-[#20201E]"
-        >
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-            <path
-              d="M3.5 8.5l3 3 6-7"
-              stroke="currentColor"
-              strokeWidth="1.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
-        </span>
-
-        <p className="text-[12px] text-[#77746D]">
-          Consultation request received
-        </p>
-        <h2 className="mt-1 text-[1.65rem] font-medium leading-tight tracking-tight text-[#20201E]">
-          Thank you, {status.lead.fullName}.
-        </h2>
-        <p className="mt-3 text-[13px] leading-relaxed text-[#77746D]">
-          Our villa renovation team has received your enquiry for your{" "}
-          <strong className="font-semibold text-[#20201E]">
-            {status.lead.propertyType}
-          </strong>{" "}
-          property in{" "}
-          <strong className="font-semibold text-[#20201E]">
-            {status.lead.villaLocation}
-          </strong>{" "}
-          ({status.lead.renovationScope}).
-        </p>
-
-        <div className="mt-5 rounded-xl border border-[#D9D2C5] bg-[#F7F5F0] p-4 text-[13px] leading-relaxed text-[#77746D]">
-          <p className="font-semibold text-[#20201E]">Next step</p>
-          <p className="mt-1">
-            A dedicated renovation specialist will contact you on{" "}
-            <span className="font-semibold text-[#20201E]">
-              {status.lead.phoneNumber}
-            </span>{" "}
-            to arrange your complimentary site assessment and discuss your
-            requirements.
-          </p>
-        </div>
-
-        <div className="mt-5 flex flex-col gap-2.5">
-          <a
-            href={`${COMPANY_INFO.whatsappBaseUrl}?text=${whatsappPrefill}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => trackWhatsAppClick("form_thank_you")}
-            className={pillPrimary}
-          >
-            <span>Message on WhatsApp</span>
-            <ArrowBadge />
-          </a>
-          <button
-            type="button"
-            className={pillOutline}
-            onClick={() => {
-              setValues(INITIAL_VALUES);
-              setErrors({});
-              setTouched({});
-              leadIdRef.current = null;
-              pendingSavePromiseRef.current = null;
-              setLeadId(null);
-              setStep(1);
-              setStatus({ state: "idle" });
-            }}
-          >
-            Submit another enquiry
-          </button>
-        </div>
-      </div>
-    );
-  }
 
   const isBusy = status.state === "submitting";
 

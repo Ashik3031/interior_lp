@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { Instrument_Sans } from "next/font/google";
 import { COMPANY_INFO } from "@/data/campaignConfig";
 import { trackCTAClick, trackWhatsAppClick } from "@/lib/analytics";
@@ -16,10 +17,10 @@ const LOGO_FILTER_ID = "rtm-logo-key-footer";
 const LOGO_STYLE = { filter: `url(#${LOGO_FILTER_ID})` };
 
 const FOOTER_NAV_LINKS = [
-  { label: "Services", href: "#services" },
-  { label: "Our process", href: "#our-process" },
-  { label: "Communities", href: "#communities" },
-  { label: "FAQs", href: "#faqs" },
+  { label: "Services", href: "/#services" },
+  { label: "Our process", href: "/#our-process" },
+  { label: "Communities", href: "/#communities" },
+  { label: "FAQs", href: "/#faqs" },
 ] as const;
 
 const SOCIAL_LINKS = [
@@ -57,8 +58,8 @@ export function Footer() {
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Brand summary */}
           <div className="lg:col-span-5">
-            <a
-              href="#top"
+            <Link
+              href="/#top"
               aria-label="Richman Interiors — Back to top"
               className={`inline-flex items-center gap-3 focus-visible:outline-offset-4 ${focusRing}`}
             >
@@ -80,7 +81,7 @@ export function Footer() {
                   Interiors
                 </span>
               </span>
-            </a>
+            </Link>
 
             <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-[#D9D2C5]/80">
               Luxury villa renovation, bespoke interior design, and full
@@ -88,8 +89,8 @@ export function Footer() {
               communities.
             </p>
 
-            <a
-              href="#consultation-form"
+            <Link
+              href="/#consultation-form"
               onClick={() => trackCTAClick("Book Consultation", "footer")}
               className={`${bookClass} mt-7 min-h-[48px] gap-3 py-1 pl-5 pr-1 text-[15px]`}
             >
@@ -102,7 +103,7 @@ export function Footer() {
                   <path d="M0 7h18M12 1l6 6-6 6" />
                 </svg>
               </span>
-            </a>
+            </Link>
           </div>
 
           {/* Navigation */}
@@ -111,9 +112,9 @@ export function Footer() {
             <ul className="mt-3 space-y-0.5">
               {FOOTER_NAV_LINKS.map((link) => (
                 <li key={link.href}>
-                  <a href={link.href} className={pillLink}>
+                  <Link href={link.href} className={pillLink}>
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
