@@ -95,22 +95,22 @@ export default function RootLayout({
       lang="en"
       className={`${cormorant.variable} ${manrope.variable} antialiased`}
     >
-        <body className="min-h-screen bg-[#F8F6F1] font-sans text-[#252522] selection:bg-[#C4A15C] selection:text-[#252522]">
-          <a
-            href="#main-content"
-            className="visually-hidden focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-[#252522] focus:px-4 focus:py-3 focus:text-xs focus:font-semibold focus:uppercase focus:tracking-widest focus:text-[#F8F6F1]"
-          >
-            Skip to main content
-          </a>
-          {children}
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify(localBusinessSchema),
-            }}
-          />
-          <TrackingScripts />
-        </body>
+      <body className="min-h-screen bg-[#F7F5F0] font-sans text-[#20201E] selection:bg-[#B49A70] selection:text-[#20201E]">
+        <a
+          href="#main-content"
+          className="visually-hidden focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-[#20201E] focus:px-4 focus:py-3 focus:text-xs focus:font-semibold focus:uppercase focus:tracking-widest focus:text-[#F7F5F0]"
+        >
+          Skip to main content
+        </a>
+        {children}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(localBusinessSchema),
+          }}
+        />
+        <TrackingScripts />
+      </body>
     </html>
   );
 }

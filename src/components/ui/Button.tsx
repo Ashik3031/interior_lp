@@ -18,11 +18,11 @@ type AnchorElementProps = BaseProps &
 
 const VARIANT_CLASSES: Record<NonNullable<BaseProps["variant"]>, string> = {
   primary:
-    "bg-[#C4A15C] text-[#252522] hover:bg-[#AA8847] focus-visible:outline-[#252522]",
+    "bg-[#B49A70] text-[#20201E] hover:bg-[#20201E] hover:text-[#F7F5F0] focus-visible:outline-[#20201E]",
   "outline-dark":
-    "border border-[#252522]/30 bg-transparent text-[#252522] hover:border-[#AA8847] hover:bg-[#EEE8DE]/70 focus-visible:outline-[#252522]",
+    "border border-[#D9D2C5] bg-transparent text-[#20201E] hover:border-[#B49A70] hover:bg-[#F7F5F0] focus-visible:outline-[#20201E]",
   secondary:
-    "bg-[#252522] text-[#F8F6F1] hover:bg-[#AA8847] hover:text-[#252522] focus-visible:outline-[#252522]",
+    "bg-[#20201E] text-[#F7F5F0] hover:bg-[#B49A70] hover:text-[#20201E] focus-visible:outline-[#20201E]",
 };
 
 export function Button({

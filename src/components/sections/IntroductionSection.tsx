@@ -5,12 +5,12 @@ import { IntroductionMotion } from "@/components/sections/IntroductionMotion";
 
 const sans = Instrument_Sans({ subsets: ["latin"], display: "swap" });
 
-const MUTED = "text-[#B3B3B3]";
+const MUTED = "text-[#77746D]";
 const SHELL = "px-6 sm:px-10 lg:px-[5.27vw]";
 // Left label column and right content column, matching the reference proportions.
 const GRID = "grid gap-y-8 lg:grid-cols-[725fr_976fr]";
 
-/** Black lead and grey tail: split after the first sentence, otherwise near the middle. */
+/** Charcoal lead and muted grey tail: split after the first sentence, otherwise near the middle. */
 function splitTone(text: string): [string, string] {
   const sentence = text.match(/^(.+?[.!?:—])\s+(.+)$/);
   if (sentence) return [sentence[1], sentence[2]];
@@ -29,27 +29,37 @@ export function IntroductionSection() {
     <section
       id="introduction"
       aria-labelledby="intro-heading"
-      className={`${sans.className} bg-white py-20 text-black lg:py-36`}
+      className={`${sans.className} bg-[#FFFFFF] py-20 text-[#20201E] lg:py-36`}
     >
       <IntroductionMotion>
         <div className={SHELL}>
+          <div data-reveal className="mb-10 border-b border-[#D9D2C5] pb-8 lg:mb-14 lg:pb-10">
+            <h2
+              id="intro-heading"
+              className="text-[clamp(1.75rem,3vw,3.25rem)] font-medium uppercase leading-[1.08] tracking-[-0.025em] text-[#20201E]"
+            >
+              LUXURY VILLA RENOVATION{" "}
+              <span className="text-[#B49A70]">IN DUBAI</span>
+            </h2>
+          </div>
+
           {/* Block 1: small label, large two-tone statement */}
           <div className={GRID}>
-            <p className="text-base font-semibold lg:pt-3 lg:text-[clamp(1rem,1.05vw,1.25rem)]">
+            <p className="text-base font-semibold text-[#B49A70] lg:pt-3 lg:text-[clamp(1rem,1.05vw,1.25rem)]">
               Private Villa Living
             </p>
 
             <div data-reveal>
               <div className="text-[clamp(1.875rem,2.85vw,3.5rem)] font-medium leading-[1.2] tracking-[-0.025em]">
-                <h2 id="intro-heading" className="inline font-medium">
+                <h3 className="inline font-medium">
                   {heading}
                   {/[.!?]$/.test(heading) ? "" : "."}
-                </h2>{" "}
+                </h3>{" "}
                 {lead && <p className={`inline ${MUTED}`}>{lead}</p>}
               </div>
 
               {rest.length > 0 && (
-                <div className="mt-8 max-w-2xl space-y-4 text-lg leading-relaxed text-[#6B6B6B]">
+                <div className="mt-8 max-w-2xl space-y-4 text-lg leading-relaxed text-[#77746D]">
                   {rest.map((paragraph) => (
                     <p key={paragraph}>{paragraph}</p>
                   ))}
@@ -63,13 +73,13 @@ export function IntroductionSection() {
         <div className="mt-14 lg:mt-[100px]">
           <div className={SHELL}>
             <div data-reveal className={GRID}>
-              <p className="text-base font-semibold text-[#8A6B32] lg:pt-3 lg:text-[clamp(1rem,1.05vw,1.25rem)]">
+              <p className="text-base font-semibold text-[#B49A70] lg:pt-3 lg:text-[clamp(1rem,1.05vw,1.25rem)]">
                 Before &amp; After
               </p>
 
-              <h3 className="text-[clamp(2rem,3.4vw,4rem)] font-medium leading-[1.06] tracking-[-0.03em] text-black">
+              <h3 className="text-[clamp(2rem,3.4vw,4rem)] font-medium leading-[1.06] tracking-[-0.03em] text-[#20201E]">
                 Your Existing Villa.
-                <span className="block text-[#B99754]">
+                <span className="block text-[#B49A70]">
                   A Completely New Experience.
                 </span>
               </h3>
@@ -101,7 +111,7 @@ export function IntroductionSection() {
 
               <a
                 href="#services"
-                className="group mt-10 inline-flex h-[58px] items-center gap-4 rounded-full bg-[#171918] px-8 text-[17px] font-semibold text-white transition-colors hover:bg-black focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
+                className="group mt-10 inline-flex h-[58px] items-center gap-4 rounded-full bg-[#20201E] px-8 text-[17px] font-semibold text-[#F7F5F0] transition-colors hover:bg-[#B49A70] hover:text-[#20201E] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20201E]"
               >
                 {ctaLabel}
                 <svg aria-hidden="true" viewBox="0 0 20 14" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-3.5 w-5 transition-transform group-hover:translate-x-1 motion-reduce:transition-none">
@@ -110,12 +120,12 @@ export function IntroductionSection() {
               </a>
             </div>
 
-            <ol role="list" className="border-t border-[#EBEBEB]">
+            <ol role="list" className="border-t border-[#D9D2C5]">
               {painPoints.map((point, i) => {
                 const [first, second] = splitTone(point);
                 return (
-                  <li key={point} data-reveal className="flex border-b border-[#EBEBEB] py-8">
-                    <span aria-hidden="true" className={`w-12 shrink-0 self-center text-base tabular-nums lg:w-[70px] lg:text-xl ${MUTED}`}>
+                  <li key={point} data-reveal className="flex border-b border-[#D9D2C5] py-8">
+                    <span aria-hidden="true" className="w-12 shrink-0 self-center text-base tabular-nums text-[#B49A70] lg:w-[70px] lg:text-xl">
                       {String(i + 1).padStart(2, "0")}
                     </span>
                     <p className="text-[clamp(1.5rem,2.32vw,2.75rem)] font-medium leading-[1.17] tracking-[-0.025em]">

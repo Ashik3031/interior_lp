@@ -19,7 +19,7 @@ export function ImageReveal({
 }: ImageRevealProps) {
   return (
     <div
-      className={`relative overflow-hidden bg-[#EEE8DE] ${aspectClass} ${zoomOnHover ? "editorial-image-zoom" : ""
+      className={`relative overflow-hidden bg-[#D9D2C5]/40 ${aspectClass} ${zoomOnHover ? "editorial-image-zoom" : ""
         } ${revealOnScroll ? "scroll-image-reveal" : ""} ${wrapperClassName}`}
     >
       <Image

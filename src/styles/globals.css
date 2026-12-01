@@ -4,15 +4,15 @@
   --font-sans: var(--font-manrope), "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
 
-  --color-primary-bg: #F8F6F1;
+  --color-primary-bg: #F7F5F0;
   --color-secondary-bg: #FFFFFF;
-  --color-warm-beige: #EEE8DE;
-  --color-champagne: #C4A15C;
-  --color-gold-hover: #AA8847;
-  --color-gold-text: #8A6B32;
-  --color-primary-text: #252522;
-  --color-secondary-text: #716E68;
-  --color-border-subtle: #E4DED4;
+  --color-warm-beige: #D9D2C5;
+  --color-champagne: #B49A70;
+  --color-gold-hover: #B49A70;
+  --color-gold-text: #77746D;
+  --color-primary-text: #20201E;
+  --color-secondary-text: #77746D;
+  --color-border-subtle: #D9D2C5;
 }
 
 @layer base {

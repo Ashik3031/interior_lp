@@ -22,17 +22,17 @@ export function FAQSection() {
     <section
       id="faqs"
       aria-labelledby="faq-heading"
-      className={`${sans.className} bg-white py-20 text-black lg:py-36`}
+      className={`${sans.className} bg-[#F7F5F0] py-20 text-[#20201E] lg:py-36`}
     >
       <IntroductionMotion>
         <div className="grid gap-14 px-6 sm:px-10 lg:grid-cols-[725fr_976fr] lg:gap-0 lg:px-[5.27vw]">
           {/* LEFT: heading and contact prompt */}
           <div className="self-start lg:sticky lg:top-28 lg:pr-16">
-            <p className="mb-5 text-base font-semibold">{eyebrow}</p>
+            <p className="mb-5 text-base font-semibold text-[#B49A70]">{eyebrow}</p>
             <h2 id="faq-heading" className="max-w-[15ch] text-[clamp(2.5rem,3.7vw,4.5rem)] font-medium leading-[1.03] tracking-[-0.035em]">
-              {headingLead} <span className="text-[#B3B3B3]">{headingTail}</span>
+              {headingLead} <span className="text-[#77746D]">{headingTail}</span>
             </h2>
-            <p className="mt-8 max-w-lg text-lg leading-relaxed text-[#6B6B6B]">
+            <p className="mt-8 max-w-lg text-lg leading-relaxed text-[#77746D]">
               {description}
             </p>
 
@@ -40,7 +40,7 @@ export function FAQSection() {
               Have a specific question about your villa layout or developer
               community?
             </p>
-            <a href="#consultation-form" className="group mt-6 inline-flex min-h-[58px] items-center gap-4 rounded-full bg-[#171918] px-8 py-3 text-[17px] font-semibold text-white transition-colors hover:bg-black focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black">
+            <a href="#consultation-form" className="group mt-6 inline-flex min-h-[58px] items-center gap-4 rounded-full bg-[#20201E] px-8 py-3 text-[17px] font-semibold text-[#F7F5F0] transition-colors hover:bg-[#B49A70] hover:text-[#20201E] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20201E]">
               Speak with our renovation team
               <svg aria-hidden="true" viewBox="0 0 20 14" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-3.5 w-5 shrink-0 transition-transform group-hover:translate-x-1 motion-reduce:transition-none">
                 <path d="M0 7h18M12 1l6 6-6 6" />
@@ -50,34 +50,34 @@ export function FAQSection() {
 
           {/* RIGHT: native accordion. Answers stay in the HTML and work without JavaScript.
               The shared "name" keeps one item open at a time in current browsers. */}
-          <div className="self-start border-t border-[#EBEBEB]">
+          <div className="self-start border-t border-[#D9D2C5]">
             {FAQS.map((faq, index) => (
               <details
                 key={faq.id}
                 name="richman-faq"
                 open={index === 0}
-                className="group border-b border-[#EBEBEB]"
+                className="group border-b border-[#D9D2C5]"
               >
-                <summary className="flex cursor-pointer list-none items-center gap-4 py-7 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black lg:gap-0 lg:py-9 [&::-webkit-details-marker]:hidden">
-                  <span aria-hidden="true" className="w-8 shrink-0 text-base tabular-nums text-[#B3B3B3] group-open:text-black lg:w-[70px] lg:text-xl">
+                <summary className="flex cursor-pointer list-none items-center gap-4 py-7 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B49A70] lg:gap-0 lg:py-9 [&::-webkit-details-marker]:hidden">
+                  <span aria-hidden="true" className="w-8 shrink-0 text-base tabular-nums text-[#77746D] group-open:text-[#B49A70] lg:w-[70px] lg:text-xl">
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <h3 className="flex-1 text-[clamp(1.25rem,1.8vw,2.125rem)] font-medium leading-[1.2] tracking-[-0.025em]">
                     {faq.question}
                   </h3>
                   {/* Plus that turns into a cross when open */}
-                  <span aria-hidden="true" className="ml-2 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#E2E2E0] transition-[background-color,color,rotate] duration-300 group-open:rotate-45 group-open:border-[#171918] group-open:bg-[#171918] group-open:text-white motion-reduce:transition-none lg:ml-8 lg:h-14 lg:w-14">
+                  <span aria-hidden="true" className="ml-2 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#D9D2C5] transition-[background-color,color,rotate] duration-300 group-open:rotate-45 group-open:border-[#B49A70] group-open:bg-[#B49A70] group-open:text-[#20201E] motion-reduce:transition-none lg:ml-8 lg:h-14 lg:w-14">
                     <svg viewBox="0 0 16 16" stroke="currentColor" strokeWidth="1.5" className="h-4 w-4">
                       <path d="M8 1v14M1 8h14" />
                     </svg>
                   </span>
                 </summary>
-                <div className="space-y-4 pb-8 pl-12 pr-4 text-lg leading-relaxed text-[#5F5F5C] lg:pb-10 lg:pl-[70px] lg:pr-24">
+                <div className="space-y-4 pb-8 pl-12 pr-4 text-lg leading-relaxed text-[#77746D] lg:pb-10 lg:pl-[70px] lg:pr-24">
                   {faq.paragraphs.map((paragraph, pIndex) => (
                     <p key={pIndex}>{paragraph}</p>
                   ))}
                   {faq.bullets && faq.bullets.length > 0 ? (
-                    <ul className="list-disc space-y-2 pl-5 text-base text-[#5F5F5C]">
+                    <ul className="list-disc space-y-2 pl-5 text-base text-[#77746D]">
                       {faq.bullets.map((bullet, bIndex) => (
                         <li key={bIndex}>{bullet}</li>
                       ))}
@@ -85,7 +85,7 @@ export function FAQSection() {
                   ) : null}
                   {faq.closing ? <p>{faq.closing}</p> : null}
                   {faq.note ? (
-                    <p className="border-l-2 border-[#C4A15C] pl-4 text-base text-[#171918]">
+                    <p className="border-l-2 border-[#B49A70] pl-4 text-base text-[#20201E]">
                       {faq.note}
                     </p>
                   ) : null}

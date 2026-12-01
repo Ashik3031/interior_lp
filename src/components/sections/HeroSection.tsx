@@ -10,7 +10,7 @@ export function HeroSection() {
     <section
       id="top"
       aria-labelledby="hero-heading"
-      className={`${sans.className} relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-[#171918] text-white lg:min-h-[max(660px,100svh)]`}
+      className={`${sans.className} relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-[#20201E] text-white lg:min-h-[max(660px,100svh)]`}
     >
       {/* Full-screen contemporary golden-hour Dubai villa architectural background */}
       <div className="absolute inset-0">
@@ -34,23 +34,18 @@ export function HeroSection() {
           {/* Left column: Editorial headline, paragraphs & CTA */}
           <div className="lg:col-span-6 xl:col-span-7">
             <div className="hero-animate-heading">
-              <p className="inline-flex items-center gap-3 rounded-full border border-white/25 bg-black/25 px-5 py-2.5 text-sm font-medium backdrop-blur-md">
-                <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-white" />
-                {HERO_COPY.eyebrow}
-              </p>
-
               <h1
                 id="hero-heading"
-                className="mt-6 text-[clamp(2.5rem,min(4.6vw,9.5vh),6rem)] font-medium leading-[1] tracking-[-0.045em]"
+                className="text-[clamp(2.5rem,min(4.6vw,9.5vh),6rem)] font-medium leading-[1] tracking-[-0.045em]"
               >
                 <span className="block">Your Existing Villa.</span>
                 A Completely New{" "}
-                <span className="text-white/55">Experience.</span>
+                <span className="text-[#B49A70]">Experience.</span>
               </h1>
             </div>
 
             <div className="hero-animate-copy">
-              <div className="mt-5 max-w-xl space-y-2 text-base leading-relaxed text-white/85 lg:text-lg">
+              <div className="mt-5 max-w-xl space-y-2 text-base leading-relaxed text-[#F7F5F0]/85 lg:text-lg">
                 {HERO_COPY.paragraphs.map((paragraph, idx) => (
                   <p key={idx}>{paragraph}</p>
                 ))}
@@ -59,10 +54,10 @@ export function HeroSection() {
               <div className="mt-6">
                 <a
                   href="#introduction"
-                  className="group inline-flex min-h-[62px] items-center gap-6 rounded-full bg-white py-1.5 pl-7 pr-1.5 text-base font-semibold text-[#171918] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                  className="group inline-flex min-h-[62px] items-center gap-6 rounded-full bg-[#B49A70] py-1.5 pl-7 pr-1.5 text-base font-semibold text-[#20201E] transition-colors hover:bg-[#F7F5F0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B49A70]"
                 >
                   <span>Explore the villa experience</span>
-                  <span aria-hidden="true" className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#171918] text-white transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none">
+                  <span aria-hidden="true" className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#20201E] text-[#F7F5F0] transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none">
                     <svg viewBox="0 0 20 12" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-3 w-5">
                       <path d="M0 6h18M13 1l5 5-5 5" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>

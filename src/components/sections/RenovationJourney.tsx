@@ -156,7 +156,7 @@ export function RenovationJourney() {
       ref={sectionRef}
       id="our-process"
       aria-labelledby="process-heading"
-      className={`${sans.className} group/journey bg-white text-black`}
+      className={`${sans.className} group/journey bg-[#FFFFFF] text-[#20201E]`}
     >
       <div
         data-stage
@@ -191,25 +191,25 @@ export function RenovationJourney() {
             "
           >
             <div>
-              <p className="mb-4 text-sm font-semibold sm:text-base">
-                Our process
-              </p>
+                <p className="mb-4 text-sm font-semibold text-[#B49A70] sm:text-base">
+                  Our process
+                </p>
 
-              <h2
-                id="process-heading"
-                className="
+                <h2
+                  id="process-heading"
+                  className="
                   max-w-[18ch]
                   text-[clamp(2.1rem,5.5vw,4.5rem)]
                   font-medium
                   leading-[1.03]
                   tracking-[-0.045em]
                 "
-              >
-                Your villa transformation,{" "}
-                <span className="text-[#B3B3B3]">
-                  step by step.
-                </span>
-              </h2>
+                >
+                  Your villa transformation,{" "}
+                    <span className="text-[#77746D]">
+                      step by step.
+                    </span>
+                </h2>
             </div>
           </header>
 
@@ -267,9 +267,9 @@ export function RenovationJourney() {
                       flex-col
                       justify-between
                       overflow-hidden
-                      bg-[#F3F3F1]
+                      bg-[#F7F5F0]
                       p-6
-                      text-black
+                      text-[#20201E]
                       transition-[background-color,color,scale]
                       duration-500
 
@@ -288,8 +288,8 @@ export function RenovationJourney() {
                       lg:group-data-[pinned=true]/journey:w-[46vw]
 
                       group-data-[pinned=true]/journey:aria-[current=step]:scale-100
-                      group-data-[pinned=true]/journey:aria-[current=step]:bg-[#171918]
-                      group-data-[pinned=true]/journey:aria-[current=step]:text-white
+                      group-data-[pinned=true]/journey:aria-[current=step]:bg-[#20201E]
+                      group-data-[pinned=true]/journey:aria-[current=step]:text-[#F7F5F0]
                     "
                   >
                     {/* Background image */}
@@ -411,7 +411,7 @@ export function RenovationJourney() {
               className="
                 h-px
                 flex-1
-                bg-[#E2E2E0]
+                bg-[#D9D2C5]
               "
             >
               <span
@@ -420,7 +420,7 @@ export function RenovationJourney() {
                   block
                   h-full
                   origin-left
-                  bg-black
+                  bg-[#B49A70]
                 "
               />
             </span>
@@ -436,11 +436,11 @@ export function RenovationJourney() {
             >
               {JOURNEY_STEPS[activeIndex]?.number}
 
-              <span className="text-[#B3B3B3]">
-                {" "}
-                / {JOURNEY_STEPS[total - 1]?.number}
+                <span className="text-[#77746D]">
+                  {" "}
+                  / {JOURNEY_STEPS[total - 1]?.number}
+                </span>
               </span>
-            </span>
           </div>
         </div>
       </div>

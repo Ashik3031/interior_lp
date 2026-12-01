@@ -192,21 +192,20 @@ const INITIAL_VALUES = {
     projectTimeline: "1–3 months",
     honeypot: ""
 };
-/* ---------- Design tokens (single place to tweak the look) ---------- */ const INK = "#161616";
-const cardClass = "rounded-2xl bg-white p-5 text-[#161616] shadow-[0_24px_60px_-20px_rgba(0,0,0,0.45)] sm:p-6";
-const labelClass = "mb-1.5 block text-[12px] font-medium text-[#3A3A3A]";
-const inputBase = "w-full rounded-xl border bg-[#F2F1EF] px-4 py-3 text-sm text-[#161616] placeholder:text-[#8E8C88] outline-none transition-colors";
-const inputOk = "border-transparent focus:border-[#161616] focus:ring-1 focus:ring-[#161616]";
+/* ---------- Design tokens (single place to tweak the look) ---------- */ const cardClass = "rounded-2xl border border-[#D9D2C5] bg-[#FFFFFF] p-5 text-[#20201E] shadow-[0_24px_60px_-20px_rgba(0,0,0,0.45)] sm:p-6";
+const labelClass = "mb-1.5 block text-[12px] font-medium text-[#20201E]";
+const inputBase = "w-full rounded-xl border bg-[#F7F5F0] px-4 py-3 text-sm text-[#20201E] placeholder:text-[#77746D] outline-none transition-colors";
+const inputOk = "border-[#D9D2C5] focus:border-[#B49A70] focus:ring-1 focus:ring-[#B49A70]";
 const inputErr = "border-[#C0392B] focus:border-[#C0392B] focus:ring-1 focus:ring-[#C0392B]";
-const chipBase = "flex min-h-[42px] cursor-pointer flex-col items-center justify-center rounded-full border px-3 py-1 text-center text-xs font-medium leading-tight transition-colors duration-150 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[#161616]";
-const chipOn = "border-[#161616] bg-[#161616] text-white";
-const chipOff = "border-[#E4E2DE] bg-white text-[#3A3A3A] hover:border-[#161616]";
-const pillPrimary = "group relative flex min-h-[48px] w-full items-center rounded-full bg-[#161616] pl-5 pr-1.5 text-sm font-semibold text-white transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60";
-const pillOutline = "flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full border border-[#E4E2DE] bg-white px-5 text-sm font-semibold text-[#161616] transition-colors hover:border-[#161616] disabled:cursor-not-allowed disabled:opacity-60";
+const chipBase = "flex min-h-[42px] cursor-pointer flex-col items-center justify-center rounded-full border px-3 py-1 text-center text-xs font-medium leading-tight transition-colors duration-150 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[#B49A70]";
+const chipOn = "border-[#20201E] bg-[#20201E] text-[#F7F5F0]";
+const chipOff = "border-[#D9D2C5] bg-[#FFFFFF] text-[#20201E] hover:border-[#B49A70]";
+const pillPrimary = "group relative flex min-h-[48px] w-full items-center rounded-full bg-[#B49A70] pl-5 pr-1.5 text-sm font-semibold text-[#20201E] transition-colors hover:bg-[#20201E] hover:text-[#F7F5F0] disabled:cursor-not-allowed disabled:opacity-60";
+const pillOutline = "flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full border border-[#D9D2C5] bg-[#FFFFFF] px-5 text-sm font-semibold text-[#20201E] transition-colors hover:border-[#B49A70] disabled:cursor-not-allowed disabled:opacity-60";
 /* ---------- Small presentational helpers ---------- */ function ArrowBadge() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
         "aria-hidden": "true",
-        className: "ml-auto flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-[#161616]",
+        className: "ml-auto flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#20201E] text-[#F7F5F0] transition-colors group-hover:bg-[#B49A70] group-hover:text-[#20201E]",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
             width: "16",
             height: "16",
@@ -220,17 +219,17 @@ const pillOutline = "flex min-h-[48px] w-full items-center justify-center gap-2 
                 strokeLinejoin: "round"
             }, void 0, false, {
                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                lineNumber: 83,
+                lineNumber: 81,
                 columnNumber: 9
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/forms/LeadForm.tsx",
-            lineNumber: 82,
+            lineNumber: 80,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/forms/LeadForm.tsx",
-        lineNumber: 78,
+        lineNumber: 76,
         columnNumber: 5
     }, this);
 }
@@ -238,11 +237,11 @@ _c = ArrowBadge;
 function RequiredMark() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
         "aria-hidden": "true",
-        className: "ml-0.5 text-[#8E8C88]",
+        className: "ml-0.5 text-[#B49A70]",
         children: "*"
     }, void 0, false, {
         fileName: "[project]/src/components/forms/LeadForm.tsx",
-        lineNumber: 97,
+        lineNumber: 95,
         columnNumber: 5
     }, this);
 }
@@ -255,7 +254,7 @@ function FieldError({ message }) {
         children: message
     }, void 0, false, {
         fileName: "[project]/src/components/forms/LeadForm.tsx",
-        lineNumber: 106,
+        lineNumber: 104,
         columnNumber: 5
     }, this);
 }
@@ -282,14 +281,14 @@ function ProgressBar({ step }) {
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                             "aria-hidden": "true",
-                            className: `block h-[3px] w-full rounded-full transition-colors duration-300 ${active ? "bg-[#161616]" : "bg-[#E4E2DE]"}`
+                            className: `block h-[3px] w-full rounded-full transition-colors duration-300 ${active ? "bg-[#B49A70]" : "bg-[#D9D2C5]"}`
                         }, void 0, false, {
                             fileName: "[project]/src/components/forms/LeadForm.tsx",
-                            lineNumber: 123,
+                            lineNumber: 121,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                            className: `mt-2 block text-[11px] ${step === n ? "font-medium text-[#161616]" : "text-[#8E8C88]"}`,
+                            className: `mt-2 block text-[11px] ${step === n ? "font-medium text-[#20201E]" : "text-[#77746D]"}`,
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     className: "mr-1.5 tabular-nums",
@@ -299,31 +298,31 @@ function ProgressBar({ step }) {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                    lineNumber: 132,
+                                    lineNumber: 130,
                                     columnNumber: 17
                                 }, this),
                                 label
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/forms/LeadForm.tsx",
-                            lineNumber: 128,
+                            lineNumber: 126,
                             columnNumber: 15
                         }, this)
                     ]
                 }, n, true, {
                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                    lineNumber: 122,
+                    lineNumber: 120,
                     columnNumber: 13
                 }, this);
             })
         }, void 0, false, {
             fileName: "[project]/src/components/forms/LeadForm.tsx",
-            lineNumber: 115,
+            lineNumber: 113,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/forms/LeadForm.tsx",
-        lineNumber: 114,
+        lineNumber: 112,
         columnNumber: 5
     }, this);
 }
@@ -338,13 +337,13 @@ function TextField({ id, name, label, onChange, error, ...rest }) {
                     label,
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RequiredMark, {}, void 0, false, {
                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                        lineNumber: 169,
+                        lineNumber: 167,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                lineNumber: 167,
+                lineNumber: 165,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -358,7 +357,7 @@ function TextField({ id, name, label, onChange, error, ...rest }) {
                 ...rest
             }, void 0, false, {
                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                lineNumber: 171,
+                lineNumber: 169,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -367,18 +366,18 @@ function TextField({ id, name, label, onChange, error, ...rest }) {
                     message: error
                 }, void 0, false, {
                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                    lineNumber: 182,
+                    lineNumber: 180,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                lineNumber: 181,
+                lineNumber: 179,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/forms/LeadForm.tsx",
-        lineNumber: 166,
+        lineNumber: 164,
         columnNumber: 5
     }, this);
 }
@@ -393,13 +392,13 @@ function SelectBox({ id, name, label, value, onChange, onBlur, error, children }
                     label,
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RequiredMark, {}, void 0, false, {
                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                        lineNumber: 213,
+                        lineNumber: 211,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                lineNumber: 211,
+                lineNumber: 209,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
@@ -411,11 +410,11 @@ function SelectBox({ id, name, label, value, onChange, onBlur, error, children }
                 onBlur: onBlur,
                 "aria-invalid": error ? true : undefined,
                 "aria-describedby": error ? `${id}-error` : undefined,
-                className: `${inputBase} ${error ? inputErr : inputOk} ${value ? "" : "text-[#161616]"}`,
+                className: `${inputBase} ${error ? inputErr : inputOk} ${value ? "" : "text-[#20201E]"}`,
                 children: children
             }, void 0, false, {
                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                lineNumber: 215,
+                lineNumber: 213,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -424,18 +423,18 @@ function SelectBox({ id, name, label, value, onChange, onBlur, error, children }
                     message: error
                 }, void 0, false, {
                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                    lineNumber: 230,
+                    lineNumber: 228,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                lineNumber: 229,
+                lineNumber: 227,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/forms/LeadForm.tsx",
-        lineNumber: 210,
+        lineNumber: 208,
         columnNumber: 5
     }, this);
 }
@@ -694,7 +693,7 @@ function LeadForm() {
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                     "aria-hidden": "true",
-                    className: "mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-[#161616] text-white",
+                    className: "mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-[#B49A70] text-[#20201E]",
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                         width: "16",
                         height: "16",
@@ -708,29 +707,29 @@ function LeadForm() {
                             strokeLinejoin: "round"
                         }, void 0, false, {
                             fileName: "[project]/src/components/forms/LeadForm.tsx",
-                            lineNumber: 497,
+                            lineNumber: 495,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                        lineNumber: 496,
+                        lineNumber: 494,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                    lineNumber: 492,
+                    lineNumber: 490,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                    className: "text-[12px] text-[#8E8C88]",
+                    className: "text-[12px] text-[#77746D]",
                     children: "Consultation request received"
                 }, void 0, false, {
                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                    lineNumber: 507,
+                    lineNumber: 505,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                    className: "mt-1 text-[1.65rem] font-medium leading-tight tracking-tight text-[#161616]",
+                    className: "mt-1 text-[1.65rem] font-medium leading-tight tracking-tight text-[#20201E]",
                     children: [
                         "Thank you, ",
                         status.lead.fullName,
@@ -738,31 +737,31 @@ function LeadForm() {
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                    lineNumber: 510,
+                    lineNumber: 508,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                    className: "mt-3 text-[13px] leading-relaxed text-[#5B5B5B]",
+                    className: "mt-3 text-[13px] leading-relaxed text-[#77746D]",
                     children: [
                         "Our villa renovation team has received your enquiry for your",
                         " ",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
-                            className: "font-semibold text-[#161616]",
+                            className: "font-semibold text-[#20201E]",
                             children: status.lead.propertyType
                         }, void 0, false, {
                             fileName: "[project]/src/components/forms/LeadForm.tsx",
-                            lineNumber: 515,
+                            lineNumber: 513,
                             columnNumber: 11
                         }, this),
                         " ",
                         "property in",
                         " ",
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("strong", {
-                            className: "font-semibold text-[#161616]",
+                            className: "font-semibold text-[#20201E]",
                             children: status.lead.villaLocation
                         }, void 0, false, {
                             fileName: "[project]/src/components/forms/LeadForm.tsx",
-                            lineNumber: 519,
+                            lineNumber: 517,
                             columnNumber: 11
                         }, this),
                         " ",
@@ -772,18 +771,18 @@ function LeadForm() {
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                    lineNumber: 513,
+                    lineNumber: 511,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "mt-5 rounded-xl bg-[#F2F1EF] p-4 text-[13px] leading-relaxed text-[#5B5B5B]",
+                    className: "mt-5 rounded-xl border border-[#D9D2C5] bg-[#F7F5F0] p-4 text-[13px] leading-relaxed text-[#77746D]",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                            className: "font-semibold text-[#161616]",
+                            className: "font-semibold text-[#20201E]",
                             children: "Next step"
                         }, void 0, false, {
                             fileName: "[project]/src/components/forms/LeadForm.tsx",
-                            lineNumber: 526,
+                            lineNumber: 524,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -792,11 +791,11 @@ function LeadForm() {
                                 "A dedicated renovation specialist will contact you on",
                                 " ",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                    className: "font-semibold text-[#161616]",
+                                    className: "font-semibold text-[#20201E]",
                                     children: status.lead.phoneNumber
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                    lineNumber: 529,
+                                    lineNumber: 527,
                                     columnNumber: 13
                                 }, this),
                                 " ",
@@ -804,20 +803,20 @@ function LeadForm() {
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/forms/LeadForm.tsx",
-                            lineNumber: 527,
+                            lineNumber: 525,
                             columnNumber: 11
                         }, this),
                         !status.persistedToCrm ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                            className: "mt-2 text-xs text-[#8E8C88]",
+                            className: "mt-2 text-xs text-[#77746D]",
                             children: [
                                 "Preview mode note: configure",
                                 " ",
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("code", {
-                                    className: "rounded bg-white px-1 py-0.5 text-[11px] text-[#161616]",
+                                    className: "rounded bg-[#FFFFFF] px-1 py-0.5 text-[11px] text-[#20201E]",
                                     children: "LEAD_WEBHOOK_URL"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                    lineNumber: 538,
+                                    lineNumber: 536,
                                     columnNumber: 15
                                 }, this),
                                 " ",
@@ -825,13 +824,13 @@ function LeadForm() {
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/forms/LeadForm.tsx",
-                            lineNumber: 536,
+                            lineNumber: 534,
                             columnNumber: 13
                         }, this) : null
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                    lineNumber: 525,
+                    lineNumber: 523,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -848,18 +847,18 @@ function LeadForm() {
                                     children: "Message on WhatsApp"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                    lineNumber: 554,
+                                    lineNumber: 552,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(ArrowBadge, {}, void 0, false, {
                                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                    lineNumber: 555,
+                                    lineNumber: 553,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/forms/LeadForm.tsx",
-                            lineNumber: 547,
+                            lineNumber: 545,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -880,19 +879,19 @@ function LeadForm() {
                             children: "Submit another enquiry"
                         }, void 0, false, {
                             fileName: "[project]/src/components/forms/LeadForm.tsx",
-                            lineNumber: 557,
+                            lineNumber: 555,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                    lineNumber: 546,
+                    lineNumber: 544,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/forms/LeadForm.tsx",
-            lineNumber: 491,
+            lineNumber: 489,
             columnNumber: 7
         }, this);
     }
@@ -904,7 +903,7 @@ function LeadForm() {
                 step: step
             }, void 0, false, {
                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                lineNumber: 583,
+                lineNumber: 581,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -912,25 +911,25 @@ function LeadForm() {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                         id: formHeadingId,
-                        className: "text-[1.35rem] font-medium leading-tight tracking-tight text-[#161616]",
+                        className: "text-[1.35rem] font-medium leading-tight tracking-tight text-[#20201E]",
                         children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["HERO_COPY"].formHeading
                     }, void 0, false, {
                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                        lineNumber: 586,
+                        lineNumber: 584,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                        className: "mt-1.5 text-xs leading-snug text-[#8E8C88]",
+                        className: "mt-1.5 text-xs leading-snug text-[#77746D]",
                         children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["HERO_COPY"].formDescription
                     }, void 0, false, {
                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                        lineNumber: 592,
+                        lineNumber: 590,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                lineNumber: 585,
+                lineNumber: 583,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
@@ -948,7 +947,7 @@ function LeadForm() {
                                 children: "Leave blank"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                lineNumber: 605,
+                                lineNumber: 603,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -967,13 +966,13 @@ function LeadForm() {
                                         }))
                             }, void 0, false, {
                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                lineNumber: 606,
+                                lineNumber: 604,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                        lineNumber: 604,
+                        lineNumber: 602,
                         columnNumber: 9
                     }, this),
                     step === 1 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -995,7 +994,7 @@ function LeadForm() {
                                 error: touched.fullName ? errors.fullName : undefined
                             }, void 0, false, {
                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                lineNumber: 629,
+                                lineNumber: 627,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(TextField, {
@@ -1012,7 +1011,7 @@ function LeadForm() {
                                 error: touched.phoneNumber ? errors.phoneNumber : undefined
                             }, void 0, false, {
                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                lineNumber: 643,
+                                lineNumber: 641,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(SelectBox, {
@@ -1029,7 +1028,7 @@ function LeadForm() {
                                         children: "Select your Dubai villa community"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 666,
+                                        lineNumber: 664,
                                         columnNumber: 15
                                     }, this),
                                     __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$communities$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["ALL_DUBAI_COMMUNITY_GROUPS"].map((group)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("optgroup", {
@@ -1039,12 +1038,12 @@ function LeadForm() {
                                                     children: community
                                                 }, community, false, {
                                                     fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                    lineNumber: 670,
+                                                    lineNumber: 668,
                                                     columnNumber: 21
                                                 }, this))
                                         }, group.category, false, {
                                             fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                            lineNumber: 668,
+                                            lineNumber: 666,
                                             columnNumber: 17
                                         }, this)),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -1052,19 +1051,19 @@ function LeadForm() {
                                         children: "Other Dubai Community"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 676,
+                                        lineNumber: 674,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                lineNumber: 657,
+                                lineNumber: 655,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, "step-1", true, {
                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                        lineNumber: 623,
+                        lineNumber: 621,
                         columnNumber: 11
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         ref: stepTwoFocusRef,
@@ -1079,13 +1078,13 @@ function LeadForm() {
                                             "Property type",
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RequiredMark, {}, void 0, false, {
                                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                lineNumber: 692,
+                                                lineNumber: 690,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 690,
+                                        lineNumber: 688,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1106,7 +1105,7 @@ function LeadForm() {
                                                         className: "peer visually-hidden"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                        lineNumber: 700,
+                                                        lineNumber: 698,
                                                         columnNumber: 23
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -1117,46 +1116,46 @@ function LeadForm() {
                                                                 children: option.label
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                                lineNumber: 715,
+                                                                lineNumber: 713,
                                                                 columnNumber: 25
                                                             }, this),
                                                             option.featured ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                className: `text-[9px] font-normal leading-none ${isSelected ? "text-white/70" : "text-[#8E8C88]"}`,
+                                                                className: `text-[9px] font-normal leading-none ${isSelected ? "text-[#B49A70]" : "text-[#77746D]"}`,
                                                                 children: "Villa"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                                lineNumber: 717,
+                                                                lineNumber: 715,
                                                                 columnNumber: 27
                                                             }, this) : null
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                        lineNumber: 711,
+                                                        lineNumber: 709,
                                                         columnNumber: 23
                                                     }, this)
                                                 ]
                                             }, option.value, true, {
                                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                lineNumber: 699,
+                                                lineNumber: 697,
                                                 columnNumber: 21
                                             }, this);
                                         })
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 694,
+                                        lineNumber: 692,
                                         columnNumber: 15
                                     }, this),
                                     touched.propertyType ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(FieldError, {
                                         message: errors.propertyType
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 730,
+                                        lineNumber: 728,
                                         columnNumber: 17
                                     }, this) : null
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                lineNumber: 689,
+                                lineNumber: 687,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("fieldset", {
@@ -1167,13 +1166,13 @@ function LeadForm() {
                                             "Renovation scope",
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RequiredMark, {}, void 0, false, {
                                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                lineNumber: 738,
+                                                lineNumber: 736,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 736,
+                                        lineNumber: 734,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1193,7 +1192,7 @@ function LeadForm() {
                                                         className: "peer visually-hidden"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                        lineNumber: 746,
+                                                        lineNumber: 744,
                                                         columnNumber: 23
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -1202,32 +1201,32 @@ function LeadForm() {
                                                         children: option.label
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                        lineNumber: 757,
+                                                        lineNumber: 755,
                                                         columnNumber: 23
                                                     }, this)
                                                 ]
                                             }, option.value, true, {
                                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                lineNumber: 745,
+                                                lineNumber: 743,
                                                 columnNumber: 21
                                             }, this);
                                         })
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 740,
+                                        lineNumber: 738,
                                         columnNumber: 15
                                     }, this),
                                     touched.renovationScope ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(FieldError, {
                                         message: errors.renovationScope
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 768,
+                                        lineNumber: 766,
                                         columnNumber: 17
                                     }, this) : null
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                lineNumber: 735,
+                                lineNumber: 733,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(SelectBox, {
@@ -1244,7 +1243,7 @@ function LeadForm() {
                                         children: "Select expected budget range"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 781,
+                                        lineNumber: 779,
                                         columnNumber: 15
                                     }, this),
                                     __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$communities$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["EXPECTED_BUDGET_OPTIONS"].map((budget)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
@@ -1252,13 +1251,13 @@ function LeadForm() {
                                             children: budget
                                         }, budget, false, {
                                             fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                            lineNumber: 783,
+                                            lineNumber: 781,
                                             columnNumber: 17
                                         }, this))
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                lineNumber: 772,
+                                lineNumber: 770,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("fieldset", {
@@ -1269,13 +1268,13 @@ function LeadForm() {
                                             "Project timeline",
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RequiredMark, {}, void 0, false, {
                                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                lineNumber: 793,
+                                                lineNumber: 791,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 791,
+                                        lineNumber: 789,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1295,7 +1294,7 @@ function LeadForm() {
                                                         className: "peer visually-hidden"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                        lineNumber: 801,
+                                                        lineNumber: 799,
                                                         columnNumber: 23
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
@@ -1304,38 +1303,38 @@ function LeadForm() {
                                                         children: timeline
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                        lineNumber: 812,
+                                                        lineNumber: 810,
                                                         columnNumber: 23
                                                     }, this)
                                                 ]
                                             }, timeline, true, {
                                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                lineNumber: 800,
+                                                lineNumber: 798,
                                                 columnNumber: 21
                                             }, this);
                                         })
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 795,
+                                        lineNumber: 793,
                                         columnNumber: 15
                                     }, this),
                                     touched.projectTimeline ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(FieldError, {
                                         message: errors.projectTimeline
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 823,
+                                        lineNumber: 821,
                                         columnNumber: 17
                                     }, this) : null
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                lineNumber: 790,
+                                lineNumber: 788,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, "step-2", true, {
                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                        lineNumber: 682,
+                        lineNumber: 680,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1347,7 +1346,7 @@ function LeadForm() {
                                 children: status.message
                             }, void 0, false, {
                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                lineNumber: 831,
+                                lineNumber: 829,
                                 columnNumber: 13
                             }, this) : null,
                             step === 1 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1359,18 +1358,18 @@ function LeadForm() {
                                         children: "Continue"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 841,
+                                        lineNumber: 839,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(ArrowBadge, {}, void 0, false, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 842,
+                                        lineNumber: 840,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                lineNumber: 840,
+                                lineNumber: 838,
                                 columnNumber: 13
                             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                                 children: [
@@ -1383,18 +1382,18 @@ function LeadForm() {
                                                 children: isBusy ? "Submitting request..." : __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["HERO_COPY"].ctaLabel
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                lineNumber: 847,
+                                                lineNumber: 845,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(ArrowBadge, {}, void 0, false, {
                                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                lineNumber: 850,
+                                                lineNumber: 848,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 846,
+                                        lineNumber: 844,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1408,30 +1407,30 @@ function LeadForm() {
                                                 children: "←"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                lineNumber: 858,
+                                                lineNumber: 856,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 children: "Back"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                                lineNumber: 859,
+                                                lineNumber: 857,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 852,
+                                        lineNumber: 850,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                lineNumber: 845,
+                                lineNumber: 843,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "pt-1 text-center text-[11.5px] text-[#8E8C88]",
+                                className: "pt-1 text-center text-[11.5px] text-[#77746D]",
                                 children: [
                                     "Prefer WhatsApp?",
                                     " ",
@@ -1440,35 +1439,35 @@ function LeadForm() {
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         onClick: ()=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$analytics$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["trackWhatsAppClick"])("hero_form_footer"),
-                                        className: "font-semibold text-[#161616] underline decoration-[#161616]/40 underline-offset-4 hover:decoration-[#161616]",
+                                        className: "font-semibold text-[#20201E] underline decoration-[#B49A70] underline-offset-4 hover:text-[#B49A70]",
                                         children: "Chat directly with our Dubai team"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                        lineNumber: 866,
+                                        lineNumber: 864,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                                lineNumber: 864,
+                                lineNumber: 862,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/forms/LeadForm.tsx",
-                        lineNumber: 829,
+                        lineNumber: 827,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/forms/LeadForm.tsx",
-                lineNumber: 597,
+                lineNumber: 595,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/forms/LeadForm.tsx",
-        lineNumber: 582,
+        lineNumber: 580,
         columnNumber: 5
     }, this);
 }
@@ -1550,13 +1549,13 @@ const SOCIAL_LINKS = [
         href: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["COMPANY_INFO"].socials.youtube
     }
 ];
-const focusRing = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white";
+const focusRing = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B49A70]";
 // Same pill treatment as the header nav links.
-const pillLink = `-ml-3 inline-flex min-h-[40px] items-center rounded-full px-3 text-[15px] font-medium text-white/80 transition-colors duration-200 hover:bg-white/10 hover:text-white ${focusRing}`;
-const bookClass = "group inline-flex shrink-0 items-center rounded-full bg-white font-semibold text-[#171918] transition-colors hover:bg-[#E9E9E7] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white";
+const pillLink = `-ml-3 inline-flex min-h-[40px] items-center rounded-full px-3 text-[15px] font-medium text-[#D9D2C5] transition-colors duration-200 hover:bg-white/10 hover:text-white ${focusRing}`;
+const bookClass = "group inline-flex shrink-0 items-center rounded-full bg-[#B49A70] font-semibold text-[#20201E] transition-colors hover:bg-[#F7F5F0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B49A70]";
 function Footer() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("footer", {
-        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_ebb69e56$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].className} border-t border-white/10 bg-[#171918] text-white`,
+        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_ebb69e56$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].className} border-t border-[#D9D2C5]/15 bg-[#20201E] text-[#F7F5F0]`,
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                 "aria-hidden": "true",
@@ -1662,7 +1661,7 @@ function Footer() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "mt-6 max-w-sm text-[15px] leading-relaxed text-white/70",
+                                        className: "mt-6 max-w-sm text-[15px] leading-relaxed text-[#D9D2C5]/80",
                                         children: "Luxury villa renovation, bespoke interior design, and full design-to-handover execution across Dubai's premier villa communities."
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/layout/Footer.tsx",
@@ -1684,7 +1683,7 @@ function Footer() {
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 "aria-hidden": "true",
-                                                className: "flex h-10 w-10 items-center justify-center rounded-full bg-[#171918] text-white transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none",
+                                                className: "flex h-10 w-10 items-center justify-center rounded-full bg-[#20201E] text-[#F7F5F0] transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none",
                                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                     viewBox: "0 0 20 14",
                                                     fill: "none",
@@ -1725,7 +1724,7 @@ function Footer() {
                                 className: "lg:col-span-3",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "text-sm font-medium text-white/50",
+                                        className: "text-sm font-medium text-[#B49A70]",
                                         children: "Explore"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/layout/Footer.tsx",
@@ -1764,7 +1763,7 @@ function Footer() {
                                 className: "lg:col-span-4",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "text-sm font-medium text-white/50",
+                                        className: "text-sm font-medium text-[#B49A70]",
                                         children: "Dubai studio"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/layout/Footer.tsx",
@@ -1772,7 +1771,7 @@ function Footer() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("address", {
-                                        className: "mt-3 space-y-3 text-[15px] not-italic leading-relaxed text-white/75",
+                                        className: "mt-3 space-y-3 text-[15px] not-italic leading-relaxed text-[#D9D2C5]/85",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                 children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["COMPANY_INFO"].address
@@ -1784,7 +1783,7 @@ function Footer() {
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                     href: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["COMPANY_INFO"].phoneHref,
-                                                    className: `font-medium text-white transition-colors hover:text-white/70 ${focusRing}`,
+                                                    className: `font-medium text-white transition-colors hover:text-[#B49A70] ${focusRing}`,
                                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["COMPANY_INFO"].phoneDisplay
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/Footer.tsx",
@@ -1799,7 +1798,7 @@ function Footer() {
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                     href: `mailto:${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["COMPANY_INFO"].email}`,
-                                                    className: `text-white/80 transition-colors hover:text-white ${focusRing}`,
+                                                    className: `text-[#D9D2C5] transition-colors hover:text-white ${focusRing}`,
                                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["COMPANY_INFO"].email
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/Footer.tsx",
@@ -1818,7 +1817,7 @@ function Footer() {
                                                     target: "_blank",
                                                     rel: "noopener noreferrer",
                                                     onClick: ()=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$analytics$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["trackWhatsAppClick"])("footer"),
-                                                    className: `inline-flex min-h-[44px] items-center rounded-full border border-white/30 px-5 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-[#171918] ${focusRing}`,
+                                                    className: `inline-flex min-h-[44px] items-center rounded-full border border-[#B49A70]/60 px-5 text-sm font-semibold text-white transition-colors hover:bg-[#B49A70] hover:text-[#20201E] ${focusRing}`,
                                                     children: "Message on WhatsApp"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/Footer.tsx",
@@ -1849,7 +1848,7 @@ function Footer() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "mt-12 flex flex-col gap-4 border-t border-white/10 pt-6 text-xs text-white/55 sm:flex-row sm:items-center sm:justify-between",
+                        className: "mt-12 flex flex-col gap-4 border-t border-[#D9D2C5]/15 pt-6 text-xs text-[#77746D] sm:flex-row sm:items-center sm:justify-between",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 children: [
@@ -1874,7 +1873,7 @@ function Footer() {
                                             href: social.href,
                                             target: "_blank",
                                             rel: "noopener noreferrer",
-                                            className: `inline-flex min-h-[40px] items-center rounded-full px-3 text-[13px] font-medium text-white/70 transition-colors hover:bg-white/10 hover:text-white ${focusRing}`,
+                                            className: `inline-flex min-h-[40px] items-center rounded-full px-3 text-[13px] font-medium text-[#D9D2C5]/80 transition-colors hover:bg-white/10 hover:text-white ${focusRing}`,
                                             children: social.label
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/layout/Footer.tsx",
@@ -1945,37 +1944,9 @@ const LOGO_FILTER_ID = "rtm-logo-key";
 const LOGO_STYLE = {
     filter: `url(#${LOGO_FILTER_ID})`
 };
-const LEFT_NAV_ITEMS = [
-    {
-        label: "Services",
-        href: "#services",
-        sectionId: "services"
-    },
-    {
-        label: "Our process",
-        href: "#our-process",
-        sectionId: "our-process"
-    },
-    {
-        label: "Communities",
-        href: "#communities",
-        sectionId: "communities"
-    }
-];
-const RIGHT_NAV_ITEM = {
-    label: "FAQs",
-    href: "#faqs",
-    sectionId: "faqs"
-};
-const ALL_NAV_ITEMS = [
-    ...LEFT_NAV_ITEMS,
-    RIGHT_NAV_ITEM
-];
 function Header() {
     _s();
-    const [menuOpen, setMenuOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     const [scrolled, setScrolled] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
-    const [activeSection, setActiveSection] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
         "Header.useEffect": ()=>{
             const handleScroll = {
@@ -1992,75 +1963,12 @@ function Header() {
             })["Header.useEffect"];
         }
     }["Header.useEffect"], []);
-    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
-        "Header.useEffect": ()=>{
-            const sections = ALL_NAV_ITEMS.map({
-                "Header.useEffect.sections": (item)=>document.getElementById(item.sectionId)
-            }["Header.useEffect.sections"]).filter({
-                "Header.useEffect.sections": (el)=>el !== null
-            }["Header.useEffect.sections"]);
-            if (sections.length === 0) return;
-            const observer = new IntersectionObserver({
-                "Header.useEffect": (entries)=>{
-                    for (const entry of entries){
-                        if (entry.isIntersecting) {
-                            setActiveSection(entry.target.id);
-                        }
-                    }
-                }
-            }["Header.useEffect"], {
-                rootMargin: "-35% 0px -55% 0px",
-                threshold: 0
-            });
-            for (const sec of sections)observer.observe(sec);
-            return ({
-                "Header.useEffect": ()=>observer.disconnect()
-            })["Header.useEffect"];
-        }
-    }["Header.useEffect"], []);
-    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
-        "Header.useEffect": ()=>{
-            if (!menuOpen) return;
-            const prevOverflow = document.body.style.overflow;
-            document.body.style.overflow = "hidden";
-            const onKeyDown = {
-                "Header.useEffect.onKeyDown": (e)=>{
-                    if (e.key === "Escape") setMenuOpen(false);
-                }
-            }["Header.useEffect.onKeyDown"];
-            window.addEventListener("keydown", onKeyDown);
-            return ({
-                "Header.useEffect": ()=>{
-                    document.body.style.overflow = prevOverflow;
-                    window.removeEventListener("keydown", onKeyDown);
-                }
-            })["Header.useEffect"];
-        }
-    }["Header.useEffect"], [
-        menuOpen
-    ]);
     const handleBookClick = ()=>{
-        setMenuOpen(false);
         (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$analytics$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["trackCTAClick"])("Book Consultation", "header");
     };
-    // The menu is for small screens only: close it if the window grows to desktop size.
-    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
-        "Header.useEffect": ()=>{
-            const desktop = window.matchMedia("(min-width: 1024px)");
-            const close = {
-                "Header.useEffect.close": ()=>desktop.matches && setMenuOpen(false)
-            }["Header.useEffect.close"];
-            desktop.addEventListener("change", close);
-            return ({
-                "Header.useEffect": ()=>desktop.removeEventListener("change", close)
-            })["Header.useEffect"];
-        }
-    }["Header.useEffect"], []);
-    // Pill highlight for the section currently on screen.
-    const navLinkClass = (isActive)=>`inline-flex min-h-[40px] items-center whitespace-nowrap rounded-full px-3 text-[15px] font-medium transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white xl:px-4 xl:text-base ${isActive ? "bg-white/15 text-white" : "text-white/80 hover:bg-white/10 hover:text-white"}`;
-    const bookClass = "group inline-flex shrink-0 items-center rounded-full bg-white font-semibold text-[#171918] transition-colors hover:bg-[#E9E9E7] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white";
+    const bookClass = "group inline-flex shrink-0 items-center rounded-full bg-[#B49A70] font-semibold text-[#20201E] transition-colors hover:bg-[#F7F5F0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B49A70]";
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
-        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_c1ef0921$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].className} fixed inset-x-0 top-0 z-40 transition-[height] duration-300 ease-out ${scrolled || menuOpen ? "h-16" : "h-20"}`,
+        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_c1ef0921$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].className} fixed inset-x-0 top-0 z-40 transition-[height] duration-300 ease-out ${scrolled ? "h-16" : "h-20"}`,
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                 "aria-hidden": "true",
@@ -2078,7 +1986,7 @@ function Header() {
                             result: "key"
                         }, void 0, false, {
                             fileName: "[project]/src/components/layout/Header.tsx",
-                            lineNumber: 116,
+                            lineNumber: 48,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("feComposite", {
@@ -2087,428 +1995,156 @@ function Header() {
                             operator: "in"
                         }, void 0, false, {
                             fileName: "[project]/src/components/layout/Header.tsx",
-                            lineNumber: 121,
+                            lineNumber: 53,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/layout/Header.tsx",
-                    lineNumber: 114,
+                    lineNumber: 46,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/layout/Header.tsx",
-                lineNumber: 113,
+                lineNumber: 45,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 "aria-hidden": "true",
-                className: `absolute inset-0 -z-10 border-b transition-colors duration-300 ${menuOpen ? "border-white/10 bg-[#171918]" : scrolled ? "border-white/10 bg-[#171918]/90 backdrop-blur-md" : "border-transparent bg-gradient-to-b from-black/60 to-transparent"}`
+                className: `absolute inset-0 -z-10 border-b transition-colors duration-300 ${scrolled ? "border-[#D9D2C5]/15 bg-[#20201E]/92 backdrop-blur-md" : "border-transparent bg-gradient-to-b from-[#20201E]/65 to-transparent"}`
             }, void 0, false, {
                 fileName: "[project]/src/components/layout/Header.tsx",
-                lineNumber: 125,
+                lineNumber: 57,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "h-full px-4 sm:px-10 lg:px-8 xl:px-[5.27vw]",
+                className: "flex h-full items-center justify-between gap-4 px-4 sm:px-10 lg:px-8 xl:px-[5.27vw]",
                 children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "hidden h-full lg:grid lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-4",
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                        href: "#top",
+                        "aria-label": "Richman Interiors — Back to top",
+                        className: "flex min-w-0 items-center gap-2.5 sm:gap-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white",
                         children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-                                "aria-label": "Primary Left",
-                                className: "justify-self-start",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
-                                    className: "flex items-center gap-1",
-                                    children: LEFT_NAV_ITEMS.map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                href: item.href,
-                                                "aria-current": activeSection === item.sectionId ? "location" : undefined,
-                                                className: navLinkClass(activeSection === item.sectionId),
-                                                children: item.label
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/layout/Header.tsx",
-                                                lineNumber: 142,
-                                                columnNumber: 19
-                                            }, this)
-                                        }, item.href, false, {
-                                            fileName: "[project]/src/components/layout/Header.tsx",
-                                            lineNumber: 141,
-                                            columnNumber: 17
-                                        }, this))
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: `relative block shrink-0 transition-all duration-300 ${scrolled ? "h-10 w-10" : "h-10 w-10 lg:h-12 lg:w-12"}`,
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
+                                    src: LOGO_SRC,
+                                    alt: "",
+                                    fill: true,
+                                    priority: true,
+                                    sizes: "48px",
+                                    className: "object-contain",
+                                    style: LOGO_STYLE
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/layout/Header.tsx",
-                                    lineNumber: 139,
+                                    lineNumber: 77,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/layout/Header.tsx",
-                                lineNumber: 138,
+                                lineNumber: 72,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "#top",
-                                "aria-label": "Richman Interiors — Back to top",
-                                className: "flex items-center gap-3 justify-self-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white",
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: "flex flex-col items-start leading-none",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: `relative block shrink-0 transition-all duration-300 ${scrolled ? "h-10 w-10" : "h-12 w-12"}`,
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
-                                            src: LOGO_SRC,
-                                            alt: "",
-                                            fill: true,
-                                            priority: true,
-                                            sizes: "48px",
-                                            className: "object-contain",
-                                            style: LOGO_STYLE
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/layout/Header.tsx",
-                                            lineNumber: 160,
-                                            columnNumber: 15
-                                        }, this)
+                                        className: "font-serif text-base font-normal leading-none uppercase tracking-[0.2em] text-white min-[390px]:text-lg sm:text-[1.35rem] xl:text-[1.75rem]",
+                                        children: "Richman"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/layout/Header.tsx",
-                                        lineNumber: 159,
+                                        lineNumber: 80,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "flex flex-col items-start leading-none",
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "font-serif text-[1.35rem] font-normal uppercase tracking-[0.24em] text-white xl:text-[1.75rem]",
-                                                children: "Richman"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/layout/Header.tsx",
-                                                lineNumber: 163,
-                                                columnNumber: 15
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "mt-1 text-[10px] font-medium uppercase tracking-[0.34em] text-white/75 xl:text-[12.5px]",
-                                                children: "Interiors"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/layout/Header.tsx",
-                                                lineNumber: 166,
-                                                columnNumber: 15
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
+                                        className: "mt-1 text-[9px] font-medium uppercase tracking-[0.3em] text-white/75 sm:text-[10px] xl:text-[12.5px]",
+                                        children: "Interiors"
+                                    }, void 0, false, {
                                         fileName: "[project]/src/components/layout/Header.tsx",
-                                        lineNumber: 162,
+                                        lineNumber: 83,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/layout/Header.tsx",
-                                lineNumber: 154,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-                                "aria-label": "Primary Right",
-                                className: "flex items-center gap-3 justify-self-end",
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                        href: RIGHT_NAV_ITEM.href,
-                                        "aria-current": activeSection === RIGHT_NAV_ITEM.sectionId ? "location" : undefined,
-                                        className: navLinkClass(activeSection === RIGHT_NAV_ITEM.sectionId),
-                                        children: RIGHT_NAV_ITEM.label
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/components/layout/Header.tsx",
-                                        lineNumber: 173,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                        href: "#consultation-form",
-                                        onClick: handleBookClick,
-                                        className: `${bookClass} min-h-[48px] gap-3 py-1 pl-5 pr-1 text-[15px]`,
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "whitespace-nowrap",
-                                                children: "Book consultation"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/layout/Header.tsx",
-                                                lineNumber: 182,
-                                                columnNumber: 15
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                "aria-hidden": "true",
-                                                className: "flex h-10 w-10 items-center justify-center rounded-full bg-[#171918] text-white transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none",
-                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
-                                                    viewBox: "0 0 20 14",
-                                                    fill: "none",
-                                                    stroke: "currentColor",
-                                                    strokeWidth: "1.5",
-                                                    className: "h-3 w-4",
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
-                                                        d: "M0 7h18M12 1l6 6-6 6"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/layout/Header.tsx",
-                                                        lineNumber: 185,
-                                                        columnNumber: 19
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/layout/Header.tsx",
-                                                    lineNumber: 184,
-                                                    columnNumber: 17
-                                                }, this)
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/layout/Header.tsx",
-                                                lineNumber: 183,
-                                                columnNumber: 15
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/components/layout/Header.tsx",
-                                        lineNumber: 181,
-                                        columnNumber: 13
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/src/components/layout/Header.tsx",
-                                lineNumber: 172,
+                                lineNumber: 79,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/layout/Header.tsx",
-                        lineNumber: 137,
+                        lineNumber: 67,
                         columnNumber: 9
                     }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "flex h-full items-center justify-between gap-2 lg:hidden",
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                        href: "#consultation-form",
+                        onClick: handleBookClick,
+                        className: `${bookClass} min-h-[42px] gap-2.5 py-1 pl-4 pr-1 text-sm sm:min-h-[48px] sm:gap-3 sm:pl-5 sm:text-[15px]`,
                         children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "#top",
-                                onClick: ()=>setMenuOpen(false),
-                                "aria-label": "Richman Interiors — Back to top",
-                                className: "flex min-w-0 items-center gap-2.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white",
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: "whitespace-nowrap",
                                 children: [
+                                    "Book",
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "relative block h-10 w-10 shrink-0",
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
-                                            src: LOGO_SRC,
-                                            alt: "",
-                                            fill: true,
-                                            priority: true,
-                                            sizes: "40px",
-                                            className: "object-contain",
-                                            style: LOGO_STYLE
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/layout/Header.tsx",
-                                            lineNumber: 201,
-                                            columnNumber: 15
-                                        }, this)
+                                        className: "sr-only sm:not-sr-only",
+                                        children: " consultation"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/layout/Header.tsx",
-                                        lineNumber: 200,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "flex flex-col items-start leading-none",
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "font-serif text-base font-normal leading-none uppercase tracking-[0.2em] text-white min-[390px]:text-lg sm:text-[1.4rem]",
-                                                children: "Richman"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/layout/Header.tsx",
-                                                lineNumber: 204,
-                                                columnNumber: 15
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "mt-1 text-[9px] font-medium uppercase tracking-[0.3em] text-white/75 sm:text-[10.5px]",
-                                                children: "Interiors"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/layout/Header.tsx",
-                                                lineNumber: 207,
-                                                columnNumber: 15
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/components/layout/Header.tsx",
-                                        lineNumber: 203,
-                                        columnNumber: 13
+                                        lineNumber: 95,
+                                        columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/layout/Header.tsx",
-                                lineNumber: 194,
+                                lineNumber: 94,
                                 columnNumber: 11
                             }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "flex shrink-0 items-center gap-2",
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                        href: "#consultation-form",
-                                        onClick: handleBookClick,
-                                        className: `${bookClass} min-h-[42px] whitespace-nowrap px-4 text-sm`,
-                                        children: [
-                                            "Book",
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "sr-only sm:not-sr-only",
-                                                children: " consultation"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/layout/Header.tsx",
-                                                lineNumber: 215,
-                                                columnNumber: 19
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/components/layout/Header.tsx",
-                                        lineNumber: 214,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                        type: "button",
-                                        "aria-expanded": menuOpen,
-                                        "aria-controls": "mobile-nav-drawer",
-                                        "aria-label": menuOpen ? "Close navigation menu" : "Open navigation menu",
-                                        onClick: ()=>setMenuOpen((prev)=>!prev),
-                                        className: "inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-white/30 text-white transition-colors hover:bg-white hover:text-[#171918] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white",
-                                        children: menuOpen ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
-                                            "aria-hidden": "true",
-                                            viewBox: "0 0 24 24",
-                                            fill: "none",
-                                            stroke: "currentColor",
-                                            strokeWidth: "1.5",
-                                            className: "h-5 w-5",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
-                                                d: "M6 6l12 12M18 6L6 18",
-                                                strokeLinecap: "round"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/layout/Header.tsx",
-                                                lineNumber: 237,
-                                                columnNumber: 19
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/layout/Header.tsx",
-                                            lineNumber: 229,
-                                            columnNumber: 17
-                                        }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
-                                            "aria-hidden": "true",
-                                            viewBox: "0 0 24 24",
-                                            fill: "none",
-                                            stroke: "currentColor",
-                                            strokeWidth: "1.5",
-                                            className: "h-5 w-5",
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
-                                                d: "M4 7h16M4 12h16M4 17h16",
-                                                strokeLinecap: "round"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/layout/Header.tsx",
-                                                lineNumber: 248,
-                                                columnNumber: 19
-                                            }, this)
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/layout/Header.tsx",
-                                            lineNumber: 240,
-                                            columnNumber: 17
-                                        }, this)
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                "aria-hidden": "true",
+                                className: "flex h-8 w-8 items-center justify-center rounded-full bg-[#20201E] text-[#F7F5F0] transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none sm:h-10 sm:w-10",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+                                    viewBox: "0 0 20 14",
+                                    fill: "none",
+                                    stroke: "currentColor",
+                                    strokeWidth: "1.5",
+                                    className: "h-3 w-4",
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+                                        d: "M0 7h18M12 1l6 6-6 6"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/layout/Header.tsx",
-                                        lineNumber: 218,
-                                        columnNumber: 13
+                                        lineNumber: 102,
+                                        columnNumber: 15
                                     }, this)
-                                ]
-                            }, void 0, true, {
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/layout/Header.tsx",
+                                    lineNumber: 101,
+                                    columnNumber: 13
+                                }, this)
+                            }, void 0, false, {
                                 fileName: "[project]/src/components/layout/Header.tsx",
-                                lineNumber: 213,
+                                lineNumber: 97,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/layout/Header.tsx",
-                        lineNumber: 193,
+                        lineNumber: 89,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/layout/Header.tsx",
-                lineNumber: 135,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                id: "mobile-nav-drawer",
-                "aria-hidden": !menuOpen,
-                inert: !menuOpen || undefined,
-                className: `fixed inset-x-0 bottom-0 top-16 overflow-y-auto bg-[#171918] text-white transition-[opacity,transform] duration-300 ease-out lg:hidden ${menuOpen ? "pointer-events-auto translate-y-0 opacity-100" : "pointer-events-none -translate-y-2 opacity-0"}`,
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-                    "aria-label": "Mobile Navigation",
-                    className: "flex min-h-full flex-col justify-between px-6 py-8",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
-                            className: "divide-y divide-white/15 border-y border-white/15",
-                            children: ALL_NAV_ITEMS.map((item, idx)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                        href: item.href,
-                                        onClick: ()=>setMenuOpen(false),
-                                        className: "flex min-h-[72px] items-center justify-between py-4 text-3xl font-medium tracking-[-0.03em] transition-colors hover:text-white/60",
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                children: item.label
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/layout/Header.tsx",
-                                                lineNumber: 278,
-                                                columnNumber: 19
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "text-sm font-medium tabular-nums text-white/45",
-                                                children: String(idx + 1).padStart(2, "0")
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/layout/Header.tsx",
-                                                lineNumber: 279,
-                                                columnNumber: 19
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/components/layout/Header.tsx",
-                                        lineNumber: 273,
-                                        columnNumber: 17
-                                    }, this)
-                                }, item.href, false, {
-                                    fileName: "[project]/src/components/layout/Header.tsx",
-                                    lineNumber: 272,
-                                    columnNumber: 15
-                                }, this))
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/layout/Header.tsx",
-                            lineNumber: 270,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "pt-8",
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "#consultation-form",
-                                onClick: handleBookClick,
-                                className: `${bookClass} min-h-[58px] w-full justify-center px-6 text-[17px]`,
-                                children: "Book consultation"
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/layout/Header.tsx",
-                                lineNumber: 288,
-                                columnNumber: 13
-                            }, this)
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/layout/Header.tsx",
-                            lineNumber: 287,
-                            columnNumber: 11
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/components/layout/Header.tsx",
-                    lineNumber: 266,
-                    columnNumber: 9
-                }, this)
-            }, void 0, false, {
-                fileName: "[project]/src/components/layout/Header.tsx",
-                lineNumber: 257,
+                lineNumber: 66,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/layout/Header.tsx",
-        lineNumber: 109,
+        lineNumber: 40,
         columnNumber: 5
     }, this);
 }
-_s(Header, "iZjNjGPyL1ajoLcP1k8NfrPaxfc=");
+_s(Header, "tQtW9FyKD+Ut/6k+f0BCbABprL4=");
 _c = Header;
 var _c;
 __turbopack_context__.k.register(_c, "Header");
@@ -2557,14 +2193,14 @@ function MobileCTA() {
     }["MobileCTA.useEffect"], []);
     if (!visible) return null;
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "fixed inset-x-0 bottom-0 z-30 border-t border-[#E4DED4] bg-white/95 px-4 py-3 backdrop-blur-sm lg:hidden",
+        className: "fixed inset-x-0 bottom-0 z-30 border-t border-[#D9D2C5] bg-[#F7F5F0]/95 px-4 py-3 backdrop-blur-sm lg:hidden",
         style: {
             paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))"
         },
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
             href: "#consultation-form",
             onClick: ()=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$analytics$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["trackCTAClick"])("BOOK YOUR CONSULTATION", "sticky_mobile"),
-            className: "flex min-h-[48px] w-full items-center justify-center bg-[#C4A15C] px-5 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#252522] transition-colors hover:bg-[#AA8847]",
+            className: "flex min-h-[48px] w-full items-center justify-center bg-[#B49A70] px-5 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#20201E] transition-colors hover:bg-[#20201E] hover:text-[#F7F5F0]",
             children: "BOOK YOUR CONSULTATION"
         }, void 0, false, {
             fileName: "[project]/src/components/layout/MobileCTA.tsx",
@@ -2839,7 +2475,7 @@ function CommunitiesSection() {
         ref: sectionRef,
         id: "communities",
         "aria-labelledby": "communities-heading",
-        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_4b98dc$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].className} overflow-clip bg-[#171918] py-20 text-white lg:py-36`,
+        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_4b98dc$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].className} overflow-clip bg-[#EAE5DC] py-20 text-[#20201E] lg:py-36`,
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
                 className: "grid gap-10 px-6 sm:px-10 lg:grid-cols-[725fr_976fr] lg:gap-0 lg:px-[5.27vw]",
@@ -2848,7 +2484,7 @@ function CommunitiesSection() {
                         className: "lg:pr-12",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "mb-5 text-base font-semibold",
+                                className: "mb-5 text-base font-semibold text-[#B49A70]",
                                 children: "Dubai villa communities"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/CommunitiesSection.tsx",
@@ -2862,7 +2498,7 @@ function CommunitiesSection() {
                                     headingLead,
                                     " ",
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "text-[#737573]",
+                                        className: "text-[#77746D]",
                                         children: headingTail
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/CommunitiesSection.tsx",
@@ -2894,7 +2530,7 @@ function CommunitiesSection() {
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                 href: "#faqs",
-                                className: "group mt-10 inline-flex min-h-[58px] items-center gap-4 rounded-full bg-white px-8 py-3 text-[17px] font-medium text-[#171918] transition-colors hover:bg-[#E9E9E7] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white",
+                                className: "group mt-10 inline-flex min-h-[58px] items-center gap-4 rounded-full bg-[#20201E] px-8 py-3 text-[17px] font-medium text-white transition-colors hover:bg-[#B49A70] hover:text-[#20201E] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20201E]",
                                 children: [
                                     "View all Dubai areas covered in FAQs",
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Arrow, {}, void 0, false, {
@@ -2924,7 +2560,7 @@ function CommunitiesSection() {
                 className: "mt-16 flex items-center justify-between gap-4 px-6 sm:px-10 lg:mt-24 lg:px-[5.27vw]",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                        className: "text-base text-white/60",
+                        className: "text-base text-[#77746D]",
                         children: "Select your community to start an enquiry"
                     }, void 0, false, {
                         fileName: "[project]/src/components/sections/CommunitiesSection.tsx",
@@ -2935,7 +2571,7 @@ function CommunitiesSection() {
                         type: "button",
                         onClick: togglePause,
                         "aria-pressed": paused,
-                        className: "min-h-[44px] shrink-0 cursor-pointer text-sm text-white/60 underline underline-offset-4 hover:text-white",
+                        className: "min-h-[44px] shrink-0 cursor-pointer text-sm text-[#77746D] underline underline-offset-4 hover:text-[#20201E]",
                         children: [
                             paused ? "Play" : "Pause",
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2982,7 +2618,7 @@ function CommunitiesSection() {
                                             type: "button",
                                             tabIndex: isClone ? -1 : undefined,
                                             onClick: ()=>handleSelectCommunity(community),
-                                            className: "group flex min-h-[52px] cursor-pointer items-center gap-4 whitespace-nowrap rounded-full border border-white/25 px-6 text-left text-lg font-medium tracking-[-0.015em] transition-colors duration-300 hover:border-white hover:bg-white hover:text-[#171918] focus-visible:bg-white focus-visible:text-[#171918] lg:min-h-[72px] lg:gap-5 lg:px-9 lg:text-[clamp(1.25rem,1.65vw,2rem)]",
+                                            className: "group flex min-h-[52px] cursor-pointer items-center gap-4 whitespace-nowrap rounded-full border border-[#D9D2C5] bg-[#FFFFFF]/70 px-6 text-left text-lg font-medium tracking-[-0.015em] text-[#20201E] transition-colors duration-300 hover:border-[#20201E] hover:bg-[#20201E] hover:text-white focus-visible:border-[#20201E] focus-visible:bg-[#20201E] focus-visible:text-white lg:min-h-[72px] lg:gap-5 lg:px-9 lg:text-[clamp(1.25rem,1.65vw,2rem)]",
                                             children: [
                                                 community,
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -3116,11 +2752,11 @@ function FinalCTASection() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         id: "final-cta",
         "aria-labelledby": "final-cta-heading",
-        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_5ae3efbd$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].className} bg-white text-white`,
+        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_5ae3efbd$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].className} bg-[#F7F5F0] text-[#F7F5F0]`,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$sections$2f$IntroductionMotion$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["IntroductionMotion"], {
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 ref: frameRef,
-                className: "relative isolate flex min-h-[max(640px,100svh)] flex-col overflow-hidden bg-[#171918]",
+                className: "relative isolate flex min-h-[max(640px,100svh)] flex-col overflow-hidden bg-[#20201E]",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute inset-0 -z-20 overflow-hidden",
@@ -3161,7 +2797,7 @@ function FinalCTASection() {
                         className: "flex flex-1 flex-col justify-between gap-20 px-6 py-14 sm:px-10 lg:px-[5.27vw] lg:py-20",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "w-fit rounded-full border border-white/40 bg-black/20 px-5 py-2.5 text-sm font-semibold backdrop-blur-md",
+                                className: "w-fit rounded-full border border-[#B49A70]/60 bg-[#20201E]/35 px-5 py-2.5 text-sm font-semibold text-[#F7F5F0] backdrop-blur-md",
                                 children: "Private consultation"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/FinalCTASection.tsx",
@@ -3178,7 +2814,7 @@ function FinalCTASection() {
                                             headingLead,
                                             " ",
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "text-white/60",
+                                                className: "text-[#B49A70]",
                                                 children: headingTail
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/FinalCTASection.tsx",
@@ -3193,10 +2829,10 @@ function FinalCTASection() {
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         "data-reveal": true,
-                                        className: "mt-10 flex flex-col gap-10 border-t border-white/25 pt-8 lg:mt-14 lg:flex-row lg:items-end lg:justify-between lg:gap-16 lg:pt-10",
+                                        className: "mt-10 flex flex-col gap-10 border-t border-[#D9D2C5]/25 pt-8 lg:mt-14 lg:flex-row lg:items-end lg:justify-between lg:gap-16 lg:pt-10",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "max-w-2xl space-y-3 text-lg leading-relaxed text-white/85 lg:text-xl",
+                                                className: "max-w-2xl space-y-3 text-lg leading-relaxed text-[#F7F5F0]/85 lg:text-xl",
                                                 children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["FINAL_CTA_COPY"].paragraphs.map((paragraph)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                         children: paragraph
                                                     }, paragraph, false, {
@@ -3212,12 +2848,12 @@ function FinalCTASection() {
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                 href: "#consultation-form",
                                                 onClick: ()=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$analytics$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["trackCTAClick"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["FINAL_CTA_COPY"].ctaLabel, "final_cta_section"),
-                                                className: "group inline-flex min-h-[72px] w-full shrink-0 items-center justify-between gap-8 rounded-full bg-white py-2 pl-8 pr-2 text-lg font-semibold text-[#171918] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:w-auto",
+                                                className: "group inline-flex min-h-[72px] w-full shrink-0 items-center justify-between gap-8 rounded-full bg-[#B49A70] py-2 pl-8 pr-2 text-lg font-semibold text-[#20201E] transition-colors hover:bg-[#F7F5F0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B49A70] sm:w-auto",
                                                 children: [
                                                     __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["FINAL_CTA_COPY"].ctaLabel,
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         "aria-hidden": "true",
-                                                        className: "flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#171918] text-white transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none",
+                                                        className: "flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#20201E] text-[#F7F5F0] transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none",
                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                             viewBox: "0 0 20 14",
                                                             fill: "none",
@@ -3538,7 +3174,7 @@ function RenovationJourney() {
         ref: sectionRef,
         id: "our-process",
         "aria-labelledby": "process-heading",
-        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_c211f59$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].className} group/journey bg-white text-black`,
+        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_c211f59$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].className} group/journey bg-[#FFFFFF] text-[#20201E]`,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             "data-stage": true,
             style: {
@@ -3553,12 +3189,12 @@ function RenovationJourney() {
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    className: "mb-4 text-sm font-semibold sm:text-base",
+                                    className: "mb-4 text-sm font-semibold text-[#B49A70] sm:text-base",
                                     children: "Our process"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sections/RenovationJourney.tsx",
                                     lineNumber: 194,
-                                    columnNumber: 15
+                                    columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                     id: "process-heading",
@@ -3567,18 +3203,18 @@ function RenovationJourney() {
                                         "Your villa transformation,",
                                         " ",
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                            className: "text-[#B3B3B3]",
+                                            className: "text-[#77746D]",
                                             children: "step by step."
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/RenovationJourney.tsx",
                                             lineNumber: 209,
-                                            columnNumber: 17
+                                            columnNumber: 21
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/sections/RenovationJourney.tsx",
                                     lineNumber: 198,
-                                    columnNumber: 15
+                                    columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
@@ -3603,7 +3239,7 @@ function RenovationJourney() {
                                 return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
                                     "data-card": true,
                                     "aria-current": isActive ? "step" : undefined,
-                                    className: "\n                      relative\n                      isolate\n                      flex\n                      flex-col\n                      justify-between\n                      overflow-hidden\n                      bg-[#F3F3F1]\n                      p-6\n                      text-black\n                      transition-[background-color,color,scale]\n                      duration-500\n\n                      gap-8\n\n                      group-data-[pinned=true]/journey:w-[82vw]\n                      group-data-[pinned=true]/journey:h-full\n                      group-data-[pinned=true]/journey:shrink-0\n                      group-data-[pinned=true]/journey:scale-[0.94]\n                      group-data-[pinned=true]/journey:gap-4\n                      group-data-[pinned=true]/journey:p-5\n\n                      sm:group-data-[pinned=true]/journey:w-[65vw]\n                      sm:group-data-[pinned=true]/journey:p-7\n\n                      lg:group-data-[pinned=true]/journey:w-[46vw]\n\n                      group-data-[pinned=true]/journey:aria-[current=step]:scale-100\n                      group-data-[pinned=true]/journey:aria-[current=step]:bg-[#171918]\n                      group-data-[pinned=true]/journey:aria-[current=step]:text-white\n                    ",
+                                    className: "\n                      relative\n                      isolate\n                      flex\n                      flex-col\n                      justify-between\n                      overflow-hidden\n                      bg-[#F7F5F0]\n                      p-6\n                      text-[#20201E]\n                      transition-[background-color,color,scale]\n                      duration-500\n\n                      gap-8\n\n                      group-data-[pinned=true]/journey:w-[82vw]\n                      group-data-[pinned=true]/journey:h-full\n                      group-data-[pinned=true]/journey:shrink-0\n                      group-data-[pinned=true]/journey:scale-[0.94]\n                      group-data-[pinned=true]/journey:gap-4\n                      group-data-[pinned=true]/journey:p-5\n\n                      sm:group-data-[pinned=true]/journey:w-[65vw]\n                      sm:group-data-[pinned=true]/journey:p-7\n\n                      lg:group-data-[pinned=true]/journey:w-[46vw]\n\n                      group-data-[pinned=true]/journey:aria-[current=step]:scale-100\n                      group-data-[pinned=true]/journey:aria-[current=step]:bg-[#20201E]\n                      group-data-[pinned=true]/journey:aria-[current=step]:text-[#F7F5F0]\n                    ",
                                     children: [
                                         image && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             "aria-hidden": "true",
@@ -3699,10 +3335,10 @@ function RenovationJourney() {
                         className: "\n              mt-5\n              hidden\n              items-center\n              gap-4\n              px-6\n\n              sm:px-10\n              lg:px-[5.27vw]\n\n              group-data-[pinned=true]/journey:flex\n            ",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                className: "\n                h-px\n                flex-1\n                bg-[#E2E2E0]\n              ",
+                                className: "\n                h-px\n                flex-1\n                bg-[#D9D2C5]\n              ",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     "data-progress": true,
-                                    className: "\n                  block\n                  h-full\n                  origin-left\n                  bg-black\n                "
+                                    className: "\n                  block\n                  h-full\n                  origin-left\n                  bg-[#B49A70]\n                "
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sections/RenovationJourney.tsx",
                                     lineNumber: 417,
@@ -3718,7 +3354,7 @@ function RenovationJourney() {
                                 children: [
                                     __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$services$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["JOURNEY_STEPS"][activeIndex]?.number,
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "text-[#B3B3B3]",
+                                        className: "text-[#77746D]",
                                         children: [
                                             " ",
                                             "/ ",
@@ -3727,7 +3363,7 @@ function RenovationJourney() {
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/RenovationJourney.tsx",
                                         lineNumber: 439,
-                                        columnNumber: 15
+                                        columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
@@ -3790,30 +3426,7 @@ var _s = __turbopack_context__.k.signature();
 ;
 ;
 const MOTION_QUERY = "(prefers-reduced-motion: no-preference)";
-// Stacking needs a wide screen with enough height to show a whole card.
-const STACK_QUERY = `(min-width: 1024px) and (min-height: 650px) and ${MOTION_QUERY}`;
-const STACK_TOP = 104; // px from the top where the first card sticks
-const PEEK = 16; // px of each earlier card that stays visible
-const THEMES = [
-    {
-        card: "bg-[#171918] text-white",
-        muted: "text-white/70",
-        line: "border-white/25",
-        glow: "rgba(255,255,255,0.14)"
-    },
-    {
-        card: "bg-white text-black",
-        muted: "text-[#5F5F5C]",
-        line: "border-black/15",
-        glow: "rgba(23,25,24,0.08)"
-    },
-    {
-        card: "bg-[#E2E1DC] text-black",
-        muted: "text-[#4D4D4A]",
-        line: "border-black/20",
-        glow: "rgba(255,255,255,0.75)"
-    }
-];
+const POINTS_COUNT = 3; // how many points to show below the paragraph
 /** First sentence (or first half) in black, the rest in grey. */ function splitTone(text) {
     const sentence = text.match(/^(.+?[.!?:—])\s+(.+)$/);
     if (sentence) return [
@@ -3827,23 +3440,13 @@ const THEMES = [
         words.slice(cut).join(" ")
     ];
 }
-const pad = (n)=>String(n).padStart(2, "0");
-/** Moves a soft light to wherever the mouse is on a card. */ function followPointer(event) {
-    const card = event.currentTarget;
-    const box = card.getBoundingClientRect();
-    // Scale correction keeps the light under the cursor on shrunken cards.
-    const scale = box.width / card.offsetWidth || 1;
-    card.style.setProperty("--x", `${(event.clientX - box.left) / scale}px`);
-    card.style.setProperty("--y", `${(event.clientY - box.top) / scale}px`);
-}
 function WhyRichmanSection() {
     _s();
     const { eyebrow, heading, description, pillars } = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["WHY_RICHMAN_COPY"];
     const [headingLead, headingTail] = splitTone(heading);
     const sectionRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
-    const [activeIndex, setActiveIndex] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
-    const [stacking, setStacking] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
-    // Header: images open like shutters, then drift at different speeds.
+    const points = pillars.slice(0, POINTS_COUNT);
+    // Images open like shutters, then drift at different speeds.
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
         "WhyRichmanSection.useEffect": ()=>{
             const section = sectionRef.current;
@@ -3894,436 +3497,169 @@ function WhyRichmanSection() {
             })["WhyRichmanSection.useEffect"];
         }
     }["WhyRichmanSection.useEffect"], []);
-    // Card stack: covered cards shrink and dim, and the side list follows along.
-    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
-        "WhyRichmanSection.useEffect": ()=>{
-            const section = sectionRef.current;
-            if (!section) return;
-            const query = window.matchMedia(STACK_QUERY);
-            const items = Array.from(section.querySelectorAll("[data-item]"));
-            let frame = 0;
-            const reset = {
-                "WhyRichmanSection.useEffect.reset": ()=>items.forEach({
-                        "WhyRichmanSection.useEffect.reset": (item)=>{
-                            const card = item.querySelector("[data-card]");
-                            const shade = item.querySelector("[data-shade]");
-                            if (card) card.style.transform = "";
-                            if (shade) shade.style.opacity = "0";
-                        }
-                    }["WhyRichmanSection.useEffect.reset"])
-            }["WhyRichmanSection.useEffect.reset"];
-            const update = {
-                "WhyRichmanSection.useEffect.update": ()=>{
-                    frame = 0;
-                    const boxes = items.map({
-                        "WhyRichmanSection.useEffect.update.boxes": (item)=>item.getBoundingClientRect()
-                    }["WhyRichmanSection.useEffect.update.boxes"]);
-                    if (!query.matches) {
-                        // Normal list: the active item is the last one above the middle of the screen.
-                        const passed = boxes.filter({
-                            "WhyRichmanSection.useEffect.update": (box)=>box.top < window.innerHeight * 0.55
-                        }["WhyRichmanSection.useEffect.update"]).length;
-                        setActiveIndex(Math.max(0, passed - 1));
-                        return;
-                    }
-                    // cover[i]: how far card i has slid over the card before it, from 0 to 1.
-                    const cover = boxes.map({
-                        "WhyRichmanSection.useEffect.update.cover": (box, i)=>{
-                            if (i === 0) return 1;
-                            const previous = boxes[i - 1];
-                            const gap = parseFloat(getComputedStyle(items[i - 1]).marginBottom) || 0;
-                            const travel = items[i - 1].offsetHeight + gap - PEEK;
-                            return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["gsap"].utils.clamp(0, 1, 1 - (box.top - previous.top - PEEK) / travel);
-                        }
-                    }["WhyRichmanSection.useEffect.update.cover"]);
-                    let depth = 0;
-                    for(let i = items.length - 1; i >= 0; i--){
-                        const card = items[i].querySelector("[data-card]");
-                        const shade = items[i].querySelector("[data-shade]");
-                        if (card) card.style.transform = `scale(${1 - Math.min(depth, 5) * 0.03})`;
-                        if (shade) shade.style.opacity = String(Math.min(depth, 1) * 0.25);
-                        depth += i === 0 ? 0 : cover[i];
-                    }
-                    let current = 0;
-                    cover.forEach({
-                        "WhyRichmanSection.useEffect.update": (value, i)=>{
-                            if (value > 0.5) current = i;
-                        }
-                    }["WhyRichmanSection.useEffect.update"]);
-                    setActiveIndex(current);
-                }
-            }["WhyRichmanSection.useEffect.update"];
-            const schedule = {
-                "WhyRichmanSection.useEffect.schedule": ()=>{
-                    if (!frame) frame = requestAnimationFrame(update);
-                }
-            }["WhyRichmanSection.useEffect.schedule"];
-            const onModeChange = {
-                "WhyRichmanSection.useEffect.onModeChange": ()=>{
-                    setStacking(query.matches);
-                    if (!query.matches) reset();
-                    schedule();
-                }
-            }["WhyRichmanSection.useEffect.onModeChange"];
-            onModeChange();
-            window.addEventListener("scroll", schedule, {
-                passive: true
-            });
-            window.addEventListener("resize", schedule);
-            query.addEventListener("change", onModeChange);
-            return ({
-                "WhyRichmanSection.useEffect": ()=>{
-                    cancelAnimationFrame(frame);
-                    window.removeEventListener("scroll", schedule);
-                    window.removeEventListener("resize", schedule);
-                    query.removeEventListener("change", onModeChange);
-                    reset();
-                }
-            })["WhyRichmanSection.useEffect"];
-        }
-    }["WhyRichmanSection.useEffect"], []);
-    const jumpTo = (index)=>{
-        const list = sectionRef.current?.querySelector("[data-list]");
-        if (!list) return;
-        const items = Array.from(list.querySelectorAll("[data-item]"));
-        // A stuck card reports its stuck position, so add up the heights before it instead.
-        const offset = items.slice(0, index).reduce((sum, item)=>sum + item.offsetHeight + (parseFloat(getComputedStyle(item).marginBottom) || 0), 0);
-        const stickAt = STACK_TOP + (stacking ? index * PEEK : 0);
-        const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        window.scrollTo({
-            top: window.scrollY + list.getBoundingClientRect().top + offset - stickAt + 1,
-            behavior: reduce ? "auto" : "smooth"
-        });
-    };
-    return(// No overflow-hidden here or on parents: the cards and side list are sticky.
-    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         ref: sectionRef,
         id: "why-richman",
         "aria-labelledby": "why-richman-heading",
-        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_98f0bb3a$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].className} bg-[#F3F3F1] py-20 text-black lg:py-36`,
+        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_98f0bb3a$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].className} bg-[#FFFFFF] py-20 text-[#20201E] lg:py-36`,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "px-6 sm:px-10 lg:px-[5.27vw]",
-            children: [
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "grid gap-14 lg:grid-cols-2 lg:items-center lg:gap-20",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    className: "mb-5 text-base font-semibold",
-                                    children: eyebrow
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                    lineNumber: 190,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                    id: "why-richman-heading",
-                                    className: "max-w-[14ch] text-[clamp(2.5rem,5vw,6rem)] font-medium leading-[1] tracking-[-0.045em]",
-                                    children: [
-                                        headingLead,
-                                        " ",
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                            className: "text-[#A3A3A0]",
-                                            children: headingTail
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                            lineNumber: 192,
-                                            columnNumber: 29
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                    lineNumber: 191,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    className: "mt-8 max-w-xl text-lg leading-relaxed text-[#5F5F5C] lg:text-xl",
-                                    children: description
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                    lineNumber: 194,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                            lineNumber: 189,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            "data-gallery": true,
-                            className: "relative w-full pb-16 sm:pb-24 lg:ml-auto lg:max-w-[min(100%,72vh)]",
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    "data-drift": "24",
-                                    className: "w-[78%]",
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        "data-shutter": true,
-                                        className: "relative aspect-[4/5] overflow-hidden",
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
-                                            src: "/images/why-consultation.jpg",
-                                            alt: "Richman Interiors designer reviewing villa material selections and renovation plans",
-                                            fill: true,
-                                            loading: "lazy",
-                                            sizes: "(min-width: 1024px) 35vw, 78vw",
-                                            className: "object-cover"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                            lineNumber: 202,
-                                            columnNumber: 17
-                                        }, this)
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "grid gap-14 lg:grid-cols-2 lg:items-center lg:gap-20",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                className: "mb-5 text-base font-semibold text-[#B49A70]",
+                                children: eyebrow
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
+                                lineNumber: 79,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                                id: "why-richman-heading",
+                                className: "max-w-[14ch] text-[clamp(2.5rem,5vw,6rem)] font-medium leading-[1] tracking-[-0.045em]",
+                                children: [
+                                    headingLead,
+                                    " ",
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "text-[#77746D]",
+                                        children: headingTail
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                        lineNumber: 201,
-                                        columnNumber: 15
+                                        lineNumber: 81,
+                                        columnNumber: 29
                                     }, this)
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                    lineNumber: 200,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    "data-drift": "70",
-                                    className: "absolute bottom-0 right-0 w-[46%]",
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        "data-shutter": true,
-                                        className: "relative aspect-[3/4] overflow-hidden border-[8px] border-[#F3F3F1]",
-                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
-                                            src: "/images/why-materials.jpg",
-                                            alt: "Curated villa material palette and 3D interior design presentation",
-                                            fill: true,
-                                            loading: "lazy",
-                                            sizes: "(min-width: 1024px) 21vw, 46vw",
-                                            className: "object-cover"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                            lineNumber: 207,
-                                            columnNumber: 17
-                                        }, this)
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                        lineNumber: 206,
-                                        columnNumber: 15
-                                    }, this)
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                    lineNumber: 205,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                            lineNumber: 199,
-                            columnNumber: 11
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                    lineNumber: 188,
-                    columnNumber: 9
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "mt-20 grid lg:mt-32 lg:grid-cols-[725fr_976fr]",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-                            "aria-label": "Jump to a commitment",
-                            className: "hidden self-start pr-16 lg:sticky lg:block",
-                            style: {
-                                top: STACK_TOP
-                            },
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ol", {
-                                    children: pillars.map((pillar, index)=>{
-                                        const isActive = index === activeIndex;
-                                        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                                type: "button",
-                                                onClick: ()=>jumpTo(index),
-                                                "aria-current": isActive ? "step" : undefined,
-                                                className: `group flex w-full cursor-pointer items-center gap-4 py-2.5 text-left text-[clamp(1.125rem,1.5vw,1.75rem)] font-medium tracking-[-0.02em] transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black ${isActive ? "text-black" : "text-[#8F8F8C] hover:text-black"}`,
-                                                children: [
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        "aria-hidden": "true",
-                                                        className: `h-px shrink-0 bg-current transition-all duration-500 motion-reduce:transition-none ${isActive ? "w-14" : "w-5 group-hover:w-9"}`
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                                        lineNumber: 227,
-                                                        columnNumber: 23
-                                                    }, this),
-                                                    pillar.title
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                                lineNumber: 221,
-                                                columnNumber: 21
-                                            }, this)
-                                        }, pillar.title, false, {
-                                            fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                            lineNumber: 220,
-                                            columnNumber: 19
-                                        }, this);
-                                    })
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                    lineNumber: 216,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    "aria-hidden": "true",
-                                    className: "mt-8 text-6xl font-medium tracking-[-0.05em] tabular-nums",
-                                    children: [
-                                        pad(activeIndex + 1),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                            className: "text-2xl text-[#A3A3A0]",
-                                            children: [
-                                                " / ",
-                                                pad(pillars.length)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                            lineNumber: 236,
-                                            columnNumber: 15
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                    lineNumber: 234,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                            lineNumber: 215,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ol", {
-                            "data-list": true,
-                            role: "list",
-                            children: pillars.map((pillar, index)=>{
-                                const theme = THEMES[index % THEMES.length];
-                                return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                    "data-item": true,
-                                    className: `mb-5 last:mb-0 ${stacking ? "sticky mb-[18vh]" : ""}`,
-                                    style: stacking ? {
-                                        top: STACK_TOP + index * PEEK
-                                    } : undefined,
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("article", {
-                                        "data-card": true,
-                                        onPointerMove: followPointer,
-                                        className: `group relative isolate flex origin-top flex-col justify-between gap-12 overflow-hidden rounded-[28px] p-7 shadow-[0_-12px_40px_-24px_rgba(0,0,0,0.35)] will-change-transform sm:p-10 lg:p-14 ${stacking ? "min-h-[min(480px,calc(100svh-220px))]" : "min-h-[280px]"} ${theme.card}`,
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
+                                lineNumber: 80,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                className: "mt-8 max-w-xl text-lg leading-relaxed text-[#77746D] lg:text-xl",
+                                children: description
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
+                                lineNumber: 83,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
+                                className: "mt-10 max-w-xl border-t border-[#D9D2C5]",
+                                children: points.map((point)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                                        className: "flex items-center gap-4 border-b border-[#D9D2C5] py-4 text-[clamp(1.125rem,1.5vw,1.5rem)] font-medium tracking-[-0.02em]",
                                         children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 "aria-hidden": "true",
-                                                className: "pointer-events-none absolute inset-0 -z-10 opacity-0 transition-opacity duration-500 group-hover:opacity-100",
-                                                style: {
-                                                    background: `radial-gradient(420px circle at var(--x, 50%) var(--y, 50%), ${theme.glow}, transparent 70%)`
-                                                }
+                                                className: "h-px w-8 shrink-0 bg-[#B49A70]"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                                lineNumber: 256,
-                                                columnNumber: 21
+                                                lineNumber: 94,
+                                                columnNumber: 19
                                             }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: `flex items-start justify-between border-b pb-8 ${theme.line}`,
-                                                children: [
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        "aria-hidden": "true",
-                                                        className: "text-[clamp(4rem,8vw,9rem)] font-medium leading-[0.8] tracking-[-0.06em] tabular-nums",
-                                                        children: pad(index + 1)
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                                        lineNumber: 259,
-                                                        columnNumber: 23
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        "aria-hidden": "true",
-                                                        className: `rounded-full border px-4 py-2 text-sm font-semibold tabular-nums ${theme.line}`,
-                                                        children: [
-                                                            pad(index + 1),
-                                                            " / ",
-                                                            pad(pillars.length)
-                                                        ]
-                                                    }, void 0, true, {
-                                                        fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                                        lineNumber: 262,
-                                                        columnNumber: 23
-                                                    }, this)
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                                lineNumber: 258,
-                                                columnNumber: 21
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                children: [
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                        className: "max-w-[18ch] text-[clamp(1.875rem,3vw,3.5rem)] font-medium leading-[1.08] tracking-[-0.035em]",
-                                                        children: pillar.title
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                                        lineNumber: 268,
-                                                        columnNumber: 23
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                        className: `mt-5 max-w-xl text-lg leading-relaxed ${theme.muted}`,
-                                                        children: pillar.description
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                                        lineNumber: 271,
-                                                        columnNumber: 23
-                                                    }, this)
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                                lineNumber: 267,
-                                                columnNumber: 21
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                "data-shade": true,
-                                                "aria-hidden": "true",
-                                                className: "pointer-events-none absolute inset-0 bg-black opacity-0"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                                lineNumber: 277,
-                                                columnNumber: 21
-                                            }, this)
+                                            point.title
                                         ]
-                                    }, void 0, true, {
+                                    }, point.title, true, {
                                         fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                        lineNumber: 250,
-                                        columnNumber: 19
+                                        lineNumber: 90,
+                                        columnNumber: 17
+                                    }, this))
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
+                                lineNumber: 88,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
+                        lineNumber: 78,
+                        columnNumber: 11
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        "data-gallery": true,
+                        className: "relative w-full pb-16 sm:pb-24 lg:ml-auto lg:max-w-[min(100%,72vh)]",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                "data-drift": "24",
+                                className: "w-[78%]",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    "data-shutter": true,
+                                    className: "relative aspect-[4/5] overflow-hidden",
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
+                                        src: "/images/why-consultation.jpg",
+                                        alt: "Richman Interiors designer reviewing villa material selections and renovation plans",
+                                        fill: true,
+                                        loading: "lazy",
+                                        sizes: "(min-width: 1024px) 35vw, 78vw",
+                                        className: "object-cover"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
+                                        lineNumber: 104,
+                                        columnNumber: 17
                                     }, this)
-                                }, pillar.title, false, {
+                                }, void 0, false, {
                                     fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                                    lineNumber: 244,
-                                    columnNumber: 17
-                                }, this);
-                            })
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                            lineNumber: 240,
-                            columnNumber: 11
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-                    lineNumber: 214,
-                    columnNumber: 9
-                }, this)
-            ]
-        }, void 0, true, {
+                                    lineNumber: 103,
+                                    columnNumber: 15
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
+                                lineNumber: 102,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                "data-drift": "70",
+                                className: "absolute bottom-0 right-0 w-[46%]",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    "data-shutter": true,
+                                    className: "relative aspect-[3/4] overflow-hidden border-[8px] border-[#FFFFFF]",
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
+                                        src: "/images/why-materials.jpg",
+                                        alt: "Curated villa material palette and 3D interior design presentation",
+                                        fill: true,
+                                        loading: "lazy",
+                                        sizes: "(min-width: 1024px) 21vw, 46vw",
+                                        className: "object-cover"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
+                                        lineNumber: 109,
+                                        columnNumber: 17
+                                    }, this)
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
+                                    lineNumber: 108,
+                                    columnNumber: 15
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
+                                lineNumber: 107,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
+                        lineNumber: 101,
+                        columnNumber: 11
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
+                lineNumber: 77,
+                columnNumber: 9
+            }, this)
+        }, void 0, false, {
             fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-            lineNumber: 186,
+            lineNumber: 76,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/sections/WhyRichmanSection.tsx",
-        lineNumber: 180,
+        lineNumber: 70,
         columnNumber: 5
-    }, this));
+    }, this);
 }
-_s(WhyRichmanSection, "HK2bfyv9IJtwciqzb0Fn3Da/RHU=");
+_s(WhyRichmanSection, "O9MYfDkQexHh+zrn37J6HLSAdf8=");
 _c = WhyRichmanSection;
 var _c;
 __turbopack_context__.k.register(_c, "WhyRichmanSection");
@@ -4410,7 +3746,7 @@ function BeforeAfterComparison({ beforeSrc, beforeAlt, afterSrc, afterAlt, befor
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                 "aria-hidden": "true",
-                className: `pointer-events-none absolute bottom-3 left-3 z-10 rounded-[2px] bg-[#171918]/72 px-2.5 py-1 text-[10.5px] font-semibold uppercase tracking-[0.2em] text-[#F8F6F1] backdrop-blur-sm transition-opacity duration-200 sm:bottom-5 sm:left-5 sm:px-3 sm:py-1.5 sm:text-[11px] ${position < 12 ? "opacity-30" : "opacity-100"}`,
+                className: `pointer-events-none absolute bottom-3 left-3 z-10 rounded-[2px] bg-[#20201E]/80 px-2.5 py-1 text-[10.5px] font-semibold uppercase tracking-[0.2em] text-[#F7F5F0] backdrop-blur-sm transition-opacity duration-200 sm:bottom-5 sm:left-5 sm:px-3 sm:py-1.5 sm:text-[11px] ${position < 12 ? "opacity-30" : "opacity-100"}`,
                 children: beforeLabel
             }, void 0, false, {
                 fileName: "[project]/src/components/ui/BeforeAfterComparison.tsx",
@@ -4419,11 +3755,11 @@ function BeforeAfterComparison({ beforeSrc, beforeAlt, afterSrc, afterAlt, befor
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                 "aria-hidden": "true",
-                className: `pointer-events-none absolute bottom-3 right-3 z-10 rounded-[2px] bg-[#171918]/72 px-2.5 py-1 text-[10.5px] font-semibold uppercase tracking-[0.2em] text-[#D5B576] backdrop-blur-sm transition-opacity duration-200 sm:bottom-5 sm:right-5 sm:px-3 sm:py-1.5 sm:text-[11px] ${position > 88 ? "opacity-30" : "opacity-100"}`,
+                className: `pointer-events-none absolute bottom-3 right-3 z-10 rounded-[2px] bg-[#20201E]/80 px-2.5 py-1 text-[10.5px] font-semibold uppercase tracking-[0.2em] text-[#B49A70] backdrop-blur-sm transition-opacity duration-200 sm:bottom-5 sm:right-5 sm:px-3 sm:py-1.5 sm:text-[11px] ${position > 88 ? "opacity-30" : "opacity-100"}`,
                 children: afterLabel
             }, void 0, false, {
                 fileName: "[project]/src/components/ui/BeforeAfterComparison.tsx",
-                lineNumber: 88,
+                lineNumber: 87,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -4438,7 +3774,7 @@ function BeforeAfterComparison({ beforeSrc, beforeAlt, afterSrc, afterAlt, befor
                 className: "compare-range peer absolute inset-0 z-20 m-0 h-full w-full cursor-ew-resize opacity-0"
             }, void 0, false, {
                 fileName: "[project]/src/components/ui/BeforeAfterComparison.tsx",
-                lineNumber: 98,
+                lineNumber: 96,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4448,20 +3784,20 @@ function BeforeAfterComparison({ beforeSrc, beforeAlt, afterSrc, afterAlt, befor
                     left: `${position}%`
                 },
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "mx-auto h-full w-[2px] bg-[#B99754] shadow-[0_0_12px_rgba(0,0,0,0.4)]"
+                    className: "mx-auto h-full w-[2px] bg-[#B49A70] shadow-[0_0_12px_rgba(0,0,0,0.4)]"
                 }, void 0, false, {
                     fileName: "[project]/src/components/ui/BeforeAfterComparison.tsx",
-                    lineNumber: 116,
+                    lineNumber: 114,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/ui/BeforeAfterComparison.tsx",
-                lineNumber: 111,
+                lineNumber: 109,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 "aria-hidden": "true",
-                className: "pointer-events-none absolute top-1/2 z-10 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#B99754] bg-[#F8F6F1] text-[#292824] shadow-[0_8px_24px_rgba(0,0,0,0.28)] transition-transform duration-100 peer-hover:scale-105 peer-active:scale-95 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-3 peer-focus-visible:outline-[#B99754] sm:h-12 sm:w-12",
+                className: "pointer-events-none absolute top-1/2 z-10 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#B49A70] bg-[#F7F5F0] text-[#20201E] shadow-[0_8px_24px_rgba(0,0,0,0.28)] transition-transform duration-100 peer-hover:scale-105 peer-active:scale-95 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-3 peer-focus-visible:outline-[#B49A70] sm:h-12 sm:w-12",
                 style: {
                     left: `${position}%`
                 },
@@ -4470,24 +3806,24 @@ function BeforeAfterComparison({ beforeSrc, beforeAlt, afterSrc, afterAlt, befor
                     fill: "none",
                     stroke: "currentColor",
                     strokeWidth: "1.75",
-                    className: "h-5 w-5 text-[#292824]",
+                    className: "h-5 w-5 text-[#20201E]",
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                         d: "M9 7l-4 5 4 5M15 7l4 5-4 5",
                         strokeLinecap: "round",
                         strokeLinejoin: "round"
                     }, void 0, false, {
                         fileName: "[project]/src/components/ui/BeforeAfterComparison.tsx",
-                        lineNumber: 131,
+                        lineNumber: 129,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/ui/BeforeAfterComparison.tsx",
-                    lineNumber: 124,
+                    lineNumber: 122,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/ui/BeforeAfterComparison.tsx",
-                lineNumber: 119,
+                lineNumber: 117,
                 columnNumber: 7
             }, this)
         ]

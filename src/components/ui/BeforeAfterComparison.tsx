@@ -78,18 +78,16 @@ export function BeforeAfterComparison({
       {/* Subtle corner labels */}
       <span
         aria-hidden="true"
-        className={`pointer-events-none absolute bottom-3 left-3 z-10 rounded-[2px] bg-[#171918]/72 px-2.5 py-1 text-[10.5px] font-semibold uppercase tracking-[0.2em] text-[#F8F6F1] backdrop-blur-sm transition-opacity duration-200 sm:bottom-5 sm:left-5 sm:px-3 sm:py-1.5 sm:text-[11px] ${
-          position < 12 ? "opacity-30" : "opacity-100"
-        }`}
+        className={`pointer-events-none absolute bottom-3 left-3 z-10 rounded-[2px] bg-[#20201E]/80 px-2.5 py-1 text-[10.5px] font-semibold uppercase tracking-[0.2em] text-[#F7F5F0] backdrop-blur-sm transition-opacity duration-200 sm:bottom-5 sm:left-5 sm:px-3 sm:py-1.5 sm:text-[11px] ${position < 12 ? "opacity-30" : "opacity-100"
+          }`}
       >
         {beforeLabel}
       </span>
 
       <span
         aria-hidden="true"
-        className={`pointer-events-none absolute bottom-3 right-3 z-10 rounded-[2px] bg-[#171918]/72 px-2.5 py-1 text-[10.5px] font-semibold uppercase tracking-[0.2em] text-[#D5B576] backdrop-blur-sm transition-opacity duration-200 sm:bottom-5 sm:right-5 sm:px-3 sm:py-1.5 sm:text-[11px] ${
-          position > 88 ? "opacity-30" : "opacity-100"
-        }`}
+        className={`pointer-events-none absolute bottom-3 right-3 z-10 rounded-[2px] bg-[#20201E]/80 px-2.5 py-1 text-[10.5px] font-semibold uppercase tracking-[0.2em] text-[#B49A70] backdrop-blur-sm transition-opacity duration-200 sm:bottom-5 sm:right-5 sm:px-3 sm:py-1.5 sm:text-[11px] ${position > 88 ? "opacity-30" : "opacity-100"
+          }`}
       >
         {afterLabel}
       </span>
@@ -113,12 +111,12 @@ export function BeforeAfterComparison({
         className="pointer-events-none absolute inset-y-0 z-10 -translate-x-1/2"
         style={{ left: `${position}%` }}
       >
-        <div className="mx-auto h-full w-[2px] bg-[#B99754] shadow-[0_0_12px_rgba(0,0,0,0.4)]" />
+        <div className="mx-auto h-full w-[2px] bg-[#B49A70] shadow-[0_0_12px_rgba(0,0,0,0.4)]" />
       </div>
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1/2 z-10 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#B99754] bg-[#F8F6F1] text-[#292824] shadow-[0_8px_24px_rgba(0,0,0,0.28)] transition-transform duration-100 peer-hover:scale-105 peer-active:scale-95 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-3 peer-focus-visible:outline-[#B99754] sm:h-12 sm:w-12"
+        className="pointer-events-none absolute top-1/2 z-10 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#B49A70] bg-[#F7F5F0] text-[#20201E] shadow-[0_8px_24px_rgba(0,0,0,0.28)] transition-transform duration-100 peer-hover:scale-105 peer-active:scale-95 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-3 peer-focus-visible:outline-[#B49A70] sm:h-12 sm:w-12"
         style={{ left: `${position}%` }}
       >
         <svg
@@ -126,7 +124,7 @@ export function BeforeAfterComparison({
           fill="none"
           stroke="currentColor"
           strokeWidth="1.75"
-          className="h-5 w-5 text-[#292824]"
+          className="h-5 w-5 text-[#20201E]"
         >
           <path
             d="M9 7l-4 5 4 5M15 7l4 5-4 5"

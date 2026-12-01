@@ -27,19 +27,19 @@ export function SectionHeading({
   return (
     <div className={`${alignment} ${className}`}>
       {eyebrow ? (
-        <p className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#8A6B32]">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#B49A70]">
           {eyebrow}
         </p>
       ) : null}
       <HeadingTag
         id={id}
-        className="mt-3 font-serif text-3xl font-light uppercase leading-[1.06] tracking-[-0.015em] text-[#252522] sm:text-4xl lg:text-[2.85rem]"
+        className="mt-3 font-serif text-3xl font-light uppercase leading-[1.06] tracking-[-0.015em] text-[#20201E] sm:text-4xl lg:text-[2.85rem]"
       >
         {heading}
       </HeadingTag>
       {description ? (
         <p
-          className={`mt-5 max-w-2xl text-base leading-[1.7] text-[#5B5852] ${align === "center" ? "mx-auto" : ""
+          className={`mt-5 max-w-2xl text-base leading-[1.7] text-[#77746D] ${align === "center" ? "mx-auto" : ""
             }`}
         >
           {description}

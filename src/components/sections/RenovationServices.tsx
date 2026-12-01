@@ -5,7 +5,7 @@ import { IntroductionMotion } from "./IntroductionMotion";
 
 const sans = Instrument_Sans({ subsets: ["latin"], display: "swap" });
 
-const MUTED = "text-[#737573]";
+const MUTED = "text-[#77746D]";
 
 // Desktop collage on a 12-column grid: a tall feature beside two stacked cards,
 // then the same arrangement mirrored. Repeats every six services.
@@ -44,7 +44,7 @@ export function RenovationServices() {
     <section
       id="services"
       aria-labelledby="services-heading"
-      className={`${sans.className} bg-[#171918] py-20 text-white lg:py-28`}
+      className={`${sans.className} bg-[#F7F5F0] py-20 text-[#20201E] lg:py-28`}
     >
       {/* Shared scroll-reveal wrapper from the introduction section */}
       <IntroductionMotion>
@@ -54,7 +54,7 @@ export function RenovationServices() {
             className="grid gap-10 lg:grid-cols-[725fr_976fr] lg:gap-y-0"
           >
             <div className="lg:pr-12">
-              <p className="mb-5 text-base font-semibold">
+              <p className="mb-5 text-base font-semibold text-[#B49A70]">
                 What your renovation includes
               </p>
               <h2
@@ -76,7 +76,7 @@ export function RenovationServices() {
               </p>
               <a
                 href="#consultation-form"
-                className="group mt-10 inline-flex min-h-[58px] items-center gap-4 rounded-full bg-white px-8 py-3 text-[17px] font-medium text-[#171918] transition-colors hover:bg-[#E9E9E7] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                className="group mt-10 inline-flex min-h-[58px] items-center gap-4 rounded-full bg-[#20201E] px-8 py-3 text-[17px] font-medium text-white transition-colors hover:bg-[#B49A70] hover:text-[#20201E] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20201E]"
               >
                 Discuss your villa scope
                 <Arrow />
@@ -92,7 +92,7 @@ export function RenovationServices() {
               const { slot, wide } = COLLAGE[index % COLLAGE.length];
               return (
                 <li key={service.number} data-reveal className={`flex ${slot}`}>
-                  <article className="group relative isolate flex min-h-[480px] w-full flex-col justify-between gap-16 overflow-hidden p-7 lg:min-h-0 xl:p-[50px]">
+                  <article className="group relative isolate flex min-h-[480px] w-full flex-col justify-between gap-16 overflow-hidden p-7 text-white lg:min-h-0 xl:p-[50px]">
                     <Image
                       src={service.image}
                       alt={service.imageAlt}
@@ -112,13 +112,13 @@ export function RenovationServices() {
                     />
 
                     <div>
-                      <span className="text-sm font-medium tabular-nums text-white/70">
+                      <span className="text-sm font-medium tabular-nums text-[#B49A70]">
                         {service.number}
                       </span>
                       <h3
                         className={`mt-3 max-w-[14ch] font-medium leading-[1.12] tracking-[-0.025em] ${wide
-                            ? "text-[clamp(2rem,3.4vw,4rem)]"
-                            : "text-[clamp(2rem,2.32vw,2.75rem)]"
+                          ? "text-[clamp(2rem,3.4vw,4rem)]"
+                          : "text-[clamp(2rem,2.32vw,2.75rem)]"
                           }`}
                       >
                         {service.title}
@@ -132,7 +132,7 @@ export function RenovationServices() {
                       {/* after:inset-0 makes the whole card clickable with one real link */}
                       <a
                         href="#consultation-form"
-                        className="mt-6 inline-flex h-[58px] items-center gap-4 rounded-full border border-white/45 px-8 text-[17px] font-semibold backdrop-blur-sm transition-colors after:absolute after:inset-0 group-hover:bg-white group-hover:text-[#171918] focus-visible:bg-white focus-visible:text-[#171918]"
+                        className="mt-6 inline-flex h-[58px] items-center gap-4 rounded-full border border-white/45 px-8 text-[17px] font-semibold text-white backdrop-blur-sm transition-colors after:absolute after:inset-0 group-hover:border-white group-hover:bg-white group-hover:text-[#20201E] focus-visible:border-white focus-visible:bg-white focus-visible:text-[#20201E]"
                       >
                         Enquire{" "}
                         <span className="sr-only">about {service.title}</span>

@@ -47,37 +47,35 @@ type SubmissionStatus =
   | { state: "error"; message: string };
 
 /* ---------- Design tokens (single place to tweak the look) ---------- */
-const INK = "#161616";
-
 const cardClass =
-  "rounded-2xl bg-white p-5 text-[#161616] shadow-[0_24px_60px_-20px_rgba(0,0,0,0.45)] sm:p-6";
+  "rounded-2xl border border-[#D9D2C5] bg-[#FFFFFF] p-5 text-[#20201E] shadow-[0_24px_60px_-20px_rgba(0,0,0,0.45)] sm:p-6";
 
-const labelClass = "mb-1.5 block text-[12px] font-medium text-[#3A3A3A]";
+const labelClass = "mb-1.5 block text-[12px] font-medium text-[#20201E]";
 
 const inputBase =
-  "w-full rounded-xl border bg-[#F2F1EF] px-4 py-3 text-sm text-[#161616] placeholder:text-[#8E8C88] outline-none transition-colors";
+  "w-full rounded-xl border bg-[#F7F5F0] px-4 py-3 text-sm text-[#20201E] placeholder:text-[#77746D] outline-none transition-colors";
 const inputOk =
-  "border-transparent focus:border-[#161616] focus:ring-1 focus:ring-[#161616]";
+  "border-[#D9D2C5] focus:border-[#B49A70] focus:ring-1 focus:ring-[#B49A70]";
 const inputErr =
   "border-[#C0392B] focus:border-[#C0392B] focus:ring-1 focus:ring-[#C0392B]";
 
 const chipBase =
-  "flex min-h-[42px] cursor-pointer flex-col items-center justify-center rounded-full border px-3 py-1 text-center text-xs font-medium leading-tight transition-colors duration-150 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[#161616]";
-const chipOn = "border-[#161616] bg-[#161616] text-white";
+  "flex min-h-[42px] cursor-pointer flex-col items-center justify-center rounded-full border px-3 py-1 text-center text-xs font-medium leading-tight transition-colors duration-150 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-[#B49A70]";
+const chipOn = "border-[#20201E] bg-[#20201E] text-[#F7F5F0]";
 const chipOff =
-  "border-[#E4E2DE] bg-white text-[#3A3A3A] hover:border-[#161616]";
+  "border-[#D9D2C5] bg-[#FFFFFF] text-[#20201E] hover:border-[#B49A70]";
 
 const pillPrimary =
-  "group relative flex min-h-[48px] w-full items-center rounded-full bg-[#161616] pl-5 pr-1.5 text-sm font-semibold text-white transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60";
+  "group relative flex min-h-[48px] w-full items-center rounded-full bg-[#B49A70] pl-5 pr-1.5 text-sm font-semibold text-[#20201E] transition-colors hover:bg-[#20201E] hover:text-[#F7F5F0] disabled:cursor-not-allowed disabled:opacity-60";
 const pillOutline =
-  "flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full border border-[#E4E2DE] bg-white px-5 text-sm font-semibold text-[#161616] transition-colors hover:border-[#161616] disabled:cursor-not-allowed disabled:opacity-60";
+  "flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full border border-[#D9D2C5] bg-[#FFFFFF] px-5 text-sm font-semibold text-[#20201E] transition-colors hover:border-[#B49A70] disabled:cursor-not-allowed disabled:opacity-60";
 
 /* ---------- Small presentational helpers ---------- */
 function ArrowBadge() {
   return (
     <span
       aria-hidden="true"
-      className="ml-auto flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-[#161616]"
+      className="ml-auto flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#20201E] text-[#F7F5F0] transition-colors group-hover:bg-[#B49A70] group-hover:text-[#20201E]"
     >
       <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
         <path
@@ -94,7 +92,7 @@ function ArrowBadge() {
 
 function RequiredMark() {
   return (
-    <span aria-hidden="true" className="ml-0.5 text-[#8E8C88]">
+    <span aria-hidden="true" className="ml-0.5 text-[#B49A70]">
       *
     </span>
   );
@@ -122,11 +120,11 @@ function ProgressBar({ step }: { step: FormStep }) {
             <li key={n} aria-current={step === n ? "step" : undefined}>
               <span
                 aria-hidden="true"
-                className={`block h-[3px] w-full rounded-full transition-colors duration-300 ${active ? "bg-[#161616]" : "bg-[#E4E2DE]"
+                className={`block h-[3px] w-full rounded-full transition-colors duration-300 ${active ? "bg-[#B49A70]" : "bg-[#D9D2C5]"
                   }`}
               />
               <span
-                className={`mt-2 block text-[11px] ${step === n ? "font-medium text-[#161616]" : "text-[#8E8C88]"
+                className={`mt-2 block text-[11px] ${step === n ? "font-medium text-[#20201E]" : "text-[#77746D]"
                   }`}
               >
                 <span className="mr-1.5 tabular-nums">0{n}</span>
@@ -221,7 +219,7 @@ function SelectBox({
         onBlur={onBlur}
         aria-invalid={error ? true : undefined}
         aria-describedby={error ? `${id}-error` : undefined}
-        className={`${inputBase} ${error ? inputErr : inputOk} ${value ? "" : "text-[#161616]"
+        className={`${inputBase} ${error ? inputErr : inputOk} ${value ? "" : "text-[#20201E]"
           }`}
       >
         {children}
@@ -491,7 +489,7 @@ export function LeadForm() {
       <div role="status" aria-live="polite" className={cardClass}>
         <span
           aria-hidden="true"
-          className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-[#161616] text-white"
+          className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-[#B49A70] text-[#20201E]"
         >
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
             <path
@@ -504,38 +502,38 @@ export function LeadForm() {
           </svg>
         </span>
 
-        <p className="text-[12px] text-[#8E8C88]">
+        <p className="text-[12px] text-[#77746D]">
           Consultation request received
         </p>
-        <h2 className="mt-1 text-[1.65rem] font-medium leading-tight tracking-tight text-[#161616]">
+        <h2 className="mt-1 text-[1.65rem] font-medium leading-tight tracking-tight text-[#20201E]">
           Thank you, {status.lead.fullName}.
         </h2>
-        <p className="mt-3 text-[13px] leading-relaxed text-[#5B5B5B]">
+        <p className="mt-3 text-[13px] leading-relaxed text-[#77746D]">
           Our villa renovation team has received your enquiry for your{" "}
-          <strong className="font-semibold text-[#161616]">
+          <strong className="font-semibold text-[#20201E]">
             {status.lead.propertyType}
           </strong>{" "}
           property in{" "}
-          <strong className="font-semibold text-[#161616]">
+          <strong className="font-semibold text-[#20201E]">
             {status.lead.villaLocation}
           </strong>{" "}
           ({status.lead.renovationScope}).
         </p>
 
-        <div className="mt-5 rounded-xl bg-[#F2F1EF] p-4 text-[13px] leading-relaxed text-[#5B5B5B]">
-          <p className="font-semibold text-[#161616]">Next step</p>
+        <div className="mt-5 rounded-xl border border-[#D9D2C5] bg-[#F7F5F0] p-4 text-[13px] leading-relaxed text-[#77746D]">
+          <p className="font-semibold text-[#20201E]">Next step</p>
           <p className="mt-1">
             A dedicated renovation specialist will contact you on{" "}
-            <span className="font-semibold text-[#161616]">
+            <span className="font-semibold text-[#20201E]">
               {status.lead.phoneNumber}
             </span>{" "}
             to arrange your complimentary site assessment and discuss your
             requirements.
           </p>
           {!status.persistedToCrm ? (
-            <p className="mt-2 text-xs text-[#8E8C88]">
+            <p className="mt-2 text-xs text-[#77746D]">
               Preview mode note: configure{" "}
-              <code className="rounded bg-white px-1 py-0.5 text-[11px] text-[#161616]">
+              <code className="rounded bg-[#FFFFFF] px-1 py-0.5 text-[11px] text-[#20201E]">
                 LEAD_WEBHOOK_URL
               </code>{" "}
               before campaign launch to forward enquiries to your CRM.
@@ -585,11 +583,11 @@ export function LeadForm() {
       <div className="mb-4">
         <h2
           id={formHeadingId}
-          className="text-[1.35rem] font-medium leading-tight tracking-tight text-[#161616]"
+          className="text-[1.35rem] font-medium leading-tight tracking-tight text-[#20201E]"
         >
           {HERO_COPY.formHeading}
         </h2>
-        <p className="mt-1.5 text-xs leading-snug text-[#8E8C88]">
+        <p className="mt-1.5 text-xs leading-snug text-[#77746D]">
           {HERO_COPY.formDescription}
         </p>
       </div>
@@ -715,7 +713,7 @@ export function LeadForm() {
                         <span>{option.label}</span>
                         {option.featured ? (
                           <span
-                            className={`text-[9px] font-normal leading-none ${isSelected ? "text-white/70" : "text-[#8E8C88]"
+                            className={`text-[9px] font-normal leading-none ${isSelected ? "text-[#B49A70]" : "text-[#77746D]"
                               }`}
                           >
                             Villa
@@ -861,14 +859,14 @@ export function LeadForm() {
             </>
           )}
 
-          <p className="pt-1 text-center text-[11.5px] text-[#8E8C88]">
+          <p className="pt-1 text-center text-[11.5px] text-[#77746D]">
             Prefer WhatsApp?{" "}
             <a
               href={COMPANY_INFO.whatsappBaseUrl}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => trackWhatsAppClick("hero_form_footer")}
-              className="font-semibold text-[#161616] underline decoration-[#161616]/40 underline-offset-4 hover:decoration-[#161616]"
+              className="font-semibold text-[#20201E] underline decoration-[#B49A70] underline-offset-4 hover:text-[#B49A70]"
             >
               Chat directly with our Dubai team
             </a>

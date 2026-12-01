@@ -17,14 +17,14 @@ export function Accordion({ items, defaultOpenId }: AccordionProps) {
   };
 
   return (
-    <div className="border-t border-[#E4DED4]">
+    <div className="border-t border-[#D9D2C5]">
       {items.map((item, index) => {
         const isOpen = openId === item.id;
         const triggerId = `${baseId}-trigger-${item.id}`;
         const panelId = `${baseId}-panel-${item.id}`;
 
         return (
-          <div key={item.id} className="border-b border-[#E4DED4]">
+          <div key={item.id} className="border-b border-[#D9D2C5]">
             <h3>
               <button
                 type="button"
@@ -32,19 +32,19 @@ export function Accordion({ items, defaultOpenId }: AccordionProps) {
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => toggleItem(item.id)}
-                className="group flex w-full min-h-[56px] items-start justify-between gap-4 py-5 text-left transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C4A15C] cursor-pointer sm:py-6"
+                className="group flex w-full min-h-[56px] items-start justify-between gap-4 py-5 text-left transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B49A70] cursor-pointer sm:py-6"
               >
                 <span className="flex items-baseline gap-3.5 pr-2">
-                  <span className="font-sans text-xs font-semibold tabular-nums tracking-[0.16em] text-[#8A6B32]">
+                  <span className="font-sans text-xs font-semibold tabular-nums tracking-[0.16em] text-[#B49A70]">
                     {String(index + 1).padStart(2, "0")}
                   </span>
-                  <span className="font-serif text-xl font-normal leading-snug text-[#252522] transition-colors duration-200 group-hover:text-[#AA8847] sm:text-2xl">
+                  <span className="font-serif text-xl font-normal leading-snug text-[#20201E] transition-colors duration-200 group-hover:text-[#B49A70] sm:text-2xl">
                     {item.question}
                   </span>
                 </span>
                 <span
                   aria-hidden="true"
-                  className={`relative mt-1.5 h-4 w-4 shrink-0 text-[#8A6B32] transition-transform duration-200 ${isOpen ? "rotate-45" : "rotate-0"
+                  className={`relative mt-1.5 h-4 w-4 shrink-0 text-[#B49A70] transition-transform duration-200 ${isOpen ? "rotate-45" : "rotate-0"
                     }`}
                 >
                   <span className="absolute left-0 top-1/2 h-[1.5px] w-full -translate-y-1/2 bg-current" />
@@ -63,7 +63,7 @@ export function Accordion({ items, defaultOpenId }: AccordionProps) {
             >
               <div className="overflow-hidden">
                 <div
-                  className="pb-6 pl-0 text-[15px] leading-[1.75] text-[#5B5852] sm:pl-8 sm:pb-7"
+                  className="pb-6 pl-0 text-[15px] leading-[1.75] text-[#77746D] sm:pl-8 sm:pb-7"
                   aria-hidden={!isOpen}
                 >
                   {item.paragraphs.map((paragraph, pIdx) => (
@@ -73,9 +73,9 @@ export function Accordion({ items, defaultOpenId }: AccordionProps) {
                   ))}
 
                   {item.bullets && item.bullets.length > 0 ? (
-                    <ul className="mt-3.5 space-y-2 border-l border-[#C4A15C]/65 pl-4">
+                    <ul className="mt-3.5 space-y-2 border-l border-[#B49A70]/65 pl-4">
                       {item.bullets.map((bullet, bIdx) => (
-                        <li key={bIdx} className="text-[#252522]">
+                        <li key={bIdx} className="text-[#20201E]">
                           {bullet}
                         </li>
                       ))}
@@ -87,7 +87,7 @@ export function Accordion({ items, defaultOpenId }: AccordionProps) {
                   ) : null}
 
                   {item.note ? (
-                    <p className="mt-3.5 border border-[#E4DED4] bg-[#EEE8DE]/80 px-4 py-3 text-sm font-medium text-[#252522]">
+                    <p className="mt-3.5 border border-[#D9D2C5] bg-[#F7F5F0] px-4 py-3 text-sm font-medium text-[#20201E]">
                       {item.note}
                     </p>
                   ) : null}

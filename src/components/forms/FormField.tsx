@@ -24,18 +24,18 @@ export function FormField({
     <div className="flex flex-col gap-1">
       <label
         htmlFor={id}
-        className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#292824]"
+        className="text-[10.5px] font-semibold uppercase tracking-[0.14em] text-[#20201E]"
       >
         {label}
         {required ? (
-          <span aria-hidden="true" className="ml-1 text-[#99793D]">
+          <span aria-hidden="true" className="ml-1 text-[#B49A70]">
             *
           </span>
         ) : null}
       </label>
 
       {hint ? (
-        <span id={hintId} className="text-[10.5px] leading-tight text-[#6B6760]">
+        <span id={hintId} className="text-[10.5px] leading-tight text-[#77746D]">
           {hint}
         </span>
       ) : null}
@@ -45,9 +45,9 @@ export function FormField({
         required={required}
         aria-invalid={error ? "true" : undefined}
         aria-describedby={describedBy}
-        className={`min-h-[44px] lg:min-h-[40px] w-full rounded-[3px] border bg-white/90 px-3 py-1.5 text-sm text-[#292824] placeholder:text-[#7A756D] transition-colors duration-150 focus-visible:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-[#B99754] ${error
-            ? "border-[#9B2C2C] bg-[#FFF8F8]"
-            : "border-[#E0D9CE] hover:border-[#B99754]"
+        className={`min-h-[44px] lg:min-h-[40px] w-full rounded-[3px] border bg-white/90 px-3 py-1.5 text-sm text-[#20201E] placeholder:text-[#77746D] transition-colors duration-150 focus-visible:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-[#B49A70] ${error
+          ? "border-[#9B2C2C] bg-[#FFF8F8]"
+          : "border-[#D9D2C5] hover:border-[#B49A70]"
           } ${className}`}
         {...inputProps}
       />

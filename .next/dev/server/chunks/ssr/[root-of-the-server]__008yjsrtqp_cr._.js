@@ -377,7 +377,7 @@ function BudgetSection() {
     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         id: "investment",
         "aria-labelledby": "investment-heading",
-        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_9a06a93$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].className} bg-white py-20 text-black lg:py-36`,
+        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_9a06a93$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].className} bg-[#F7F5F0] py-20 text-[#20201E] lg:py-36`,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$sections$2f$IntroductionMotion$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IntroductionMotion"], {
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "px-6 sm:px-10 lg:px-[5.27vw]",
@@ -389,7 +389,7 @@ function BudgetSection() {
                                 className: "self-start lg:sticky lg:top-28 lg:pr-16",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "mb-5 text-base font-semibold",
+                                        className: "mb-5 text-base font-semibold text-[#B49A70]",
                                         children: "Transparent investment"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/BudgetSection.tsx",
@@ -403,7 +403,7 @@ function BudgetSection() {
                                             headingLead,
                                             " ",
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "text-[#B3B3B3]",
+                                                className: "text-[#77746D]",
                                                 children: headingTail
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/BudgetSection.tsx",
@@ -425,7 +425,7 @@ function BudgetSection() {
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "mt-3 max-w-lg text-lg leading-relaxed text-[#6B6B6B]",
+                                        className: "mt-3 max-w-lg text-lg leading-relaxed text-[#77746D]",
                                         children: answerIntro
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/BudgetSection.tsx",
@@ -440,14 +440,14 @@ function BudgetSection() {
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ol", {
                                 role: "list",
-                                className: "border-t border-[#EBEBEB]",
+                                className: "border-t border-[#D9D2C5]",
                                 children: tiers.map((tier, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
                                         "data-reveal": true,
-                                        className: "group flex border-b border-[#EBEBEB] py-9 lg:py-12",
+                                        className: "group flex border-b border-[#D9D2C5] py-9 lg:py-12",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 "aria-hidden": "true",
-                                                className: "w-12 shrink-0 pt-2 text-base tabular-nums text-[#B3B3B3] transition-colors group-hover:text-black lg:w-[70px] lg:text-xl",
+                                                className: "w-12 shrink-0 pt-2 text-base tabular-nums text-[#B49A70] transition-colors group-hover:text-[#20201E] lg:w-[70px] lg:text-xl",
                                                 children: String(index + 1).padStart(2, "0")
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/BudgetSection.tsx",
@@ -469,7 +469,7 @@ function BudgetSection() {
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                className: "mt-3 text-lg leading-relaxed text-[#6B6B6B]",
+                                                                className: "mt-3 text-lg leading-relaxed text-[#77746D]",
                                                                 children: tier.scopeSummary
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/sections/BudgetSection.tsx",
@@ -483,7 +483,7 @@ function BudgetSection() {
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                        className: "w-fit shrink-0 rounded-full border border-[#E2E2E0] px-6 py-3 text-lg font-semibold tracking-[-0.015em] tabular-nums transition-colors duration-300 group-hover:border-[#171918] group-hover:bg-[#171918] group-hover:text-white xl:max-w-[45%] xl:shrink xl:text-xl",
+                                                        className: "w-fit shrink-0 rounded-full border border-[#D9D2C5] bg-[#FFFFFF] px-6 py-3 text-lg font-semibold tracking-[-0.015em] tabular-nums transition-colors duration-300 group-hover:border-[#B49A70] group-hover:bg-[#B49A70] group-hover:text-[#20201E] xl:max-w-[45%] xl:shrink xl:text-xl",
                                                         children: tier.priceRange
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/sections/BudgetSection.tsx",
@@ -515,7 +515,7 @@ function BudgetSection() {
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         "data-reveal": true,
-                        className: "mt-16 flex flex-col gap-8 bg-[#171918] p-8 text-white sm:p-12 lg:mt-28 lg:flex-row lg:items-center lg:justify-between lg:gap-16 lg:p-16",
+                        className: "mt-16 flex flex-col gap-8 bg-[#EAE5DC] p-8 text-[#20201E] ring-1 ring-[#D9D2C5] sm:p-12 lg:mt-28 lg:flex-row lg:items-center lg:justify-between lg:gap-16 lg:p-16",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 className: "max-w-4xl text-[clamp(1.375rem,2vw,2.25rem)] font-medium leading-[1.2] tracking-[-0.025em]",
@@ -527,7 +527,7 @@ function BudgetSection() {
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                 href: "#consultation-form",
-                                className: "group inline-flex min-h-[58px] w-fit shrink-0 items-center gap-4 rounded-full bg-white px-8 py-3 text-[17px] font-medium text-[#171918] transition-colors hover:bg-[#E9E9E7] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white",
+                                className: "group inline-flex min-h-[58px] w-fit shrink-0 items-center gap-4 rounded-full bg-[#20201E] px-8 py-3 text-[17px] font-medium text-white transition-colors hover:bg-[#B49A70] hover:text-[#20201E] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20201E]",
                                 children: [
                                     "Request site visit",
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -635,7 +635,7 @@ function FAQSection() {
     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         id: "faqs",
         "aria-labelledby": "faq-heading",
-        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_4b543c01$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].className} bg-white py-20 text-black lg:py-36`,
+        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_4b543c01$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].className} bg-[#F7F5F0] py-20 text-[#20201E] lg:py-36`,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$sections$2f$IntroductionMotion$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IntroductionMotion"], {
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "grid gap-14 px-6 sm:px-10 lg:grid-cols-[725fr_976fr] lg:gap-0 lg:px-[5.27vw]",
@@ -644,7 +644,7 @@ function FAQSection() {
                         className: "self-start lg:sticky lg:top-28 lg:pr-16",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "mb-5 text-base font-semibold",
+                                className: "mb-5 text-base font-semibold text-[#B49A70]",
                                 children: eyebrow
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/FAQSection.tsx",
@@ -658,7 +658,7 @@ function FAQSection() {
                                     headingLead,
                                     " ",
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "text-[#B3B3B3]",
+                                        className: "text-[#77746D]",
                                         children: headingTail
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/FAQSection.tsx",
@@ -672,7 +672,7 @@ function FAQSection() {
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "mt-8 max-w-lg text-lg leading-relaxed text-[#6B6B6B]",
+                                className: "mt-8 max-w-lg text-lg leading-relaxed text-[#77746D]",
                                 children: description
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/FAQSection.tsx",
@@ -689,7 +689,7 @@ function FAQSection() {
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                 href: "#consultation-form",
-                                className: "group mt-6 inline-flex min-h-[58px] items-center gap-4 rounded-full bg-[#171918] px-8 py-3 text-[17px] font-semibold text-white transition-colors hover:bg-black focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black",
+                                className: "group mt-6 inline-flex min-h-[58px] items-center gap-4 rounded-full bg-[#20201E] px-8 py-3 text-[17px] font-semibold text-[#F7F5F0] transition-colors hover:bg-[#B49A70] hover:text-[#20201E] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20201E]",
                                 children: [
                                     "Speak with our renovation team",
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -724,18 +724,18 @@ function FAQSection() {
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "self-start border-t border-[#EBEBEB]",
+                        className: "self-start border-t border-[#D9D2C5]",
                         children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$faqs$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FAQS"].map((faq, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("details", {
                                 name: "richman-faq",
                                 open: index === 0,
-                                className: "group border-b border-[#EBEBEB]",
+                                className: "group border-b border-[#D9D2C5]",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("summary", {
-                                        className: "flex cursor-pointer list-none items-center gap-4 py-7 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-black lg:gap-0 lg:py-9 [&::-webkit-details-marker]:hidden",
+                                        className: "flex cursor-pointer list-none items-center gap-4 py-7 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B49A70] lg:gap-0 lg:py-9 [&::-webkit-details-marker]:hidden",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 "aria-hidden": "true",
-                                                className: "w-8 shrink-0 text-base tabular-nums text-[#B3B3B3] group-open:text-black lg:w-[70px] lg:text-xl",
+                                                className: "w-8 shrink-0 text-base tabular-nums text-[#77746D] group-open:text-[#B49A70] lg:w-[70px] lg:text-xl",
                                                 children: String(index + 1).padStart(2, "0")
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/FAQSection.tsx",
@@ -752,7 +752,7 @@ function FAQSection() {
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 "aria-hidden": "true",
-                                                className: "ml-2 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#E2E2E0] transition-[background-color,color,rotate] duration-300 group-open:rotate-45 group-open:border-[#171918] group-open:bg-[#171918] group-open:text-white motion-reduce:transition-none lg:ml-8 lg:h-14 lg:w-14",
+                                                className: "ml-2 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#D9D2C5] transition-[background-color,color,rotate] duration-300 group-open:rotate-45 group-open:border-[#B49A70] group-open:bg-[#B49A70] group-open:text-[#20201E] motion-reduce:transition-none lg:ml-8 lg:h-14 lg:w-14",
                                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                     viewBox: "0 0 16 16",
                                                     stroke: "currentColor",
@@ -782,7 +782,7 @@ function FAQSection() {
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "space-y-4 pb-8 pl-12 pr-4 text-lg leading-relaxed text-[#5F5F5C] lg:pb-10 lg:pl-[70px] lg:pr-24",
+                                        className: "space-y-4 pb-8 pl-12 pr-4 text-lg leading-relaxed text-[#77746D] lg:pb-10 lg:pl-[70px] lg:pr-24",
                                         children: [
                                             faq.paragraphs.map((paragraph, pIndex)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                     children: paragraph
@@ -792,7 +792,7 @@ function FAQSection() {
                                                     columnNumber: 21
                                                 }, this)),
                                             faq.bullets && faq.bullets.length > 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
-                                                className: "list-disc space-y-2 pl-5 text-base text-[#5F5F5C]",
+                                                className: "list-disc space-y-2 pl-5 text-base text-[#77746D]",
                                                 children: faq.bullets.map((bullet, bIndex)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
                                                         children: bullet
                                                     }, bIndex, false, {
@@ -813,7 +813,7 @@ function FAQSection() {
                                                 columnNumber: 34
                                             }, this) : null,
                                             faq.note ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: "border-l-2 border-[#C4A15C] pl-4 text-base text-[#171918]",
+                                                className: "border-l-2 border-[#B49A70] pl-4 text-base text-[#20201E]",
                                                 children: faq.note
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/FAQSection.tsx",
@@ -924,7 +924,7 @@ function HeroSection() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         id: "top",
         "aria-labelledby": "hero-heading",
-        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_b3300f48$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].className} relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-[#171918] text-white lg:min-h-[max(660px,100svh)]`,
+        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_b3300f48$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].className} relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-[#20201E] text-white lg:min-h-[max(660px,100svh)]`,
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "absolute inset-0",
@@ -974,55 +974,35 @@ function HeroSection() {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "hero-animate-heading",
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                            className: "inline-flex items-center gap-3 rounded-full border border-white/25 bg-black/25 px-5 py-2.5 text-sm font-medium backdrop-blur-md",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    "aria-hidden": "true",
-                                                    className: "h-1.5 w-1.5 shrink-0 rounded-full bg-white"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                                    lineNumber: 38,
-                                                    columnNumber: 17
-                                                }, this),
-                                                __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["HERO_COPY"].eyebrow
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                            lineNumber: 37,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-                                            id: "hero-heading",
-                                            className: "mt-6 text-[clamp(2.5rem,min(4.6vw,9.5vh),6rem)] font-medium leading-[1] tracking-[-0.045em]",
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    className: "block",
-                                                    children: "Your Existing Villa."
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                                    lineNumber: 46,
-                                                    columnNumber: 17
-                                                }, this),
-                                                "A Completely New",
-                                                " ",
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    className: "text-white/55",
-                                                    children: "Experience."
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                                    lineNumber: 48,
-                                                    columnNumber: 17
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                            lineNumber: 42,
-                                            columnNumber: 15
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
+                                        id: "hero-heading",
+                                        className: "text-[clamp(2.5rem,min(4.6vw,9.5vh),6rem)] font-medium leading-[1] tracking-[-0.045em]",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                className: "block",
+                                                children: "Your Existing Villa."
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/sections/HeroSection.tsx",
+                                                lineNumber: 41,
+                                                columnNumber: 17
+                                            }, this),
+                                            "A Completely New",
+                                            " ",
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                className: "text-[#B49A70]",
+                                                children: "Experience."
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/sections/HeroSection.tsx",
+                                                lineNumber: 43,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/sections/HeroSection.tsx",
+                                        lineNumber: 37,
+                                        columnNumber: 15
+                                    }, this)
+                                }, void 0, false, {
                                     fileName: "[project]/src/components/sections/HeroSection.tsx",
                                     lineNumber: 36,
                                     columnNumber: 13
@@ -1031,35 +1011,35 @@ function HeroSection() {
                                     className: "hero-animate-copy",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "mt-5 max-w-xl space-y-2 text-base leading-relaxed text-white/85 lg:text-lg",
+                                            className: "mt-5 max-w-xl space-y-2 text-base leading-relaxed text-[#F7F5F0]/85 lg:text-lg",
                                             children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["HERO_COPY"].paragraphs.map((paragraph, idx)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                     children: paragraph
                                                 }, idx, false, {
                                                     fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                                    lineNumber: 55,
+                                                    lineNumber: 50,
                                                     columnNumber: 19
                                                 }, this))
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                            lineNumber: 53,
+                                            lineNumber: 48,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "mt-6",
                                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                 href: "#introduction",
-                                                className: "group inline-flex min-h-[62px] items-center gap-6 rounded-full bg-white py-1.5 pl-7 pr-1.5 text-base font-semibold text-[#171918] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white",
+                                                className: "group inline-flex min-h-[62px] items-center gap-6 rounded-full bg-[#B49A70] py-1.5 pl-7 pr-1.5 text-base font-semibold text-[#20201E] transition-colors hover:bg-[#F7F5F0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B49A70]",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         children: "Explore the villa experience"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                                        lineNumber: 64,
+                                                        lineNumber: 59,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         "aria-hidden": "true",
-                                                        className: "flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#171918] text-white transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none",
+                                                        className: "flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#20201E] text-[#F7F5F0] transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none",
                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                             viewBox: "0 0 20 12",
                                                             fill: "none",
@@ -1072,34 +1052,34 @@ function HeroSection() {
                                                                 strokeLinejoin: "round"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                                                lineNumber: 67,
+                                                                lineNumber: 62,
                                                                 columnNumber: 23
                                                             }, this)
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                                            lineNumber: 66,
+                                                            lineNumber: 61,
                                                             columnNumber: 21
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                                        lineNumber: 65,
+                                                        lineNumber: 60,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                                lineNumber: 60,
+                                                lineNumber: 55,
                                                 columnNumber: 17
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                            lineNumber: 59,
+                                            lineNumber: 54,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                    lineNumber: 52,
+                                    lineNumber: 47,
                                     columnNumber: 13
                                 }, this)
                             ]
@@ -1112,12 +1092,12 @@ function HeroSection() {
                             className: "hero-animate-form lg:col-span-6 lg:ml-auto lg:w-full lg:max-w-[460px] xl:col-span-5",
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$sections$2f$HeroLeadForm$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["HeroLeadForm"], {}, void 0, false, {
                                 fileName: "[project]/src/components/sections/HeroSection.tsx",
-                                lineNumber: 77,
+                                lineNumber: 72,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/HeroSection.tsx",
-                            lineNumber: 76,
+                            lineNumber: 71,
                             columnNumber: 11
                         }, this)
                     ]
@@ -1177,11 +1157,11 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$section
 ;
 ;
 ;
-const MUTED = "text-[#B3B3B3]";
+const MUTED = "text-[#77746D]";
 const SHELL = "px-6 sm:px-10 lg:px-[5.27vw]";
 // Left label column and right content column, matching the reference proportions.
 const GRID = "grid gap-y-8 lg:grid-cols-[725fr_976fr]";
-/** Black lead and grey tail: split after the first sentence, otherwise near the middle. */ function splitTone(text) {
+/** Charcoal lead and muted grey tail: split after the first sentence, otherwise near the middle. */ function splitTone(text) {
     const sentence = text.match(/^(.+?[.!?:—])\s+(.+)$/);
     if (sentence) return [
         sentence[1],
@@ -1201,82 +1181,111 @@ function IntroductionSection() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         id: "introduction",
         "aria-labelledby": "intro-heading",
-        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_5949104b$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].className} bg-white py-20 text-black lg:py-36`,
+        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_5949104b$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].className} bg-[#FFFFFF] py-20 text-[#20201E] lg:py-36`,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$sections$2f$IntroductionMotion$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IntroductionMotion"], {
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: SHELL,
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: GRID,
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "text-base font-semibold lg:pt-3 lg:text-[clamp(1rem,1.05vw,1.25rem)]",
-                                children: "Private Villa Living"
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                lineNumber: 38,
-                                columnNumber: 13
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                "data-reveal": true,
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            "data-reveal": true,
+                            className: "mb-10 border-b border-[#D9D2C5] pb-8 lg:mb-14 lg:pb-10",
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                                id: "intro-heading",
+                                className: "text-[clamp(1.75rem,3vw,3.25rem)] font-medium uppercase leading-[1.08] tracking-[-0.025em] text-[#20201E]",
                                 children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "text-[clamp(1.875rem,2.85vw,3.5rem)] font-medium leading-[1.2] tracking-[-0.025em]",
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                                id: "intro-heading",
-                                                className: "inline font-medium",
-                                                children: [
-                                                    heading,
-                                                    /[.!?]$/.test(heading) ? "" : "."
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                                lineNumber: 44,
-                                                columnNumber: 17
-                                            }, this),
-                                            " ",
-                                            lead && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                className: `inline ${MUTED}`,
-                                                children: lead
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                                lineNumber: 48,
-                                                columnNumber: 26
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                        lineNumber: 43,
-                                        columnNumber: 15
-                                    }, this),
-                                    rest.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "mt-8 max-w-2xl space-y-4 text-lg leading-relaxed text-[#6B6B6B]",
-                                        children: rest.map((paragraph)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                children: paragraph
-                                            }, paragraph, false, {
-                                                fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                                lineNumber: 54,
-                                                columnNumber: 21
-                                            }, this))
+                                    "LUXURY VILLA RENOVATION",
+                                    " ",
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "text-[#B49A70]",
+                                        children: "IN DUBAI"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                        lineNumber: 52,
-                                        columnNumber: 17
+                                        lineNumber: 42,
+                                        columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                lineNumber: 42,
+                                lineNumber: 37,
                                 columnNumber: 13
                             }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                        lineNumber: 37,
-                        columnNumber: 11
-                    }, this)
-                }, void 0, false, {
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/sections/IntroductionSection.tsx",
+                            lineNumber: 36,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: GRID,
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                    className: "text-base font-semibold text-[#B49A70] lg:pt-3 lg:text-[clamp(1rem,1.05vw,1.25rem)]",
+                                    children: "Private Villa Living"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/sections/IntroductionSection.tsx",
+                                    lineNumber: 48,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    "data-reveal": true,
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "text-[clamp(1.875rem,2.85vw,3.5rem)] font-medium leading-[1.2] tracking-[-0.025em]",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                                    className: "inline font-medium",
+                                                    children: [
+                                                        heading,
+                                                        /[.!?]$/.test(heading) ? "" : "."
+                                                    ]
+                                                }, void 0, true, {
+                                                    fileName: "[project]/src/components/sections/IntroductionSection.tsx",
+                                                    lineNumber: 54,
+                                                    columnNumber: 17
+                                                }, this),
+                                                " ",
+                                                lead && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: `inline ${MUTED}`,
+                                                    children: lead
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/sections/IntroductionSection.tsx",
+                                                    lineNumber: 58,
+                                                    columnNumber: 26
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/components/sections/IntroductionSection.tsx",
+                                            lineNumber: 53,
+                                            columnNumber: 15
+                                        }, this),
+                                        rest.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "mt-8 max-w-2xl space-y-4 text-lg leading-relaxed text-[#77746D]",
+                                            children: rest.map((paragraph)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    children: paragraph
+                                                }, paragraph, false, {
+                                                    fileName: "[project]/src/components/sections/IntroductionSection.tsx",
+                                                    lineNumber: 64,
+                                                    columnNumber: 21
+                                                }, this))
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/components/sections/IntroductionSection.tsx",
+                                            lineNumber: 62,
+                                            columnNumber: 17
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/src/components/sections/IntroductionSection.tsx",
+                                    lineNumber: 52,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/src/components/sections/IntroductionSection.tsx",
+                            lineNumber: 47,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
                     fileName: "[project]/src/components/sections/IntroductionSection.tsx",
                     lineNumber: 35,
                     columnNumber: 9
@@ -1291,40 +1300,40 @@ function IntroductionSection() {
                                 className: GRID,
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "text-base font-semibold text-[#8A6B32] lg:pt-3 lg:text-[clamp(1rem,1.05vw,1.25rem)]",
+                                        className: "text-base font-semibold text-[#B49A70] lg:pt-3 lg:text-[clamp(1rem,1.05vw,1.25rem)]",
                                         children: "Before & After"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                        lineNumber: 66,
+                                        lineNumber: 76,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                        className: "text-[clamp(2rem,3.4vw,4rem)] font-medium leading-[1.06] tracking-[-0.03em] text-black",
+                                        className: "text-[clamp(2rem,3.4vw,4rem)] font-medium leading-[1.06] tracking-[-0.03em] text-[#20201E]",
                                         children: [
                                             "Your Existing Villa.",
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "block text-[#B99754]",
+                                                className: "block text-[#B49A70]",
                                                 children: "A Completely New Experience."
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                                lineNumber: 72,
+                                                lineNumber: 82,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                        lineNumber: 70,
+                                        lineNumber: 80,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                lineNumber: 65,
+                                lineNumber: 75,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                            lineNumber: 64,
+                            lineNumber: 74,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1338,18 +1347,18 @@ function IntroductionSection() {
                                 className: "sm:rounded-[6px]"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                lineNumber: 83,
+                                lineNumber: 93,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                            lineNumber: 79,
+                            lineNumber: 89,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                    lineNumber: 63,
+                    lineNumber: 73,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1371,18 +1380,18 @@ function IntroductionSection() {
                                                 children: closingTail
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                                lineNumber: 99,
+                                                lineNumber: 109,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                        lineNumber: 97,
+                                        lineNumber: 107,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                         href: "#services",
-                                        className: "group mt-10 inline-flex h-[58px] items-center gap-4 rounded-full bg-[#171918] px-8 text-[17px] font-semibold text-white transition-colors hover:bg-black focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black",
+                                        className: "group mt-10 inline-flex h-[58px] items-center gap-4 rounded-full bg-[#20201E] px-8 text-[17px] font-semibold text-[#F7F5F0] transition-colors hover:bg-[#B49A70] hover:text-[#20201E] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20201E]",
                                         children: [
                                             ctaLabel,
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
@@ -1396,42 +1405,42 @@ function IntroductionSection() {
                                                     d: "M0 7h18M12 1l6 6-6 6"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                                    lineNumber: 108,
+                                                    lineNumber: 118,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                                lineNumber: 107,
+                                                lineNumber: 117,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                        lineNumber: 102,
+                                        lineNumber: 112,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                lineNumber: 96,
+                                lineNumber: 106,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ol", {
                                 role: "list",
-                                className: "border-t border-[#EBEBEB]",
+                                className: "border-t border-[#D9D2C5]",
                                 children: painPoints.map((point, i)=>{
                                     const [first, second] = splitTone(point);
                                     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
                                         "data-reveal": true,
-                                        className: "flex border-b border-[#EBEBEB] py-8",
+                                        className: "flex border-b border-[#D9D2C5] py-8",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 "aria-hidden": "true",
-                                                className: `w-12 shrink-0 self-center text-base tabular-nums lg:w-[70px] lg:text-xl ${MUTED}`,
+                                                className: "w-12 shrink-0 self-center text-base tabular-nums text-[#B49A70] lg:w-[70px] lg:text-xl",
                                                 children: String(i + 1).padStart(2, "0")
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                                lineNumber: 118,
+                                                lineNumber: 128,
                                                 columnNumber: 21
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1444,36 +1453,36 @@ function IntroductionSection() {
                                                         children: second
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                                        lineNumber: 122,
+                                                        lineNumber: 132,
                                                         columnNumber: 31
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                                lineNumber: 121,
+                                                lineNumber: 131,
                                                 columnNumber: 21
                                             }, this)
                                         ]
                                     }, point, true, {
                                         fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                        lineNumber: 117,
+                                        lineNumber: 127,
                                         columnNumber: 19
                                     }, this);
                                 })
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                                lineNumber: 113,
+                                lineNumber: 123,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                        lineNumber: 95,
+                        lineNumber: 105,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/sections/IntroductionSection.tsx",
-                    lineNumber: 93,
+                    lineNumber: 103,
                     columnNumber: 9
                 }, this)
             ]
@@ -1527,7 +1536,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$section
 ;
 ;
 ;
-const MUTED = "text-[#737573]";
+const MUTED = "text-[#77746D]";
 // Desktop collage on a 12-column grid: a tall feature beside two stacked cards,
 // then the same arrangement mirrored. Repeats every six services.
 const COLLAGE = [
@@ -1581,7 +1590,7 @@ function RenovationServices() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         id: "services",
         "aria-labelledby": "services-heading",
-        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_8f5fe317$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].className} bg-[#171918] py-20 text-white lg:py-28`,
+        className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$instrument_sans_8f5fe317$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].className} bg-[#F7F5F0] py-20 text-[#20201E] lg:py-28`,
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$sections$2f$IntroductionMotion$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["IntroductionMotion"], {
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "px-6 sm:px-10 lg:px-[5.27vw]",
@@ -1594,7 +1603,7 @@ function RenovationServices() {
                                 className: "lg:pr-12",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "mb-5 text-base font-semibold",
+                                        className: "mb-5 text-base font-semibold text-[#B49A70]",
                                         children: "What your renovation includes"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/RenovationServices.tsx",
@@ -1651,7 +1660,7 @@ function RenovationServices() {
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                         href: "#consultation-form",
-                                        className: "group mt-10 inline-flex min-h-[58px] items-center gap-4 rounded-full bg-white px-8 py-3 text-[17px] font-medium text-[#171918] transition-colors hover:bg-[#E9E9E7] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white",
+                                        className: "group mt-10 inline-flex min-h-[58px] items-center gap-4 rounded-full bg-[#20201E] px-8 py-3 text-[17px] font-medium text-white transition-colors hover:bg-[#B49A70] hover:text-[#20201E] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20201E]",
                                         children: [
                                             "Discuss your villa scope",
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(Arrow, {}, void 0, false, {
@@ -1686,7 +1695,7 @@ function RenovationServices() {
                                 "data-reveal": true,
                                 className: `flex ${slot}`,
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("article", {
-                                    className: "group relative isolate flex min-h-[480px] w-full flex-col justify-between gap-16 overflow-hidden p-7 lg:min-h-0 xl:p-[50px]",
+                                    className: "group relative isolate flex min-h-[480px] w-full flex-col justify-between gap-16 overflow-hidden p-7 text-white lg:min-h-0 xl:p-[50px]",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
                                             src: service.image,
@@ -1711,7 +1720,7 @@ function RenovationServices() {
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    className: "text-sm font-medium tabular-nums text-white/70",
+                                                    className: "text-sm font-medium tabular-nums text-[#B49A70]",
                                                     children: service.number
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/RenovationServices.tsx",
@@ -1744,7 +1753,7 @@ function RenovationServices() {
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                     href: "#consultation-form",
-                                                    className: "mt-6 inline-flex h-[58px] items-center gap-4 rounded-full border border-white/45 px-8 text-[17px] font-semibold backdrop-blur-sm transition-colors after:absolute after:inset-0 group-hover:bg-white group-hover:text-[#171918] focus-visible:bg-white focus-visible:text-[#171918]",
+                                                    className: "mt-6 inline-flex h-[58px] items-center gap-4 rounded-full border border-white/45 px-8 text-[17px] font-semibold text-white backdrop-blur-sm transition-colors after:absolute after:inset-0 group-hover:border-white group-hover:bg-white group-hover:text-[#20201E] focus-visible:border-white focus-visible:bg-white focus-visible:text-[#20201E]",
                                                     children: [
                                                         "Enquire",
                                                         " ",

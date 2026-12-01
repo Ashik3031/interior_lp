@@ -29,18 +29,18 @@ const SOCIAL_LINKS = [
 ] as const;
 
 const focusRing =
-  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white";
+  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#B49A70]";
 
 // Same pill treatment as the header nav links.
-const pillLink = `-ml-3 inline-flex min-h-[40px] items-center rounded-full px-3 text-[15px] font-medium text-white/80 transition-colors duration-200 hover:bg-white/10 hover:text-white ${focusRing}`;
+const pillLink = `-ml-3 inline-flex min-h-[40px] items-center rounded-full px-3 text-[15px] font-medium text-[#D9D2C5] transition-colors duration-200 hover:bg-white/10 hover:text-white ${focusRing}`;
 
 const bookClass =
-  "group inline-flex shrink-0 items-center rounded-full bg-white font-semibold text-[#171918] transition-colors hover:bg-[#E9E9E7] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white";
+  "group inline-flex shrink-0 items-center rounded-full bg-[#B49A70] font-semibold text-[#20201E] transition-colors hover:bg-[#F7F5F0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B49A70]";
 
 export function Footer() {
   return (
     <footer
-      className={`${sans.className} border-t border-white/10 bg-[#171918] text-white`}
+      className={`${sans.className} border-t border-[#D9D2C5]/15 bg-[#20201E] text-[#F7F5F0]`}
     >
       <svg aria-hidden="true" focusable="false" width="0" height="0" className="absolute">
         <filter id={LOGO_FILTER_ID} colorInterpolationFilters="sRGB">
@@ -82,7 +82,7 @@ export function Footer() {
               </span>
             </a>
 
-            <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-white/70">
+            <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-[#D9D2C5]/80">
               Luxury villa renovation, bespoke interior design, and full
               design-to-handover execution across Dubai&apos;s premier villa
               communities.
@@ -96,7 +96,7 @@ export function Footer() {
               <span className="whitespace-nowrap">Book consultation</span>
               <span
                 aria-hidden="true"
-                className="flex h-10 w-10 items-center justify-center rounded-full bg-[#171918] text-white transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none"
+                className="flex h-10 w-10 items-center justify-center rounded-full bg-[#20201E] text-[#F7F5F0] transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none"
               >
                 <svg viewBox="0 0 20 14" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-3 w-4">
                   <path d="M0 7h18M12 1l6 6-6 6" />
@@ -107,7 +107,7 @@ export function Footer() {
 
           {/* Navigation */}
           <nav aria-label="Footer" className="lg:col-span-3">
-            <p className="text-sm font-medium text-white/50">Explore</p>
+            <p className="text-sm font-medium text-[#B49A70]">Explore</p>
             <ul className="mt-3 space-y-0.5">
               {FOOTER_NAV_LINKS.map((link) => (
                 <li key={link.href}>
@@ -121,13 +121,13 @@ export function Footer() {
 
           {/* Contact & Dubai studio */}
           <div className="lg:col-span-4">
-            <p className="text-sm font-medium text-white/50">Dubai studio</p>
-            <address className="mt-3 space-y-3 text-[15px] not-italic leading-relaxed text-white/75">
+            <p className="text-sm font-medium text-[#B49A70]">Dubai studio</p>
+            <address className="mt-3 space-y-3 text-[15px] not-italic leading-relaxed text-[#D9D2C5]/85">
               <p>{COMPANY_INFO.address}</p>
               <p>
                 <a
                   href={COMPANY_INFO.phoneHref}
-                  className={`font-medium text-white transition-colors hover:text-white/70 ${focusRing}`}
+                  className={`font-medium text-white transition-colors hover:text-[#B49A70] ${focusRing}`}
                 >
                   {COMPANY_INFO.phoneDisplay}
                 </a>
@@ -135,7 +135,7 @@ export function Footer() {
               <p>
                 <a
                   href={`mailto:${COMPANY_INFO.email}`}
-                  className={`text-white/80 transition-colors hover:text-white ${focusRing}`}
+                  className={`text-[#D9D2C5] transition-colors hover:text-white ${focusRing}`}
                 >
                   {COMPANY_INFO.email}
                 </a>
@@ -146,7 +146,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackWhatsAppClick("footer")}
-                  className={`inline-flex min-h-[44px] items-center rounded-full border border-white/30 px-5 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-[#171918] ${focusRing}`}
+                  className={`inline-flex min-h-[44px] items-center rounded-full border border-[#B49A70]/60 px-5 text-sm font-semibold text-white transition-colors hover:bg-[#B49A70] hover:text-[#20201E] ${focusRing}`}
                 >
                   Message on WhatsApp
                 </a>
@@ -156,7 +156,7 @@ export function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-12 flex flex-col gap-4 border-t border-white/10 pt-6 text-xs text-white/55 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-12 flex flex-col gap-4 border-t border-[#D9D2C5]/15 pt-6 text-xs text-[#77746D] sm:flex-row sm:items-center sm:justify-between">
           <p>
             &copy; {COMPANY_INFO.legalDisplayName} — Luxury villa renovation,{" "}
             {COMPANY_INFO.city}, {COMPANY_INFO.country}.
@@ -168,7 +168,7 @@ export function Footer() {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`inline-flex min-h-[40px] items-center rounded-full px-3 text-[13px] font-medium text-white/70 transition-colors hover:bg-white/10 hover:text-white ${focusRing}`}
+                  className={`inline-flex min-h-[40px] items-center rounded-full px-3 text-[13px] font-medium text-[#D9D2C5]/80 transition-colors hover:bg-white/10 hover:text-white ${focusRing}`}
                 >
                   {social.label}
                 </a>

@@ -56,10 +56,10 @@ export function FinalCTASection() {
     <section
       id="final-cta"
       aria-labelledby="final-cta-heading"
-      className={`${sans.className} bg-white text-white`}
+      className={`${sans.className} bg-[#F7F5F0] text-[#F7F5F0]`}
     >
       <IntroductionMotion>
-        <div ref={frameRef} className="relative isolate flex min-h-[max(640px,100svh)] flex-col overflow-hidden bg-[#171918]">
+        <div ref={frameRef} className="relative isolate flex min-h-[max(640px,100svh)] flex-col overflow-hidden bg-[#20201E]">
           <div className="absolute inset-0 -z-20 overflow-hidden">
             <div data-image className="absolute inset-0">
               <Image
@@ -76,17 +76,17 @@ export function FinalCTASection() {
           <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-black/90 via-black/50 to-black/25" />
 
           <div className="flex flex-1 flex-col justify-between gap-20 px-6 py-14 sm:px-10 lg:px-[5.27vw] lg:py-20">
-            <p className="w-fit rounded-full border border-white/40 bg-black/20 px-5 py-2.5 text-sm font-semibold backdrop-blur-md">
+            <p className="w-fit rounded-full border border-[#B49A70]/60 bg-[#20201E]/35 px-5 py-2.5 text-sm font-semibold text-[#F7F5F0] backdrop-blur-md">
               Private consultation
             </p>
 
             <div>
               <h2 id="final-cta-heading" data-reveal className="max-w-[16ch] text-balance text-[clamp(2.75rem,6.6vw,8rem)] font-medium leading-[0.98] tracking-[-0.045em]">
-                {headingLead} <span className="text-white/60">{headingTail}</span>
+                {headingLead} <span className="text-[#B49A70]">{headingTail}</span>
               </h2>
 
-              <div data-reveal className="mt-10 flex flex-col gap-10 border-t border-white/25 pt-8 lg:mt-14 lg:flex-row lg:items-end lg:justify-between lg:gap-16 lg:pt-10">
-                <div className="max-w-2xl space-y-3 text-lg leading-relaxed text-white/85 lg:text-xl">
+              <div data-reveal className="mt-10 flex flex-col gap-10 border-t border-[#D9D2C5]/25 pt-8 lg:mt-14 lg:flex-row lg:items-end lg:justify-between lg:gap-16 lg:pt-10">
+                <div className="max-w-2xl space-y-3 text-lg leading-relaxed text-[#F7F5F0]/85 lg:text-xl">
                   {FINAL_CTA_COPY.paragraphs.map((paragraph) => (
                     <p key={paragraph}>{paragraph}</p>
                   ))}
@@ -95,11 +95,11 @@ export function FinalCTASection() {
                 <a
                   href="#consultation-form"
                   onClick={() => trackCTAClick(FINAL_CTA_COPY.ctaLabel, "final_cta_section")}
-                  className="group inline-flex min-h-[72px] w-full shrink-0 items-center justify-between gap-8 rounded-full bg-white py-2 pl-8 pr-2 text-lg font-semibold text-[#171918] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:w-auto"
+                  className="group inline-flex min-h-[72px] w-full shrink-0 items-center justify-between gap-8 rounded-full bg-[#B49A70] py-2 pl-8 pr-2 text-lg font-semibold text-[#20201E] transition-colors hover:bg-[#F7F5F0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B49A70] sm:w-auto"
                 >
                   {FINAL_CTA_COPY.ctaLabel}
                   {/* Arrow in a dark circle that tilts on hover */}
-                  <span aria-hidden="true" className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#171918] text-white transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none">
+                  <span aria-hidden="true" className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#20201E] text-[#F7F5F0] transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none">
                     <svg viewBox="0 0 20 14" fill="none" stroke="currentColor" strokeWidth="1.5" className="h-3.5 w-5">
                       <path d="M0 7h18M12 1l6 6-6 6" />
                     </svg>

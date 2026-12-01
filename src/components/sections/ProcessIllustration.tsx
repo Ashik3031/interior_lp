@@ -36,7 +36,7 @@ export function ProcessIllustration({ activeStep }: ProcessIllustrationProps) {
           y1="196"
           x2="408"
           y2="114"
-          stroke="#C4A15C"
+          stroke="#B49A70"
           strokeOpacity="0.65"
           strokeWidth="1.2"
           strokeLinecap="round"
@@ -57,13 +57,13 @@ export function ProcessIllustration({ activeStep }: ProcessIllustrationProps) {
                 y1="0"
                 x2="0"
                 y2="-17"
-                stroke="#D9C9AF"
+                stroke="#D9D2C5"
                 strokeWidth="1.4"
                 strokeLinecap="round"
               />
               <path
                 d={CYPRESS_BODY_PATH}
-                stroke="#C4A15C"
+                stroke="#B49A70"
                 strokeOpacity="0.58"
                 strokeWidth="1.2"
                 strokeLinejoin="round"
@@ -81,11 +81,11 @@ export function ProcessIllustration({ activeStep }: ProcessIllustrationProps) {
                   y1="0"
                   x2="0"
                   y2="-17"
-                  stroke="#C4A15C"
+                  stroke="#B49A70"
                   strokeWidth="2"
                   strokeLinecap="round"
                 />
-                <path d={CYPRESS_BODY_PATH} fill="#C4A15C" />
+                <path d={CYPRESS_BODY_PATH} fill="#B49A70" />
               </g>
             </g>
           );

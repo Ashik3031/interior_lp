@@ -194,13 +194,13 @@ export function CommunitiesSection() {
       ref={sectionRef}
       id="communities"
       aria-labelledby="communities-heading"
-      className={`${sans.className} overflow-clip bg-[#171918] py-20 text-white lg:py-36`}
+      className={`${sans.className} overflow-clip bg-[#EAE5DC] py-20 text-[#20201E] lg:py-36`}
     >
       <header className="grid gap-10 px-6 sm:px-10 lg:grid-cols-[725fr_976fr] lg:gap-0 lg:px-[5.27vw]">
         <div className="lg:pr-12">
-          <p className="mb-5 text-base font-semibold">Dubai villa communities</p>
+          <p className="mb-5 text-base font-semibold text-[#B49A70]">Dubai villa communities</p>
           <h2 id="communities-heading" className="max-w-[15ch] text-[clamp(2.5rem,3.7vw,4.5rem)] font-medium leading-[1.03] tracking-[-0.035em]">
-            {headingLead} <span className="text-[#737573]">{headingTail}</span>
+            {headingLead} <span className="text-[#77746D]">{headingTail}</span>
           </h2>
         </div>
 
@@ -208,7 +208,7 @@ export function CommunitiesSection() {
           <p className="max-w-[900px] text-[clamp(1.375rem,1.7vw,2rem)] font-medium leading-[1.2] tracking-[-0.025em]">
             {COMMUNITIES_SECTION_COPY.description}
           </p>
-          <a href="#faqs" className="group mt-10 inline-flex min-h-[58px] items-center gap-4 rounded-full bg-white px-8 py-3 text-[17px] font-medium text-[#171918] transition-colors hover:bg-[#E9E9E7] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+          <a href="#faqs" className="group mt-10 inline-flex min-h-[58px] items-center gap-4 rounded-full bg-[#20201E] px-8 py-3 text-[17px] font-medium text-white transition-colors hover:bg-[#B49A70] hover:text-[#20201E] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#20201E]">
             View all Dubai areas covered in FAQs
             <Arrow />
           </a>
@@ -216,9 +216,9 @@ export function CommunitiesSection() {
       </header>
 
       <div className="mt-16 flex items-center justify-between gap-4 px-6 sm:px-10 lg:mt-24 lg:px-[5.27vw]">
-        <p className="text-base text-white/60">Select your community to start an enquiry</p>
+        <p className="text-base text-[#77746D]">Select your community to start an enquiry</p>
         {looping && (
-          <button type="button" onClick={togglePause} aria-pressed={paused} className="min-h-[44px] shrink-0 cursor-pointer text-sm text-white/60 underline underline-offset-4 hover:text-white">
+          <button type="button" onClick={togglePause} aria-pressed={paused} className="min-h-[44px] shrink-0 cursor-pointer text-sm text-[#77746D] underline underline-offset-4 hover:text-[#20201E]">
             {paused ? "Play" : "Pause"}
             <span className="sr-only"> moving community list</span>
           </button>
@@ -247,7 +247,7 @@ export function CommunitiesSection() {
                           type="button"
                           tabIndex={isClone ? -1 : undefined}
                           onClick={() => handleSelectCommunity(community)}
-                          className="group flex min-h-[52px] cursor-pointer items-center gap-4 whitespace-nowrap rounded-full border border-white/25 px-6 text-left text-lg font-medium tracking-[-0.015em] transition-colors duration-300 hover:border-white hover:bg-white hover:text-[#171918] focus-visible:bg-white focus-visible:text-[#171918] lg:min-h-[72px] lg:gap-5 lg:px-9 lg:text-[clamp(1.25rem,1.65vw,2rem)]"
+                          className="group flex min-h-[52px] cursor-pointer items-center gap-4 whitespace-nowrap rounded-full border border-[#D9D2C5] bg-[#FFFFFF]/70 px-6 text-left text-lg font-medium tracking-[-0.015em] text-[#20201E] transition-colors duration-300 hover:border-[#20201E] hover:bg-[#20201E] hover:text-white focus-visible:border-[#20201E] focus-visible:bg-[#20201E] focus-visible:text-white lg:min-h-[72px] lg:gap-5 lg:px-9 lg:text-[clamp(1.25rem,1.65vw,2rem)]"
                         >
                           {community}
                           <span className="transition-transform duration-300 group-hover:-rotate-45 motion-reduce:transition-none">

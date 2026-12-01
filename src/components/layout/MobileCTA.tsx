@@ -29,13 +29,13 @@ export function MobileCTA() {
 
   return (
     <div
-      className="fixed inset-x-0 bottom-0 z-30 border-t border-[#E4DED4] bg-white/95 px-4 py-3 backdrop-blur-sm lg:hidden"
+      className="fixed inset-x-0 bottom-0 z-30 border-t border-[#D9D2C5] bg-[#F7F5F0]/95 px-4 py-3 backdrop-blur-sm lg:hidden"
       style={{ paddingBottom: "max(0.75rem, env(safe-area-inset-bottom))" }}
     >
       <a
         href="#consultation-form"
         onClick={() => trackCTAClick("BOOK YOUR CONSULTATION", "sticky_mobile")}
-        className="flex min-h-[48px] w-full items-center justify-center bg-[#C4A15C] px-5 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#252522] transition-colors hover:bg-[#AA8847]"
+        className="flex min-h-[48px] w-full items-center justify-center bg-[#B49A70] px-5 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-[#20201E] transition-colors hover:bg-[#20201E] hover:text-[#F7F5F0]"
       >
         BOOK YOUR CONSULTATION
       </a>
