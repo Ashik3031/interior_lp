@@ -1,0 +1,229 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-manrope), "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+
+  --color-primary-bg: #F8F6F1;
+  --color-secondary-bg: #FFFFFF;
+  --color-warm-beige: #EEE8DE;
+  --color-champagne: #C4A15C;
+  --color-gold-hover: #AA8847;
+  --color-gold-text: #8A6B32;
+  --color-primary-text: #252522;
+  --color-secondary-text: #716E68;
+  --color-border-subtle: #E4DED4;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background-color: var(--color-primary-bg);
+    color: var(--color-primary-text);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  clip-path: inset(50%);
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}
+
+/* Smooth FAQ accordion disclosure panel */
+.faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+}
+
+.faq-panel[data-open="true"] {
+  grid-template-rows: 1fr;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq-panel {
+    transition: grid-template-rows 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+/* Subtle architectural hover zoom */
+.editorial-image-zoom img {
+  transform: scale(1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .editorial-image-zoom img {
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .editorial-image-zoom:hover img {
+    transform: scale(1.03);
+  }
+}
+
+/* Hero subtle entrance — content remains visible immediately if motion is reduced */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes heroFadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes heroFadeIn {
+    from {
+      opacity: 0.75;
+    }
+
+    to {
+      opacity: 1;
+    }
+  }
+
+  .hero-animate-heading {
+    animation: heroFadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .hero-animate-copy {
+    animation: heroFadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+  }
+
+  .hero-animate-form {
+    animation: heroFadeIn 0.45s ease-out both;
+  }
+
+  @keyframes processStepIn {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .process-step-enter {
+    animation: processStepIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  /* Smooth fill transition when active tree switches */
+  .process-tree-fill {
+    transition: opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  @keyframes formStepIn {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .form-step-enter {
+    animation: formStepIn 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+/* Scroll-driven subtle section & image reveals (progressive enhancement, compositor-only) */
+@media (prefers-reduced-motion: no-preference) {
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    @keyframes scrollRevealUp {
+      entry 0% {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+
+      entry 32%,
+      exit 100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes scrollImageReveal {
+      entry 0% {
+        opacity: 0.65;
+        clip-path: inset(3% 0 0 0);
+      }
+
+      entry 35%,
+      exit 100% {
+        opacity: 1;
+        clip-path: inset(0 0 0 0);
+      }
+    }
+
+    .scroll-reveal {
+      animation: scrollRevealUp auto linear both;
+      animation-timeline: view();
+    }
+
+    .scroll-image-reveal {
+      animation: scrollImageReveal auto linear both;
+      animation-timeline: view();
+    }
+  }
+}
+
+/* Native range input overlay for Before & After image comparison */
+.compare-range {
+  appearance: none;
+  touch-action: pan-y;
+}
+
+.compare-range::-webkit-slider-runnable-track {
+  height: 100%;
+  background: transparent;
+}
+
+.compare-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 48px;
+  height: 100%;
+  background: transparent;
+  border: 0;
+  cursor: ew-resize;
+}
+
+.compare-range::-moz-range-track {
+  height: 100%;
+  background: transparent;
+  border: 0;
+}
+
+.compare-range::-moz-range-thumb {
+  width: 48px;
+  height: 100%;
+  background: transparent;
+  border: 0;
+  cursor: ew-resize;
+}

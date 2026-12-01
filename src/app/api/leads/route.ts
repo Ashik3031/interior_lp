@@ -1,0 +1,160 @@
+import { randomUUID } from "crypto";
+import { NextResponse } from "next/server";
+import {
+  STEP_ONE_FIELDS,
+  normalizePhoneNumber,
+  sanitizeText,
+  validateLeadFields,
+  validateLeadForm,
+  type LeadStatus,
+  type VillaLead,
+} from "@/lib/validation";
+
+type IncomingPayload = Partial<VillaLead> & {
+  _hp?: string;
+};
+
+type StoredLeadRecord = VillaLead & {
+  leadId: string;
+  status: LeadStatus;
+  updatedAt: string;
+};
+
+const globalStore = globalThis as typeof globalThis & {
+  __richmanVillaLeads?: Map<string, StoredLeadRecord>;
+};
+
+function getLeadStore(): Map<string, StoredLeadRecord> {
+  if (!globalStore.__richmanVillaLeads) {
+    globalStore.__richmanVillaLeads = new Map<string, StoredLeadRecord>();
+  }
+  return globalStore.__richmanVillaLeads;
+}
+
+async function upsertLeadRequest(
+  request: Request,
+  defaultStatus: LeadStatus
+): Promise<NextResponse> {
+  let body: IncomingPayload;
+  try {
+    body = (await request.json()) as IncomingPayload;
+  } catch {
+    return NextResponse.json(
+      { error: "Invalid request payload." },
+      { status: 400 }
+    );
+  }
+
+  // Honeypot anti-spam check
+  if (typeof body._hp === "string" && body._hp.trim().length > 0) {
+    return NextResponse.json({ ok: true, persistedToCrm: false });
+  }
+
+  const targetStatus: LeadStatus =
+    body.status === "pending" ? "pending" : defaultStatus;
+
+  const formValues = {
+    fullName: sanitizeText(body.fullName ?? ""),
+    phoneNumber: normalizePhoneNumber(body.phoneNumber ?? ""),
+    villaLocation: sanitizeText(body.villaLocation ?? ""),
+    propertyType: sanitizeText(body.propertyType ?? ""),
+    renovationScope: sanitizeText(body.renovationScope ?? ""),
+    expectedBudget: sanitizeText(body.expectedBudget ?? ""),
+    projectTimeline: sanitizeText(body.projectTimeline ?? ""),
+    honeypot: "",
+  };
+
+  const errors =
+    targetStatus === "pending"
+      ? validateLeadFields(formValues, STEP_ONE_FIELDS)
+      : validateLeadForm(formValues);
+
+  if (Object.keys(errors).length > 0) {
+    return NextResponse.json(
+      {
+        error:
+          targetStatus === "pending"
+            ? "Please complete your name, phone number, and villa location."
+            : "Please check your submitted details and complete all required fields.",
+        fieldErrors: errors,
+      },
+      { status: 422 }
+    );
+  }
+
+  const store = getLeadStore();
+  const requestedId = sanitizeText(body.leadId ?? "");
+  const existing = requestedId ? store.get(requestedId) : undefined;
+  const leadId = requestedId || randomUUID();
+  const nowIso = new Date().toISOString();
+
+  const record: StoredLeadRecord = {
+    leadId,
+    status: targetStatus,
+    fullName: formValues.fullName,
+    phoneNumber: formValues.phoneNumber,
+    villaLocation: formValues.villaLocation,
+    propertyType: formValues.propertyType || existing?.propertyType || "",
+    renovationScope: formValues.renovationScope || existing?.renovationScope || "",
+    expectedBudget: formValues.expectedBudget || existing?.expectedBudget || "",
+    projectTimeline: formValues.projectTimeline || existing?.projectTimeline || "",
+    source: sanitizeText(
+      body.source ?? existing?.source ?? "dubai-villa-landing-page"
+    ),
+    submittedAt: existing?.submittedAt || body.submittedAt || nowIso,
+    updatedAt: nowIso,
+    attribution: body.attribution ?? existing?.attribution,
+  };
+
+  store.set(leadId, record);
+
+  const webhookUrl = process.env.LEAD_WEBHOOK_URL;
+  if (webhookUrl) {
+    try {
+      const upstream = await fetch(webhookUrl, {
+        method: existing ? "PATCH" : "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(record),
+      });
+
+      if (!upstream.ok) {
+        return NextResponse.json(
+          { error: "Unable to forward enquiry to CRM at this moment." },
+          { status: 502 }
+        );
+      }
+
+      return NextResponse.json({
+        ok: true,
+        leadId,
+        status: record.status,
+        persistedToCrm: true,
+        submittedAt: record.submittedAt,
+        updatedAt: record.updatedAt,
+      });
+    } catch {
+      return NextResponse.json(
+        { error: "CRM connection error while submitting your enquiry." },
+        { status: 502 }
+      );
+    }
+  }
+
+  // No external CRM webhook configured yet — respond honestly without claiming CRM storage
+  return NextResponse.json({
+    ok: true,
+    leadId,
+    status: record.status,
+    persistedToCrm: false,
+    submittedAt: record.submittedAt,
+    updatedAt: record.updatedAt,
+  });
+}
+
+export async function POST(request: Request) {
+  return upsertLeadRequest(request, "submitted");
+}
+
+export async function PATCH(request: Request) {
+  return upsertLeadRequest(request, "submitted");
+}
