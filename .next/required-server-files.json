@@ -9,7 +9,7 @@
     "typedRoutes": false,
     "distDir": ".next",
     "cleanDistDir": true,
-    "assetPrefix": "",
+    "assetPrefix": "/landingpage",
     "cacheMaxMemorySize": 52428800,
     "configOrigin": "next.config.ts",
     "useFileSystemPublicRoutes": true,
@@ -43,7 +43,7 @@
         384,
         512
       ],
-      "path": "/_next/image",
+      "path": "/landingpage/_next/image",
       "loader": "default",
       "loaderFile": "",
       "domains": [],
@@ -84,7 +84,7 @@
       "maxInactiveAge": 60000,
       "pagesBufferLength": 5
     },
-    "basePath": "",
+    "basePath": "/landingpage",
     "sassOptions": {},
     "trailingSlash": false,
     "i18n": null,

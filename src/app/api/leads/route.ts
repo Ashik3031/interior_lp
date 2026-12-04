@@ -1,5 +1,6 @@
 import { randomUUID } from "crypto";
 import { NextResponse } from "next/server";
+import { sendLeadEmails } from "@/lib/mailer";
 import {
   STEP_ONE_FIELDS,
   normalizePhoneNumber,
@@ -110,6 +111,27 @@ async function upsertLeadRequest(
 
   store.set(leadId, record);
 
+  let emailSent = false;
+  if (targetStatus === "submitted") {
+    try {
+      const mailResult = await sendLeadEmails(record);
+      emailSent = mailResult.sent;
+      if (!mailResult.sent) {
+        console.warn("[leads] SMTP not configured; skipping email notifications.");
+      }
+    } catch (error) {
+      const code =
+        error && typeof error === "object" && "code" in error
+          ? String(error.code)
+          : "SMTP_ERROR";
+      console.error(`[leads] Email notification failed (${code}).`);
+      return NextResponse.json(
+        { error: "Unable to send your consultation confirmation email right now." },
+        { status: 502 }
+      );
+    }
+  }
+
   const webhookUrl = process.env.LEAD_WEBHOOK_URL;
   if (webhookUrl) {
     try {
@@ -131,6 +153,7 @@ async function upsertLeadRequest(
         leadId,
         status: record.status,
         persistedToCrm: true,
+        emailSent,
         submittedAt: record.submittedAt,
         updatedAt: record.updatedAt,
       });
@@ -148,6 +171,7 @@ async function upsertLeadRequest(
     leadId,
     status: record.status,
     persistedToCrm: false,
+    emailSent,
     submittedAt: record.submittedAt,
     updatedAt: record.updatedAt,
   });
