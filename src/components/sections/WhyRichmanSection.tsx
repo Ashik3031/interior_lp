@@ -101,12 +101,12 @@ export function WhyRichmanSection() {
           <div data-gallery className="relative w-full pb-16 sm:pb-24 lg:ml-auto lg:max-w-[min(100%,72vh)]">
             <div data-drift="24" className="w-[78%]">
               <div data-shutter className="relative aspect-[4/5] overflow-hidden">
-                <Image src="/images/why-consultation.jpg" alt="Richman Interiors designer reviewing villa material selections and renovation plans" fill loading="lazy" sizes="(min-width: 1024px) 35vw, 78vw" className="object-cover" />
+                <Image src="https://res.cloudinary.com/dugtxybef/image/upload/v1796383534/pexels-perqued-13722878_r9xkuu.jpg" alt="Richman Interiors designer reviewing villa material selections and renovation plans" fill loading="lazy" sizes="(min-width: 1024px) 35vw, 78vw" className="object-cover" />
               </div>
             </div>
             <div data-drift="70" className="absolute bottom-0 right-0 w-[46%]">
               <div data-shutter className="relative aspect-[3/4] overflow-hidden border-[8px] border-[#FFFFFF]">
-                <Image src="/images/why-materials.jpg" alt="Curated villa material palette and 3D interior design presentation" fill loading="lazy" sizes="(min-width: 1024px) 21vw, 46vw" className="object-cover" />
+                <Image src="https://res.cloudinary.com/dugtxybef/image/upload/v1796383534/pexels-the-ghazi-2152398165-36353381_vlzxvc.jpg" alt="Curated villa material palette and 3D interior design presentation" fill loading="lazy" sizes="(min-width: 1024px) 21vw, 46vw" className="object-cover" />
               </div>
             </div>
           </div>
