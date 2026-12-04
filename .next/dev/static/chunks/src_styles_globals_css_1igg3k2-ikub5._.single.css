@@ -2339,6 +2339,11 @@
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
 
+  .shadow-\[0_14px_32px_-8px_rgba\(32\,32\,30\,0\.45\)\] {
+    --tw-shadow: 0 14px 32px -8px var(--tw-shadow-color, #20201e73);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+
   .shadow-\[0_14px_32px_-8px_rgba\(37\,211\,102\,0\.45\)\] {
     --tw-shadow: 0 14px 32px -8px var(--tw-shadow-color, #25d36673);
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);

@@ -63,7 +63,7 @@ export function FinalCTASection() {
           <div className="absolute inset-0 -z-20 overflow-hidden">
             <div data-image className="absolute inset-0">
               <Image
-                src="/images/service-living-dining.jpg"
+                src="https://res.cloudinary.com/dugtxybef/image/upload/v1795178756/Warm_Modern_Living_Room_Vignette_uegjn4.png"
                 alt="Sunlit luxury Dubai villa interior with warm ivory and travertine finishes by Richman Interiors"
                 fill
                 loading="lazy"

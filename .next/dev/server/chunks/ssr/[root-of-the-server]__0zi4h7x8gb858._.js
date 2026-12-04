@@ -99,6 +99,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$analyti
 ;
 ;
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://richmaninterior.ae";
+const FAVICON_URL = "https://res.cloudinary.com/dugtxybef/image/upload/v1795781563/RM_Interior_-_Logo_1_wbgngy.png";
 const metadata = {
     metadataBase: new URL(SITE_URL),
     title: "Luxury Villa Renovation in Dubai | Richman Interiors",
@@ -131,8 +132,8 @@ const metadata = {
         ]
     },
     icons: {
-        icon: "/images/logo-emblem.png",
-        apple: "/images/logo-emblem.png"
+        icon: FAVICON_URL,
+        apple: FAVICON_URL
     }
 };
 function RootLayout({ children }) {
@@ -171,13 +172,13 @@ function RootLayout({ children }) {
                     children: "Skip to main content"
                 }, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 100,
+                    lineNumber: 103,
                     columnNumber: 9
                 }, this),
                 children,
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$layout$2f$FloatingWhatsApp$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["FloatingWhatsApp"], {}, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 107,
+                    lineNumber: 110,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("script", {
@@ -187,23 +188,23 @@ function RootLayout({ children }) {
                     }
                 }, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 108,
+                    lineNumber: 111,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$analytics$2f$TrackingScripts$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["TrackingScripts"], {}, void 0, false, {
                     fileName: "[project]/src/app/layout.tsx",
-                    lineNumber: 114,
+                    lineNumber: 117,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/layout.tsx",
-            lineNumber: 99,
+            lineNumber: 102,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/app/layout.tsx",
-        lineNumber: 95,
+        lineNumber: 98,
         columnNumber: 5
     }, this);
 }
@@ -346,8 +347,12 @@ const COMPANY_INFO = {
         youtube: "https://www.youtube.com/@RichmanInterior"
     }
 };
+/**
+ * Configurable campaign settings and bracketed/verification-dependent values from PQ.pdf
+ * and Landing Pages - Interiors (1).pdf. Confirm each flagged item with the client before ad launch.
+ */ const BASE_PATH = ("TURBOPACK compile-time value", "/landingpage") || "";
 const CAMPAIGN_CONFIG = {
-    leadEndpoint: process.env.NEXT_PUBLIC_LEAD_API_URL || "/api/leads",
+    leadEndpoint: process.env.NEXT_PUBLIC_LEAD_API_URL || `${BASE_PATH}/api/leads`,
     // Verified on richmaninterior.ae; confirm campaign-specific usage before launch
     showTrustPoints: true,
     // PQ.pdf Q2: [10–16] weeks, [2–4] weeks, [3–5] weeks, [2–3] weeks

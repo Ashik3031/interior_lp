@@ -29,8 +29,10 @@ export const COMPANY_INFO = {
  * Configurable campaign settings and bracketed/verification-dependent values from PQ.pdf
  * and Landing Pages - Interiors (1).pdf. Confirm each flagged item with the client before ad launch.
  */
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 export const CAMPAIGN_CONFIG = {
-  leadEndpoint: process.env.NEXT_PUBLIC_LEAD_API_URL || "/api/leads",
+  leadEndpoint: process.env.NEXT_PUBLIC_LEAD_API_URL || `${BASE_PATH}/api/leads`,
   // Verified on richmaninterior.ae; confirm campaign-specific usage before launch
   showTrustPoints: true,
   // PQ.pdf Q2: [10–16] weeks, [2–4] weeks, [3–5] weeks, [2–3] weeks

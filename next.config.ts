@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
+const basePath = "/landingpage";
+
 const nextConfig: NextConfig = {
-  basePath: "/landingpage",
+  basePath,
+  env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
+  },
 
   images: {
     formats: ["image/avif", "image/webp"],

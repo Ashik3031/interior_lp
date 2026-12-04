@@ -15,7 +15,7 @@ export function HeroSection() {
       {/* Full-screen contemporary golden-hour Dubai villa architectural background */}
       <div className="absolute inset-0">
         <Image
-          src="/images/hero-villa-architecture.jpg"
+          src="https://res.cloudinary.com/dugtxybef/image/upload/v1796379740/hero-villa-architecture_fj1n1x.jpg"
           alt="Contemporary luxury Dubai villa at twilight with cantilevered limestone architecture, floor-to-ceiling glass and infinity pool by Richman Interiors"
           fill
           priority

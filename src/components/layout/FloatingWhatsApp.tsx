@@ -11,7 +11,7 @@ export function FloatingWhatsApp() {
       rel="noopener noreferrer"
       aria-label="Chat with Richman Interiors on WhatsApp"
       onClick={() => trackWhatsAppClick("floating_button")}
-      className="fixed bottom-24 right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full border border-white/80 bg-[#25D366] text-white shadow-[0_14px_32px_-8px_rgba(37,211,102,0.45)] transition-all duration-200 hover:scale-105 hover:bg-[#1EBE5D] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#25D366] sm:right-6 lg:bottom-6"
+      className="fixed bottom-24 right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full border border-[#B49A70] bg-[#20201E] text-[#F7F5F0] shadow-[0_14px_32px_-8px_rgba(32,32,30,0.45)] transition-all duration-200 hover:scale-105 hover:bg-[#B49A70] hover:text-[#20201E] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B49A70] sm:right-6 lg:bottom-6"
     >
       <svg
         aria-hidden="true"

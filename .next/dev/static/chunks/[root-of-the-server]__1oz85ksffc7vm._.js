@@ -2616,7 +2616,7 @@ function FinalCTASection() {
                             "data-image": true,
                             className: "absolute inset-0",
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
-                                src: "/images/service-living-dining.jpg",
+                                src: "https://res.cloudinary.com/dugtxybef/image/upload/v1795178756/Warm_Modern_Living_Room_Vignette_uegjn4.png",
                                 alt: "Sunlit luxury Dubai villa interior with warm ivory and travertine finishes by Richman Interiors",
                                 fill: true,
                                 loading: "lazy",
@@ -4543,7 +4543,7 @@ const RENOVATION_SERVICES = [
         number: "01",
         title: "Luxury Living & Dining",
         description: "Sophisticated layouts, statement lighting, feature walls and elegant finishes.",
-        image: "/images/service-living-dining.jpg",
+        image: "https://res.cloudinary.com/dugtxybef/image/upload/v1795178756/Warm_Modern_Living_Room_Vignette_uegjn4.png",
         imageAlt: "Renovated luxury villa living and dining room with bespoke architectural finishes and statement lighting",
         imageWidth: 1400,
         imageHeight: 933
@@ -4552,7 +4552,7 @@ const RENOVATION_SERVICES = [
         number: "02",
         title: "Designer Kitchen",
         description: "Bespoke cabinetry, premium countertops and beautifully integrated functionality.",
-        image: "/images/service-kitchen.jpg",
+        image: "https://res.cloudinary.com/dugtxybef/image/upload/v1795689477/Sunlit_Coastal_Marble_Kitchen_lkprf8.png",
         imageAlt: "Custom designer villa kitchen featuring bespoke cabinetry and natural marble countertops",
         imageWidth: 1200,
         imageHeight: 900
@@ -4561,7 +4561,7 @@ const RENOVATION_SERVICES = [
         number: "03",
         title: "Master & Guest Bedrooms",
         description: "Personalised bedroom concepts, wardrobes and refined detailing.",
-        image: "/images/service-bedroom.jpg",
+        image: "https://res.cloudinary.com/dugtxybef/image/upload/v1794551212/Warm_leather_rich_walnut_and_soft_brass_light_layered_to_create_a_bedroom_that_feels_calm_and_wxfyvh.jpg",
         imageAlt: "Master bedroom suite layered with warm walnut timber, tailored upholstery and soft architectural lighting",
         imageWidth: 1000,
         imageHeight: 1250

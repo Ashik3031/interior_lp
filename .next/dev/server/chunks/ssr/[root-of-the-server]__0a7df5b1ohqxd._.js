@@ -62,7 +62,7 @@ function FloatingWhatsApp() {
         rel: "noopener noreferrer",
         "aria-label": "Chat with Richman Interiors on WhatsApp",
         onClick: ()=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$analytics$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["trackWhatsAppClick"])("floating_button"),
-        className: "fixed bottom-24 right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full border border-white/80 bg-[#25D366] text-white shadow-[0_14px_32px_-8px_rgba(37,211,102,0.45)] transition-all duration-200 hover:scale-105 hover:bg-[#1EBE5D] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#25D366] sm:right-6 lg:bottom-6",
+        className: "fixed bottom-24 right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full border border-[#B49A70] bg-[#20201E] text-[#F7F5F0] shadow-[0_14px_32px_-8px_rgba(32,32,30,0.45)] transition-all duration-200 hover:scale-105 hover:bg-[#B49A70] hover:text-[#20201E] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B49A70] sm:right-6 lg:bottom-6",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
             "aria-hidden": "true",
             viewBox: "0 0 24 24",
@@ -122,8 +122,12 @@ const COMPANY_INFO = {
         youtube: "https://www.youtube.com/@RichmanInterior"
     }
 };
+/**
+ * Configurable campaign settings and bracketed/verification-dependent values from PQ.pdf
+ * and Landing Pages - Interiors (1).pdf. Confirm each flagged item with the client before ad launch.
+ */ const BASE_PATH = ("TURBOPACK compile-time value", "/landingpage") || "";
 const CAMPAIGN_CONFIG = {
-    leadEndpoint: process.env.NEXT_PUBLIC_LEAD_API_URL || "/api/leads",
+    leadEndpoint: process.env.NEXT_PUBLIC_LEAD_API_URL || `${BASE_PATH}/api/leads`,
     // Verified on richmaninterior.ae; confirm campaign-specific usage before launch
     showTrustPoints: true,
     // PQ.pdf Q2: [10–16] weeks, [2–4] weeks, [3–5] weeks, [2–3] weeks

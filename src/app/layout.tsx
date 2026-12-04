@@ -23,6 +23,9 @@ const manrope = Manrope({
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://richmaninterior.ae";
 
+const FAVICON_URL =
+  "https://res.cloudinary.com/dugtxybef/image/upload/v1795781563/RM_Interior_-_Logo_1_wbgngy.png";
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Luxury Villa Renovation in Dubai | Richman Interiors",
@@ -56,8 +59,8 @@ export const metadata: Metadata = {
     images: ["/images/hero-villa-living.jpg"],
   },
   icons: {
-    icon: "/images/logo-emblem.png",
-    apple: "/images/logo-emblem.png",
+    icon: FAVICON_URL,
+    apple: FAVICON_URL,
   },
 };
 

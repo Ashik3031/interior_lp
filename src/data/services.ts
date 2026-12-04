@@ -27,7 +27,7 @@ export const RENOVATION_SERVICES: RenovationService[] = [
     title: "Luxury Living & Dining",
     description:
       "Sophisticated layouts, statement lighting, feature walls and elegant finishes.",
-    image: "/images/service-living-dining.jpg",
+    image: "https://res.cloudinary.com/dugtxybef/image/upload/v1795178756/Warm_Modern_Living_Room_Vignette_uegjn4.png",
     imageAlt:
       "Renovated luxury villa living and dining room with bespoke architectural finishes and statement lighting",
     imageWidth: 1400,
@@ -38,7 +38,7 @@ export const RENOVATION_SERVICES: RenovationService[] = [
     title: "Designer Kitchen",
     description:
       "Bespoke cabinetry, premium countertops and beautifully integrated functionality.",
-    image: "/images/service-kitchen.jpg",
+    image: "https://res.cloudinary.com/dugtxybef/image/upload/v1795689477/Sunlit_Coastal_Marble_Kitchen_lkprf8.png",
     imageAlt:
       "Custom designer villa kitchen featuring bespoke cabinetry and natural marble countertops",
     imageWidth: 1200,
@@ -49,7 +49,7 @@ export const RENOVATION_SERVICES: RenovationService[] = [
     title: "Master & Guest Bedrooms",
     description:
       "Personalised bedroom concepts, wardrobes and refined detailing.",
-    image: "/images/service-bedroom.jpg",
+    image: "https://res.cloudinary.com/dugtxybef/image/upload/v1794551212/Warm_leather_rich_walnut_and_soft_brass_light_layered_to_create_a_bedroom_that_feels_calm_and_wxfyvh.jpg",
     imageAlt:
       "Master bedroom suite layered with warm walnut timber, tailored upholstery and soft architectural lighting",
     imageWidth: 1000,
