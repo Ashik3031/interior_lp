@@ -209,10 +209,19 @@ async function upsertLeadRequest(request, defaultStatus) {
         projectTimeline: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["sanitizeText"])(body.projectTimeline ?? ""),
         honeypot: ""
     };
-    const errors = targetStatus === "pending" ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["validateLeadFields"])(formValues, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["STEP_ONE_FIELDS"]) : (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["validateLeadForm"])(formValues);
+    const isFastChatLead = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["sanitizeText"])(body.source ?? "") === "ai-chat-widget";
+    const errors = targetStatus === "pending" ? (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["validateLeadFields"])(formValues, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["STEP_ONE_FIELDS"]) : isFastChatLead ? {
+        ...(0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["validateLeadFields"])(formValues, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["CHAT_BASIC_FIELDS"]),
+        ...formValues.email ? (()=>{
+            const emailError = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["validateLeadField"])("email", formValues.email);
+            return emailError ? {
+                email: emailError
+            } : {};
+        })() : {}
+    } : (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["validateLeadForm"])(formValues);
     if (Object.keys(errors).length > 0) {
         return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
-            error: targetStatus === "pending" ? "Please complete your name, email address, phone number, and villa location." : "Please check your submitted details and complete all required fields.",
+            error: targetStatus === "pending" ? "Please complete your name, email address, phone number, and villa location." : isFastChatLead ? "Please enter your name and WhatsApp / phone number." : "Please check your submitted details and complete all required fields.",
             fieldErrors: errors
         }, {
             status: 422
@@ -229,11 +238,11 @@ async function upsertLeadRequest(request, defaultStatus) {
         fullName: formValues.fullName,
         email: formValues.email,
         phoneNumber: formValues.phoneNumber,
-        villaLocation: formValues.villaLocation,
-        propertyType: formValues.propertyType || existing?.propertyType || "",
-        renovationScope: formValues.renovationScope || existing?.renovationScope || "",
-        expectedBudget: formValues.expectedBudget || existing?.expectedBudget || "",
-        projectTimeline: formValues.projectTimeline || existing?.projectTimeline || "",
+        villaLocation: formValues.villaLocation || existing?.villaLocation || (isFastChatLead ? "Dubai Villa" : ""),
+        propertyType: formValues.propertyType || existing?.propertyType || (isFastChatLead ? "Villa" : ""),
+        renovationScope: formValues.renovationScope || existing?.renovationScope || (isFastChatLead ? "Full Villa" : ""),
+        expectedBudget: formValues.expectedBudget || existing?.expectedBudget || (isFastChatLead ? "To be discussed on WhatsApp" : ""),
+        projectTimeline: formValues.projectTimeline || existing?.projectTimeline || (isFastChatLead ? "To be discussed" : ""),
         source: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__["sanitizeText"])(body.source ?? existing?.source ?? "dubai-villa-landing-page"),
         submittedAt: existing?.submittedAt || body.submittedAt || nowIso,
         updatedAt: nowIso,
@@ -332,10 +341,10 @@ const COMPANY_INFO = {
     legalDisplayName: "RichMan Interiors",
     website: "https://richmaninterior.ae",
     email: "info@richmaninterior.ae",
-    phoneDisplay: "+971 52 193 4887",
-    phoneHref: "tel:+971521934887",
-    whatsappNumber: "971521934887",
-    whatsappBaseUrl: "https://wa.me/971521934887",
+    phoneDisplay: "+971 56 247 3284",
+    phoneHref: "tel:+971562473284",
+    whatsappNumber: "971562473284",
+    whatsappBaseUrl: "https://wa.me/971562473284",
     address: "The Tower Plaza Hotel - Office 2004 & 2003A, Sheikh Zayed Rd - Trade Center First, Dubai, United Arab Emirates",
     city: "Dubai",
     country: "AE",
@@ -539,7 +548,7 @@ function buildAdminEmail(lead) {
         ],
         [
             "Email Address",
-            lead.email
+            lead.email || "Not provided (quick WhatsApp chat)"
         ],
         [
             "Phone Number",
@@ -765,25 +774,30 @@ async function sendLeadEmails(lead) {
     const transporter = getTransporter(config);
     const fromAddress = `"Richman Interiors" <${config.user}>`;
     const adminMail = buildAdminEmail(lead);
-    const clientMail = buildClientEmail(lead);
-    await Promise.all([
+    const mailPromises = [
         transporter.sendMail({
             from: fromAddress,
             to: config.adminEmail,
-            replyTo: lead.email,
+            ...lead.email ? {
+                replyTo: lead.email
+            } : {},
             subject: adminMail.subject,
             html: adminMail.html,
             text: adminMail.text
-        }),
-        transporter.sendMail({
+        })
+    ];
+    if (lead.email) {
+        const clientMail = buildClientEmail(lead);
+        mailPromises.push(transporter.sendMail({
             from: fromAddress,
             to: lead.email,
             replyTo: config.adminEmail,
             subject: clientMail.subject,
             html: clientMail.html,
             text: clientMail.text
-        })
-    ]);
+        }));
+    }
+    await Promise.all(mailPromises);
     return {
         sent: true,
         adminEmail: config.adminEmail
@@ -794,6 +808,8 @@ async function sendLeadEmails(lead) {
 "use strict";
 
 __turbopack_context__.s([
+    "CHAT_BASIC_FIELDS",
+    ()=>CHAT_BASIC_FIELDS,
     "STEP_ONE_FIELDS",
     ()=>STEP_ONE_FIELDS,
     "STEP_TWO_FIELDS",
@@ -824,6 +840,10 @@ const STEP_TWO_FIELDS = [
     "renovationScope",
     "expectedBudget",
     "projectTimeline"
+];
+const CHAT_BASIC_FIELDS = [
+    "fullName",
+    "phoneNumber"
 ];
 function normalizePhoneNumber(raw) {
     const trimmed = raw.trim();

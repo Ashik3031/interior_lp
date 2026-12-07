@@ -55,6 +55,11 @@ export const STEP_TWO_FIELDS: LeadFieldName[] = [
   "projectTimeline",
 ];
 
+export const CHAT_BASIC_FIELDS: LeadFieldName[] = [
+  "fullName",
+  "phoneNumber",
+];
+
 export function normalizePhoneNumber(raw: string): string {
   const trimmed = raw.trim();
   if (!trimmed) return "";

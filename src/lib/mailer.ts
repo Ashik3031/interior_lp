@@ -67,7 +67,7 @@ function getTransporter(config: NonNullable<ReturnType<typeof getSmtpConfig>>): 
 function buildAdminEmail(lead: VillaLead & { leadId: string }) {
   const rows: Array<[string, string]> = [
     ["Full Name", lead.fullName],
-    ["Email Address", lead.email],
+    ["Email Address", lead.email || "Not provided (quick WhatsApp chat)"],
     ["Phone Number", lead.phoneNumber],
     ["Villa Community", lead.villaLocation],
     ["Property Type", lead.propertyType],
@@ -255,26 +255,32 @@ export async function sendLeadEmails(
   const fromAddress = `"Richman Interiors" <${config.user}>`;
 
   const adminMail = buildAdminEmail(lead);
-  const clientMail = buildClientEmail(lead);
-
-  await Promise.all([
+  const mailPromises = [
     transporter.sendMail({
       from: fromAddress,
       to: config.adminEmail,
-      replyTo: lead.email,
+      ...(lead.email ? { replyTo: lead.email } : {}),
       subject: adminMail.subject,
       html: adminMail.html,
       text: adminMail.text,
     }),
-    transporter.sendMail({
-      from: fromAddress,
-      to: lead.email,
-      replyTo: config.adminEmail,
-      subject: clientMail.subject,
-      html: clientMail.html,
-      text: clientMail.text,
-    }),
-  ]);
+  ];
+
+  if (lead.email) {
+    const clientMail = buildClientEmail(lead);
+    mailPromises.push(
+      transporter.sendMail({
+        from: fromAddress,
+        to: lead.email,
+        replyTo: config.adminEmail,
+        subject: clientMail.subject,
+        html: clientMail.html,
+        text: clientMail.text,
+      })
+    );
+  }
+
+  await Promise.all(mailPromises);
 
   return { sent: true, adminEmail: config.adminEmail };
 }

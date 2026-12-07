@@ -99,6 +99,20 @@ export default function RootLayout({
       lang="en"
       className={`${cormorant.variable} ${manrope.variable} antialiased`}
     >
+      <head>
+        <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-PH2XVLDC"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+window.gtag = gtag;
+gtag('js', new Date());`,
+          }}
+        />
+      </head>
       <body className="min-h-screen bg-[#F7F5F0] font-sans text-[#20201E] selection:bg-[#B49A70] selection:text-[#20201E]">
         <a
           href="#main-content"

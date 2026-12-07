@@ -833,7 +833,7 @@ function LeadForm() {
                                 type: "tel",
                                 autoComplete: "tel",
                                 enterKeyHint: "next",
-                                placeholder: "+971 52 193 4887",
+                                placeholder: "+971 56 247 3284",
                                 value: values.phoneNumber,
                                 onChange: (v)=>updateField("phoneNumber", v),
                                 onBlur: ()=>handleBlur("phoneNumber"),
@@ -1817,15 +1817,15 @@ function Header() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "flex h-full items-center justify-between gap-4 px-4 sm:px-10 lg:px-8 xl:px-[5.27vw]",
+                className: "flex h-full items-center justify-between gap-2 px-3 sm:gap-4 sm:px-10 lg:px-8 xl:px-[5.27vw]",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                         href: "#top",
                         "aria-label": "Richman Interiors — Back to top",
-                        className: "flex min-w-0 items-center gap-2.5 sm:gap-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white",
+                        className: "flex min-w-0 items-center gap-2 sm:gap-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                className: `relative block shrink-0 transition-all duration-300 ${scrolled ? "h-10 w-10" : "h-10 w-10 lg:h-12 lg:w-12"}`,
+                                className: `relative block shrink-0 transition-all duration-300 ${scrolled ? "h-9 w-9 sm:h-10 sm:w-10" : "h-9 w-9 sm:h-10 sm:w-10 lg:h-12 lg:w-12"}`,
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
                                     src: LOGO_SRC,
                                     alt: "",
@@ -1848,7 +1848,7 @@ function Header() {
                                 className: "flex flex-col items-start leading-none",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "font-serif text-base font-normal leading-none uppercase tracking-[0.2em] text-white min-[390px]:text-lg sm:text-[1.35rem] xl:text-[1.75rem]",
+                                        className: "font-serif text-sm font-normal leading-none uppercase tracking-[0.14em] text-white min-[390px]:text-base min-[390px]:tracking-[0.18em] sm:text-[1.35rem] sm:tracking-[0.2em] xl:text-[1.75rem]",
                                         children: "Richman"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/layout/Header.tsx",
@@ -1856,7 +1856,7 @@ function Header() {
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "mt-1 text-[9px] font-medium uppercase tracking-[0.3em] text-white/75 sm:text-[10px] xl:text-[12.5px]",
+                                        className: "mt-1 text-[8px] font-medium uppercase tracking-[0.26em] text-white/75 min-[390px]:text-[9px] min-[390px]:tracking-[0.3em] sm:text-[10px] xl:text-[12.5px]",
                                         children: "Interiors"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/layout/Header.tsx",
@@ -1878,22 +1878,12 @@ function Header() {
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                         href: "#consultation-form",
                         onClick: handleBookClick,
-                        className: `${bookClass} min-h-[42px] gap-2.5 py-1 pl-4 pr-1 text-sm sm:min-h-[48px] sm:gap-3 sm:pl-5 sm:text-[15px]`,
+                        className: `${bookClass} min-h-[40px] shrink-0 gap-2 py-1 pl-3 pr-1 text-xs min-[390px]:pl-3.5 min-[390px]:text-[13px] sm:min-h-[48px] sm:gap-3 sm:pl-5 sm:text-[15px]`,
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 className: "whitespace-nowrap",
-                                children: [
-                                    "Book",
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "sr-only sm:not-sr-only",
-                                        children: " Consultation"
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/components/layout/Header.tsx",
-                                        lineNumber: 92,
-                                        columnNumber: 17
-                                    }, this)
-                                ]
-                            }, void 0, true, {
+                                children: "Book Consultation"
+                            }, void 0, false, {
                                 fileName: "[project]/src/components/layout/Header.tsx",
                                 lineNumber: 91,
                                 columnNumber: 11
@@ -1911,17 +1901,17 @@ function Header() {
                                         d: "M0 7h18M12 1l6 6-6 6"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/layout/Header.tsx",
-                                        lineNumber: 99,
+                                        lineNumber: 97,
                                         columnNumber: 15
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/layout/Header.tsx",
-                                    lineNumber: 98,
+                                    lineNumber: 96,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/layout/Header.tsx",
-                                lineNumber: 94,
+                                lineNumber: 92,
                                 columnNumber: 11
                             }, this)
                         ]
@@ -3844,7 +3834,7 @@ function WhyRichmanSection() {
                                     "data-shutter": true,
                                     className: "relative aspect-[4/5] overflow-hidden",
                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
-                                        src: "/images/why-consultation.jpg",
+                                        src: "https://res.cloudinary.com/dugtxybef/image/upload/v1796383534/pexels-perqued-13722878_r9xkuu.jpg",
                                         alt: "Richman Interiors designer reviewing villa material selections and renovation plans",
                                         fill: true,
                                         loading: "lazy",
@@ -3872,7 +3862,7 @@ function WhyRichmanSection() {
                                     "data-shutter": true,
                                     className: "relative aspect-[3/4] overflow-hidden border-[8px] border-[#FFFFFF]",
                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
-                                        src: "/images/why-materials.jpg",
+                                        src: "https://res.cloudinary.com/dugtxybef/image/upload/v1796383534/pexels-the-ghazi-2152398165-36353381_vlzxvc.jpg",
                                         alt: "Curated villa material palette and 3D interior design presentation",
                                         fill: true,
                                         loading: "lazy",
@@ -4297,7 +4287,7 @@ const RENOVATION_SERVICES = [
         number: "04",
         title: "Luxury Bathrooms",
         description: "Premium surfaces, contemporary fixtures and spa-inspired finishes.",
-        image: "https://res.cloudinary.com/dugtxybef/image/upload/v1796130129/pexels-essentia-media-2154502099-33529508_-_Copy_ofqpas.jpg",
+        image: "https://res.cloudinary.com/dugtxybef/image/upload/v1796383535/pexels-ranamatloob567-35189677_s39veg.jpg",
         imageAlt: "Renovated spa-inspired villa bathroom with natural stone surfaces and contemporary fixtures",
         imageWidth: 1000,
         imageHeight: 1250

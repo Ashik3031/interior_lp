@@ -2,9 +2,11 @@ import { randomUUID } from "crypto";
 import { NextResponse } from "next/server";
 import { sendLeadEmails } from "@/lib/mailer";
 import {
+  CHAT_BASIC_FIELDS,
   STEP_ONE_FIELDS,
   normalizePhoneNumber,
   sanitizeText,
+  validateLeadField,
   validateLeadFields,
   validateLeadForm,
   type LeadStatus,
@@ -66,10 +68,22 @@ async function upsertLeadRequest(
     honeypot: "",
   };
 
+  const isFastChatLead = sanitizeText(body.source ?? "") === "ai-chat-widget";
+
   const errors =
     targetStatus === "pending"
       ? validateLeadFields(formValues, STEP_ONE_FIELDS)
-      : validateLeadForm(formValues);
+      : isFastChatLead
+        ? {
+          ...validateLeadFields(formValues, CHAT_BASIC_FIELDS),
+          ...(formValues.email
+            ? (() => {
+              const emailError = validateLeadField("email", formValues.email);
+              return emailError ? { email: emailError } : {};
+            })()
+            : {}),
+        }
+        : validateLeadForm(formValues);
 
   if (Object.keys(errors).length > 0) {
     return NextResponse.json(
@@ -77,7 +91,9 @@ async function upsertLeadRequest(
         error:
           targetStatus === "pending"
             ? "Please complete your name, email address, phone number, and villa location."
-            : "Please check your submitted details and complete all required fields.",
+            : isFastChatLead
+              ? "Please enter your name and WhatsApp / phone number."
+              : "Please check your submitted details and complete all required fields.",
         fieldErrors: errors,
       },
       { status: 422 }
@@ -96,11 +112,26 @@ async function upsertLeadRequest(
     fullName: formValues.fullName,
     email: formValues.email,
     phoneNumber: formValues.phoneNumber,
-    villaLocation: formValues.villaLocation,
-    propertyType: formValues.propertyType || existing?.propertyType || "",
-    renovationScope: formValues.renovationScope || existing?.renovationScope || "",
-    expectedBudget: formValues.expectedBudget || existing?.expectedBudget || "",
-    projectTimeline: formValues.projectTimeline || existing?.projectTimeline || "",
+    villaLocation:
+      formValues.villaLocation ||
+      existing?.villaLocation ||
+      (isFastChatLead ? "Dubai Villa" : ""),
+    propertyType:
+      formValues.propertyType ||
+      existing?.propertyType ||
+      (isFastChatLead ? "Villa" : ""),
+    renovationScope:
+      formValues.renovationScope ||
+      existing?.renovationScope ||
+      (isFastChatLead ? "Full Villa" : ""),
+    expectedBudget:
+      formValues.expectedBudget ||
+      existing?.expectedBudget ||
+      (isFastChatLead ? "To be discussed on WhatsApp" : ""),
+    projectTimeline:
+      formValues.projectTimeline ||
+      existing?.projectTimeline ||
+      (isFastChatLead ? "To be discussed" : ""),
     source: sanitizeText(
       body.source ?? existing?.source ?? "dubai-villa-landing-page"
     ),

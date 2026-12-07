@@ -61,7 +61,7 @@ export const RENOVATION_SERVICES: RenovationService[] = [
     description:
       "Premium surfaces, contemporary fixtures and spa-inspired finishes.",
     image:
-      "https://res.cloudinary.com/dugtxybef/image/upload/v1796383535/pexels-ranamatloob567-35189677_s39veg.jpg",
+      "https://res.cloudinary.com/dugtxybef/image/upload/v1796646189/pexels-artbovich-7045909_ntmk4y.jpg",
     imageAlt:
       "Renovated spa-inspired villa bathroom with natural stone surfaces and contemporary fixtures",
     imageWidth: 1000,

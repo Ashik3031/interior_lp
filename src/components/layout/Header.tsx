@@ -61,23 +61,23 @@ export function Header() {
           }`}
       />
 
-      <div className="flex h-full items-center justify-between gap-4 px-4 sm:px-10 lg:px-8 xl:px-[5.27vw]">
+      <div className="flex h-full items-center justify-between gap-2 px-3 sm:gap-4 sm:px-10 lg:px-8 xl:px-[5.27vw]">
         <a
           href="#top"
           aria-label="Richman Interiors — Back to top"
-          className="flex min-w-0 items-center gap-2.5 sm:gap-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+          className="flex min-w-0 items-center gap-2 sm:gap-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
         >
           <span
-            className={`relative block shrink-0 transition-all duration-300 ${scrolled ? "h-10 w-10" : "h-10 w-10 lg:h-12 lg:w-12"
+            className={`relative block shrink-0 transition-all duration-300 ${scrolled ? "h-9 w-9 sm:h-10 sm:w-10" : "h-9 w-9 sm:h-10 sm:w-10 lg:h-12 lg:w-12"
               }`}
           >
             <Image src={LOGO_SRC} alt="" fill priority sizes="48px" className="object-contain" style={LOGO_STYLE} />
           </span>
           <span className="flex flex-col items-start leading-none">
-            <span className="font-serif text-base font-normal leading-none uppercase tracking-[0.2em] text-white min-[390px]:text-lg sm:text-[1.35rem] xl:text-[1.75rem]">
+            <span className="font-serif text-sm font-normal leading-none uppercase tracking-[0.14em] text-white min-[390px]:text-base min-[390px]:tracking-[0.18em] sm:text-[1.35rem] sm:tracking-[0.2em] xl:text-[1.75rem]">
               Richman
             </span>
-            <span className="mt-1 text-[9px] font-medium uppercase tracking-[0.3em] text-white/75 sm:text-[10px] xl:text-[12.5px]">
+            <span className="mt-1 text-[8px] font-medium uppercase tracking-[0.26em] text-white/75 min-[390px]:text-[9px] min-[390px]:tracking-[0.3em] sm:text-[10px] xl:text-[12.5px]">
               Interiors
             </span>
           </span>
@@ -86,11 +86,9 @@ export function Header() {
         <a
           href="#consultation-form"
           onClick={handleBookClick}
-          className={`${bookClass} min-h-[42px] gap-2.5 py-1 pl-4 pr-1 text-sm sm:min-h-[48px] sm:gap-3 sm:pl-5 sm:text-[15px]`}
+          className={`${bookClass} min-h-[40px] shrink-0 gap-2 py-1 pl-3 pr-1 text-xs min-[390px]:pl-3.5 min-[390px]:text-[13px] sm:min-h-[48px] sm:gap-3 sm:pl-5 sm:text-[15px]`}
         >
-          <span className="whitespace-nowrap">
-            Book<span className="sr-only sm:not-sr-only">&nbsp;Consultation</span>
-          </span>
+          <span className="whitespace-nowrap">Book Consultation</span>
           <span
             aria-hidden="true"
             className="flex h-8 w-8 items-center justify-center rounded-full bg-[#20201E] text-[#F7F5F0] transition-[rotate] duration-300 group-hover:-rotate-45 motion-reduce:transition-none sm:h-10 sm:w-10"

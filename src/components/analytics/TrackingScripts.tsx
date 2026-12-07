@@ -5,29 +5,18 @@ export function TrackingScripts() {
   const gadsId = process.env.NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_ID;
   const metaPixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID;
 
-  const primaryGoogleTagId = ga4Id || gadsId;
-
   return (
     <>
-      {primaryGoogleTagId ? (
-        <>
-          <Script
-            src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(
-              primaryGoogleTagId
-            )}`}
-            strategy="afterInteractive"
-          />
-          <Script id="google-analytics-init" strategy="afterInteractive">
-            {`
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              window.gtag = gtag;
-              gtag('js', new Date());
-              ${ga4Id ? `gtag('config', '${ga4Id}');` : ""}
-              ${gadsId ? `gtag('config', '${gadsId}');` : ""}
-            `}
-          </Script>
-        </>
+      {ga4Id || gadsId ? (
+        <Script id="google-analytics-config" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            window.gtag = window.gtag || gtag;
+            ${ga4Id ? `window.gtag('config', '${ga4Id}');` : ""}
+            ${gadsId ? `window.gtag('config', '${gadsId}');` : ""}
+          `}
+        </Script>
       ) : null}
 
       {metaPixelId ? (
