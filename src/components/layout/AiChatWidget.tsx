@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState } from "react";
+import Image from "next/image";
 import { CAMPAIGN_CONFIG, COMPANY_INFO } from "@/data/campaignConfig";
 import {
   captureCampaignAttribution,
@@ -90,21 +91,28 @@ function buildWhatsAppHandoffUrl(values: LeadFormValues, scopeNote: string): str
   return `${COMPANY_INFO.whatsappBaseUrl}?text=${message}`;
 }
 
-function PersonIcon({ className = "h-5 w-5" }: { className?: string }) {
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
+function ChatBubbleImage({ className = "h-6 w-6" }: { className?: string }) {
   return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 24 24"
-      fill="currentColor"
-      className={className}
-    >
-      <circle cx="12" cy="7.5" r="4" />
-      <path d="M4.5 20.5c0-3.87 3.36-6.75 7.5-6.75s7.5 2.88 7.5 6.75a1 1 0 0 1-1 1h-13a1 1 0 0 1-1-1Z" />
-    </svg>
+    <Image
+      src={`${BASE_PATH}/images/chat-widget-icon.png`}
+      alt=""
+      width={28}
+      height={28}
+      unoptimized
+      className={`${className} object-contain`}
+    />
   );
 }
 
-export function AiChatWidget({ buttonClassName }: { buttonClassName: string }) {
+export function AiChatWidget({
+  buttonClassName,
+  stickyBarVisible = false,
+}: {
+  buttonClassName: string;
+  stickyBarVisible?: boolean;
+}) {
   const headingId = useId();
   const dialogId = useId();
   const nameInputId = useId();
@@ -346,7 +354,7 @@ export function AiChatWidget({ buttonClassName }: { buttonClassName: string }) {
             <path d="M18 6L6 18M6 6l12 12" />
           </svg>
         ) : (
-          <PersonIcon className="h-5 w-5" />
+          <ChatBubbleImage className="h-7 w-7 sm:h-8 sm:w-8" />
         )}
         {!isOpen && (
           <span
@@ -370,14 +378,15 @@ export function AiChatWidget({ buttonClassName }: { buttonClassName: string }) {
             closePanel(true);
           }
         }}
-        className="ai-chat-dialog fixed inset-x-3 bottom-24 z-50 w-auto max-w-[calc(100vw-1.5rem)] sm:inset-x-auto sm:bottom-6 sm:right-24 sm:w-[370px]"
+        className={`ai-chat-dialog fixed inset-x-3 z-50 w-auto max-w-[calc(100vw-1.5rem)] sm:inset-x-auto sm:bottom-6 sm:right-24 sm:w-[370px] ${stickyBarVisible ? "bottom-36" : "bottom-20"
+          }`}
       >
         <div className="flex max-h-[min(74dvh,540px)] flex-col overflow-hidden rounded-2xl border border-[#D9D2C5] bg-[#FFFFFF] text-[#20201E] shadow-[0_28px_70px_-16px_rgba(32,32,30,0.48)]">
           {/* Header */}
           <div className="flex items-center justify-between gap-3 bg-[#20201E] px-4 py-3.5 text-[#F7F5F0]">
             <div className="flex min-w-0 items-center gap-3">
-              <div className="relative flex h-8 w-8 shrink-0 items-center justify-center text-[#B49A70]">
-                <PersonIcon className="h-6 w-6" />
+              <div className="relative flex h-8 w-8 shrink-0 items-center justify-center">
+                <ChatBubbleImage className="h-6 w-6" />
                 <span
                   aria-hidden="true"
                   className="absolute bottom-0 right-0 flex h-2.5 w-2.5"

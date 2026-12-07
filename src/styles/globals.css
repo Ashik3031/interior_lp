@@ -298,3 +298,42 @@
     animation: aiTypingDot 1.1s infinite ease-in-out;
   }
 }
+
+@keyframes widgetFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes widgetPhoneRing {
+  0%,
+  55%,
+  100% {
+    transform: rotate(0deg);
+  }
+  62%,
+  74% {
+    transform: rotate(-10deg);
+  }
+  68%,
+  80% {
+    transform: rotate(10deg);
+  }
+  86% {
+    transform: rotate(0deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .widget-float-move {
+    animation: widgetFloat 2.6s ease-in-out infinite;
+  }
+
+  .widget-phone-move {
+    animation: widgetPhoneRing 3s ease-in-out infinite;
+  }
+}

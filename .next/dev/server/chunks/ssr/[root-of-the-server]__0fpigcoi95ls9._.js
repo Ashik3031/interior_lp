@@ -50,10 +50,12 @@ __turbopack_context__.s([
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/image-component.js [app-ssr] (ecmascript) <export Image as default>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/data/campaignConfig.ts [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$analytics$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/lib/analytics.ts [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$validation$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/lib/validation.ts [app-ssr] (ecmascript)");
 "use client";
+;
 ;
 ;
 ;
@@ -123,37 +125,22 @@ function buildWhatsAppHandoffUrl(values, scopeNote) {
     const message = encodeURIComponent(lines.join("\n"));
     return `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["COMPANY_INFO"].whatsappBaseUrl}?text=${message}`;
 }
-function PersonIcon({ className = "h-5 w-5" }) {
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
-        "aria-hidden": "true",
-        viewBox: "0 0 24 24",
-        fill: "currentColor",
-        className: className,
-        children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("circle", {
-                cx: "12",
-                cy: "7.5",
-                r: "4"
-            }, void 0, false, {
-                fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                lineNumber: 101,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
-                d: "M4.5 20.5c0-3.87 3.36-6.75 7.5-6.75s7.5 2.88 7.5 6.75a1 1 0 0 1-1 1h-13a1 1 0 0 1-1-1Z"
-            }, void 0, false, {
-                fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                lineNumber: 102,
-                columnNumber: 7
-            }, this)
-        ]
-    }, void 0, true, {
+const BASE_PATH = ("TURBOPACK compile-time value", "/landingpage") || "";
+function ChatBubbleImage({ className = "h-6 w-6" }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
+        src: `${BASE_PATH}/images/chat-widget-icon.png`,
+        alt: "",
+        width: 28,
+        height: 28,
+        unoptimized: true,
+        className: `${className} object-contain`
+    }, void 0, false, {
         fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-        lineNumber: 95,
+        lineNumber: 98,
         columnNumber: 5
     }, this);
 }
-function AiChatWidget({ buttonClassName }) {
+function AiChatWidget({ buttonClassName, stickyBarVisible = false }) {
     const headingId = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useId"])();
     const dialogId = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useId"])();
     const nameInputId = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useId"])();
@@ -362,18 +349,18 @@ function AiChatWidget({ buttonClassName }) {
                             d: "M18 6L6 18M6 6l12 12"
                         }, void 0, false, {
                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                            lineNumber: 346,
+                            lineNumber: 354,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                        lineNumber: 336,
+                        lineNumber: 344,
                         columnNumber: 11
-                    }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(PersonIcon, {
-                        className: "h-5 w-5"
+                    }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(ChatBubbleImage, {
+                        className: "h-7 w-7 sm:h-8 sm:w-8"
                     }, void 0, false, {
                         fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                        lineNumber: 349,
+                        lineNumber: 357,
                         columnNumber: 11
                     }, this),
                     !isOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -384,26 +371,26 @@ function AiChatWidget({ buttonClassName }) {
                                 className: "absolute inline-flex h-full w-full animate-ping rounded-full bg-[#25D366] opacity-75 motion-reduce:animate-none"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                lineNumber: 356,
+                                lineNumber: 364,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 className: "relative inline-flex h-3 w-3 animate-pulse rounded-full border-2 border-[#FFFFFF] bg-[#25D366] motion-reduce:animate-none"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                lineNumber: 357,
+                                lineNumber: 365,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                        lineNumber: 352,
+                        lineNumber: 360,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                lineNumber: 322,
+                lineNumber: 330,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("dialog", {
@@ -417,7 +404,7 @@ function AiChatWidget({ buttonClassName }) {
                         closePanel(true);
                     }
                 },
-                className: "ai-chat-dialog fixed inset-x-3 bottom-24 z-50 w-auto max-w-[calc(100vw-1.5rem)] sm:inset-x-auto sm:bottom-6 sm:right-24 sm:w-[370px]",
+                className: `ai-chat-dialog fixed inset-x-3 z-50 w-auto max-w-[calc(100vw-1.5rem)] sm:inset-x-auto sm:bottom-6 sm:right-24 sm:w-[370px] ${stickyBarVisible ? "bottom-36" : "bottom-20"}`,
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "flex max-h-[min(74dvh,540px)] flex-col overflow-hidden rounded-2xl border border-[#D9D2C5] bg-[#FFFFFF] text-[#20201E] shadow-[0_28px_70px_-16px_rgba(32,32,30,0.48)]",
                     children: [
@@ -428,13 +415,13 @@ function AiChatWidget({ buttonClassName }) {
                                     className: "flex min-w-0 items-center gap-3",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "relative flex h-8 w-8 shrink-0 items-center justify-center text-[#B49A70]",
+                                            className: "relative flex h-8 w-8 shrink-0 items-center justify-center",
                                             children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(PersonIcon, {
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(ChatBubbleImage, {
                                                     className: "h-6 w-6"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 380,
+                                                    lineNumber: 389,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -445,26 +432,26 @@ function AiChatWidget({ buttonClassName }) {
                                                             className: "absolute inline-flex h-full w-full animate-ping rounded-full bg-[#25D366] opacity-75 motion-reduce:animate-none"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                            lineNumber: 385,
+                                                            lineNumber: 394,
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                             className: "relative inline-flex h-2.5 w-2.5 animate-pulse rounded-full border-2 border-[#20201E] bg-[#25D366] motion-reduce:animate-none"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                            lineNumber: 386,
+                                                            lineNumber: 395,
                                                             columnNumber: 19
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 381,
+                                                    lineNumber: 390,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 379,
+                                            lineNumber: 388,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -475,18 +462,18 @@ function AiChatWidget({ buttonClassName }) {
                                                 children: "Chat with us"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                lineNumber: 390,
+                                                lineNumber: 399,
                                                 columnNumber: 17
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 389,
+                                            lineNumber: 398,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                    lineNumber: 378,
+                                    lineNumber: 387,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -512,25 +499,25 @@ function AiChatWidget({ buttonClassName }) {
                                                         d: "M3 12a9 9 0 1 0 3-6.7L3 8"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                        lineNumber: 417,
+                                                        lineNumber: 426,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                         d: "M3 3v5h5"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                        lineNumber: 418,
+                                                        lineNumber: 427,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                lineNumber: 407,
+                                                lineNumber: 416,
                                                 columnNumber: 17
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 400,
+                                            lineNumber: 409,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -551,29 +538,29 @@ function AiChatWidget({ buttonClassName }) {
                                                     d: "M18 6L6 18M6 6l12 12"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 437,
+                                                    lineNumber: 446,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                lineNumber: 427,
+                                                lineNumber: 436,
                                                 columnNumber: 17
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 421,
+                                            lineNumber: 430,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                    lineNumber: 399,
+                                    lineNumber: 408,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                            lineNumber: 377,
+                            lineNumber: 386,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -588,12 +575,12 @@ function AiChatWidget({ buttonClassName }) {
                                             children: msg.text
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 455,
+                                            lineNumber: 464,
                                             columnNumber: 17
                                         }, this)
                                     }, msg.id, false, {
                                         fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                        lineNumber: 450,
+                                        lineNumber: 459,
                                         columnNumber: 15
                                     }, this)),
                                 isTyping && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -606,7 +593,7 @@ function AiChatWidget({ buttonClassName }) {
                                                 className: "ai-typing-dot h-1.5 w-1.5 rounded-full bg-[#B49A70]"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                lineNumber: 472,
+                                                lineNumber: 481,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -616,7 +603,7 @@ function AiChatWidget({ buttonClassName }) {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                lineNumber: 473,
+                                                lineNumber: 482,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -626,18 +613,18 @@ function AiChatWidget({ buttonClassName }) {
                                                 }
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                lineNumber: 477,
+                                                lineNumber: 486,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                        lineNumber: 468,
+                                        lineNumber: 477,
                                         columnNumber: 17
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                    lineNumber: 467,
+                                    lineNumber: 476,
                                     columnNumber: 15
                                 }, this),
                                 !isTyping && step === "scope" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -649,12 +636,12 @@ function AiChatWidget({ buttonClassName }) {
                                             children: option.label
                                         }, option.label, false, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 489,
+                                            lineNumber: 498,
                                             columnNumber: 19
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                    lineNumber: 487,
+                                    lineNumber: 496,
                                     columnNumber: 15
                                 }, this),
                                 !isTyping && step === "contact" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
@@ -674,13 +661,13 @@ function AiChatWidget({ buttonClassName }) {
                                                             children: "*"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                            lineNumber: 515,
+                                                            lineNumber: 524,
                                                             columnNumber: 31
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 511,
+                                                    lineNumber: 520,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -697,7 +684,7 @@ function AiChatWidget({ buttonClassName }) {
                                                     className: "w-full rounded-xl border border-[#D9D2C5] bg-[#F7F5F0] px-3 py-2 text-xs text-[#20201E] placeholder:text-[#77746D] focus:border-[#B49A70] focus:outline-none"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 517,
+                                                    lineNumber: 526,
                                                     columnNumber: 19
                                                 }, this),
                                                 errors.fullName && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -706,13 +693,13 @@ function AiChatWidget({ buttonClassName }) {
                                                     children: errors.fullName
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 530,
+                                                    lineNumber: 539,
                                                     columnNumber: 21
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 510,
+                                            lineNumber: 519,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -727,13 +714,13 @@ function AiChatWidget({ buttonClassName }) {
                                                             children: "*"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                            lineNumber: 541,
+                                                            lineNumber: 550,
                                                             columnNumber: 38
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 537,
+                                                    lineNumber: 546,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -750,7 +737,7 @@ function AiChatWidget({ buttonClassName }) {
                                                     className: "w-full rounded-xl border border-[#D9D2C5] bg-[#F7F5F0] px-3 py-2 text-xs text-[#20201E] placeholder:text-[#77746D] focus:border-[#B49A70] focus:outline-none"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 543,
+                                                    lineNumber: 552,
                                                     columnNumber: 19
                                                 }, this),
                                                 errors.phoneNumber && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -759,13 +746,13 @@ function AiChatWidget({ buttonClassName }) {
                                                     children: errors.phoneNumber
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 559,
+                                                    lineNumber: 568,
                                                     columnNumber: 21
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 536,
+                                            lineNumber: 545,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -780,13 +767,13 @@ function AiChatWidget({ buttonClassName }) {
                                                             children: "(optional)"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                            lineNumber: 570,
+                                                            lineNumber: 579,
                                                             columnNumber: 37
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 566,
+                                                    lineNumber: 575,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -802,7 +789,7 @@ function AiChatWidget({ buttonClassName }) {
                                                     className: "w-full rounded-xl border border-[#D9D2C5] bg-[#F7F5F0] px-3 py-2 text-xs text-[#20201E] placeholder:text-[#77746D] focus:border-[#B49A70] focus:outline-none"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 572,
+                                                    lineNumber: 581,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -819,19 +806,19 @@ function AiChatWidget({ buttonClassName }) {
                                                             children: community
                                                         }, community, false, {
                                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                            lineNumber: 590,
+                                                            lineNumber: 599,
                                                             columnNumber: 25
                                                         }, this);
                                                     })
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 586,
+                                                    lineNumber: 595,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 565,
+                                            lineNumber: 574,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -848,12 +835,12 @@ function AiChatWidget({ buttonClassName }) {
                                                         }))
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                lineNumber: 613,
+                                                lineNumber: 622,
                                                 columnNumber: 19
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 612,
+                                            lineNumber: 621,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -865,7 +852,7 @@ function AiChatWidget({ buttonClassName }) {
                                                     children: "Continue to WhatsApp"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 629,
+                                                    lineNumber: 638,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -873,19 +860,19 @@ function AiChatWidget({ buttonClassName }) {
                                                     children: "→"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 630,
+                                                    lineNumber: 639,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 624,
+                                            lineNumber: 633,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                    lineNumber: 505,
+                                    lineNumber: 514,
                                     columnNumber: 15
                                 }, this),
                                 step === "handoff" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -900,7 +887,7 @@ function AiChatWidget({ buttonClassName }) {
                                                     children: scopeNote
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 639,
+                                                    lineNumber: 648,
                                                     columnNumber: 39
                                                 }, this),
                                                 values.villaLocation ? ` in ${values.villaLocation}` : "",
@@ -908,7 +895,7 @@ function AiChatWidget({ buttonClassName }) {
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 638,
+                                            lineNumber: 647,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -922,7 +909,7 @@ function AiChatWidget({ buttonClassName }) {
                                                     children: "Open WhatsApp Chat"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 649,
+                                                    lineNumber: 658,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -930,25 +917,25 @@ function AiChatWidget({ buttonClassName }) {
                                                     children: "→"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                    lineNumber: 650,
+                                                    lineNumber: 659,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 642,
+                                            lineNumber: 651,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                    lineNumber: 637,
+                                    lineNumber: 646,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                            lineNumber: 444,
+                            lineNumber: 453,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -966,7 +953,7 @@ function AiChatWidget({ buttonClassName }) {
                                             className: "min-w-0 flex-1 rounded-full border border-[#D9D2C5] bg-[#F7F5F0] px-3.5 py-2 text-xs text-[#20201E] placeholder:text-[#77746D] focus:border-[#B49A70] focus:outline-none"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 663,
+                                            lineNumber: 672,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -988,31 +975,31 @@ function AiChatWidget({ buttonClassName }) {
                                                         d: "M22 2L11 13"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                        lineNumber: 686,
+                                                        lineNumber: 695,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                                                         d: "M22 2l-7 20-4-9-9-4 20-7z"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                        lineNumber: 687,
+                                                        lineNumber: 696,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                                lineNumber: 676,
+                                                lineNumber: 685,
                                                 columnNumber: 19
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 670,
+                                            lineNumber: 679,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                    lineNumber: 659,
+                                    lineNumber: 668,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1022,7 +1009,7 @@ function AiChatWidget({ buttonClassName }) {
                                             children: "2-step WhatsApp connect"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 694,
+                                            lineNumber: 703,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -1034,36 +1021,36 @@ function AiChatWidget({ buttonClassName }) {
                                             children: "Skip to WhatsApp →"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                            lineNumber: 695,
+                                            lineNumber: 704,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                                    lineNumber: 693,
+                                    lineNumber: 702,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                            lineNumber: 657,
+                            lineNumber: 666,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                    lineNumber: 375,
+                    lineNumber: 384,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-                lineNumber: 362,
+                lineNumber: 370,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/layout/AiChatWidget.tsx",
-        lineNumber: 321,
+        lineNumber: 329,
         columnNumber: 5
     }, this);
 }
@@ -1076,6 +1063,8 @@ __turbopack_context__.s([
     ()=>FloatingWhatsApp
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/image-component.js [app-ssr] (ecmascript) <export Image as default>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/data/campaignConfig.ts [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$analytics$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/lib/analytics.ts [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$layout$2f$AiChatWidget$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/layout/AiChatWidget.tsx [app-ssr] (ecmascript)");
@@ -1084,41 +1073,51 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$layout$
 ;
 ;
 ;
+;
+;
+const BASE_PATH = ("TURBOPACK compile-time value", "/landingpage") || "";
 const whiteButtonClass = "flex h-11 w-11 items-center justify-center rounded-full border border-[#D9D2C5] bg-[#FFFFFF] text-[#20201E] shadow-[0_14px_32px_-8px_rgba(32,32,30,0.28)] transition-all duration-200 hover:scale-105 hover:border-[#B49A70] hover:bg-[#F7F5F0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B49A70] sm:h-13 sm:w-13";
-const whatsappButtonClass = "flex h-11 w-11 items-center justify-center rounded-full border border-[#25D366] bg-[#25D366] text-[#FFFFFF] shadow-[0_14px_32px_-8px_rgba(37,211,102,0.45)] transition-all duration-200 hover:scale-105 hover:border-[#1EBE5D] hover:bg-[#1EBE5D] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#25D366] sm:h-13 sm:w-13";
+const whatsappButtonClass = "group widget-float-move flex h-11 w-11 items-center justify-center overflow-hidden rounded-[14px] bg-[#25D366] shadow-[0_14px_32px_-8px_rgba(37,211,102,0.45)] transition-shadow duration-200 hover:shadow-[0_16px_34px_-6px_rgba(37,211,102,0.55)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#25D366] sm:h-13 sm:w-13";
 function FloatingWhatsApp() {
+    const [stickyBarVisible, setStickyBarVisible] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        const formElement = document.getElementById("consultation-form");
+        if (!formElement) return;
+        const observer = new IntersectionObserver((entries)=>{
+            const entry = entries[0];
+            if (!entry) return;
+            const isFormInView = entry.isIntersecting;
+            const isAboveForm = entry.boundingClientRect.top > 0;
+            setStickyBarVisible(!isFormInView && !isAboveForm);
+        }, {
+            threshold: 0.1
+        });
+        observer.observe(formElement);
+        return ()=>observer.disconnect();
+    }, []);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "fixed bottom-24 right-4 z-40 flex flex-col items-end gap-2.5 sm:right-6 sm:gap-3 lg:bottom-6",
+        className: `fixed right-4 z-40 flex flex-col items-end gap-2.5 transition-[bottom] duration-200 sm:right-6 sm:gap-3 lg:bottom-6 ${stickyBarVisible ? "bottom-[5.25rem]" : "bottom-4"}`,
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                 href: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$campaignConfig$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["COMPANY_INFO"].phoneHref,
                 "aria-label": "Call Richman Interiors",
                 onClick: ()=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$analytics$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["trackCTAClick"])("Call", "floating_widget"),
                 className: whiteButtonClass,
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
-                    "aria-hidden": "true",
-                    viewBox: "0 0 24 24",
-                    fill: "none",
-                    stroke: "currentColor",
-                    strokeWidth: 1.75,
-                    strokeLinecap: "round",
-                    strokeLinejoin: "round",
-                    className: "h-5 w-5",
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
-                        d: "M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/layout/FloatingWhatsApp.tsx",
-                        lineNumber: 32,
-                        columnNumber: 11
-                    }, this)
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
+                    src: `${BASE_PATH}/images/call-widget-icon.png`,
+                    alt: "",
+                    width: 28,
+                    height: 28,
+                    unoptimized: true,
+                    className: "widget-phone-move h-6 w-6 object-contain sm:h-7 sm:w-7"
                 }, void 0, false, {
                     fileName: "[project]/src/components/layout/FloatingWhatsApp.tsx",
-                    lineNumber: 22,
+                    lineNumber: 50,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/layout/FloatingWhatsApp.tsx",
-                lineNumber: 16,
+                lineNumber: 44,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -1128,39 +1127,35 @@ function FloatingWhatsApp() {
                 "aria-label": "Chat with Richman Interiors on WhatsApp",
                 onClick: ()=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$analytics$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["trackWhatsAppClick"])("floating_button"),
                 className: whatsappButtonClass,
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
-                    "aria-hidden": "true",
-                    viewBox: "0 0 24 24",
-                    fill: "currentColor",
-                    className: "h-5 w-5",
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
-                        d: "M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.65-.15.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38Z"
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/layout/FloatingWhatsApp.tsx",
-                        lineNumber: 50,
-                        columnNumber: 11
-                    }, this)
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
+                    src: `${BASE_PATH}/images/whatsapp-widget-icon.png`,
+                    alt: "",
+                    width: 52,
+                    height: 52,
+                    unoptimized: true,
+                    className: "h-full w-full object-cover transition-transform duration-200 group-hover:scale-105"
                 }, void 0, false, {
                     fileName: "[project]/src/components/layout/FloatingWhatsApp.tsx",
-                    lineNumber: 44,
+                    lineNumber: 68,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/layout/FloatingWhatsApp.tsx",
-                lineNumber: 36,
+                lineNumber: 60,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$layout$2f$AiChatWidget$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AiChatWidget"], {
-                buttonClassName: whiteButtonClass
+                buttonClassName: whiteButtonClass,
+                stickyBarVisible: stickyBarVisible
             }, void 0, false, {
                 fileName: "[project]/src/components/layout/FloatingWhatsApp.tsx",
-                lineNumber: 54,
+                lineNumber: 78,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/layout/FloatingWhatsApp.tsx",
-        lineNumber: 15,
+        lineNumber: 40,
         columnNumber: 5
     }, this);
 }
