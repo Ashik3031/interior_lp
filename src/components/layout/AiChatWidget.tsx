@@ -139,6 +139,7 @@ export function AiChatWidget({
   const [values, setValues] = useState<LeadFormValues>(INITIAL_FORM);
   const [errors, setErrors] = useState<LeadFormErrors>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [showSidePrompt, setShowSidePrompt] = useState(false);
 
   const hasNativePopover = () =>
     typeof HTMLElement !== "undefined" &&
@@ -162,6 +163,25 @@ export function AiChatWidget({
     };
   }, []);
 
+  useEffect(() => {
+    if (isOpen) return;
+
+    let timerId: number;
+    const POP_VISIBLE_MS = 4000;
+    const POP_GAP_MS = 10000;
+
+    const showThenScheduleHide = () => {
+      setShowSidePrompt(true);
+      timerId = window.setTimeout(() => {
+        setShowSidePrompt(false);
+        timerId = window.setTimeout(showThenScheduleHide, POP_GAP_MS);
+      }, POP_VISIBLE_MS);
+    };
+
+    timerId = window.setTimeout(showThenScheduleHide, 1500);
+    return () => window.clearTimeout(timerId);
+  }, [isOpen]);
+
   const openPanel = () => {
     const dialog = dialogRef.current;
     if (!dialog) return;
@@ -174,6 +194,7 @@ export function AiChatWidget({
       dialog.show();
     }
 
+    setShowSidePrompt(false);
     setIsOpen(true);
     trackCTAClick("Advisor Chat Open", "floating_widget");
   };
@@ -327,45 +348,56 @@ export function AiChatWidget({
 
   return (
     <>
-      <button
-        ref={launcherRef}
-        type="button"
-        aria-expanded={isOpen}
-        aria-controls={dialogId}
-        aria-label={
-          isOpen
-            ? "Close Villa Sales Advisor Chat"
-            : "Chat with Richman Villa Advisor"
-        }
-        onClick={togglePanel}
-        className={`${buttonClassName} relative`}
-      >
-        {isOpen ? (
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth={1.9}
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            className="h-5 w-5"
-          >
-            <path d="M18 6L6 18M6 6l12 12" />
-          </svg>
-        ) : (
-          <ChatBubbleImage className="h-7 w-7 sm:h-8 sm:w-8" />
-        )}
-        {!isOpen && (
+      <div className="relative flex items-center">
+        <button
+          type="button"
+          onClick={openPanel}
+          aria-hidden={!showSidePrompt || isOpen}
+          tabIndex={showSidePrompt && !isOpen ? 0 : -1}
+          className={`absolute right-full mr-3 flex items-center whitespace-nowrap rounded-full border border-[#D9D2C5] bg-[#FFFFFF] px-3.5 py-2 text-xs font-semibold text-[#20201E] shadow-[0_12px_28px_-8px_rgba(32,32,30,0.3)] transition-all duration-300 hover:border-[#B49A70] motion-reduce:transition-none ${
+            showSidePrompt && !isOpen
+              ? "pointer-events-auto visible translate-x-0 scale-100 opacity-100"
+              : "pointer-events-none invisible translate-x-2 scale-95 opacity-0"
+          }`}
+        >
+          <span>Chat with us</span>
           <span
             aria-hidden="true"
-            className="absolute right-0.5 top-0.5 flex h-3 w-3"
-          >
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#25D366] opacity-75 motion-reduce:animate-none" />
-            <span className="relative inline-flex h-3 w-3 animate-pulse rounded-full border-2 border-[#FFFFFF] bg-[#25D366] motion-reduce:animate-none" />
-          </span>
-        )}
-      </button>
+            className="absolute -right-1.5 top-1/2 h-2.5 w-2.5 -translate-y-1/2 rotate-45 border-r border-t border-[#D9D2C5] bg-[#FFFFFF]"
+          />
+        </button>
+
+        <button
+          ref={launcherRef}
+          type="button"
+          aria-expanded={isOpen}
+          aria-controls={dialogId}
+          aria-label={
+            isOpen
+              ? "Close Villa Sales Advisor Chat"
+              : "Chat with Richman Villa Advisor"
+          }
+          onClick={togglePanel}
+          className={`${buttonClassName} relative`}
+        >
+          {isOpen ? (
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={1.9}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              className="h-5 w-5"
+            >
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          ) : (
+            <ChatBubbleImage className="h-7 w-7 sm:h-8 sm:w-8" />
+          )}
+        </button>
+      </div>
 
       <dialog
         ref={dialogRef}
@@ -387,13 +419,6 @@ export function AiChatWidget({
             <div className="flex min-w-0 items-center gap-3">
               <div className="relative flex h-8 w-8 shrink-0 items-center justify-center">
                 <ChatBubbleImage className="h-6 w-6" />
-                <span
-                  aria-hidden="true"
-                  className="absolute bottom-0 right-0 flex h-2.5 w-2.5"
-                >
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#25D366] opacity-75 motion-reduce:animate-none" />
-                  <span className="relative inline-flex h-2.5 w-2.5 animate-pulse rounded-full border-2 border-[#20201E] bg-[#25D366] motion-reduce:animate-none" />
-                </span>
               </div>
               <div className="min-w-0">
                 <h2

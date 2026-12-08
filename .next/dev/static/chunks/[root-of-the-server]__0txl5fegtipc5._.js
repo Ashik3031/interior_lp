@@ -4558,7 +4558,7 @@ const RENOVATION_SERVICES = [
     },
     {
         number: "04",
-        title: "Luxury Bathrooms",
+        title: "Bathrooms",
         description: "Premium surfaces, contemporary fixtures and spa-inspired finishes.",
         image: "https://res.cloudinary.com/dugtxybef/image/upload/v1796646189/pexels-artbovich-7045909_ntmk4y.jpg",
         imageAlt: "Renovated spa-inspired villa bathroom with natural stone surfaces and contemporary fixtures",

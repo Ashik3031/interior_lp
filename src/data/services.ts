@@ -57,7 +57,7 @@ export const RENOVATION_SERVICES: RenovationService[] = [
   },
   {
     number: "04",
-    title: "Luxury Bathrooms",
+    title: "Bathrooms",
     description:
       "Premium surfaces, contemporary fixtures and spa-inspired finishes.",
     image:
